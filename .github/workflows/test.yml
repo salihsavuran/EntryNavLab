@@ -1,0 +1,13 @@
+name: Synthetic tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: docker build -f containers/Containerfile -t lab .
+      - run: docker run --rm --network none lab

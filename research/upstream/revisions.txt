@@ -1,0 +1,6 @@
+https://github.com/DAviS0d/BMW-NBT-Emulator.git 922f9833b44aea8beff72b57790ca5a0e16ad8d5 2026-12-14
+https://github.com/herrbimmer/IDEmu.git b6bb8087b423184a814d82c1344d4a5c8d931310 2026-11-22
+https://github.com/wizardengineer/IDEmuEx.git f3af168d0ffd2f52948f84f16e28c91a4cf310a5 2026-11-14
+https://github.com/valinet/nbt-aacp.git 29b9e5f540209c8830d083c00d0ec5fe22be82fc 2026-12-15
+https://github.com/JayJay3071/nbt-android-auto.git 084faf411e867854510af1c3a069171594f2019a 2026-12-14
+https://github.com/NBTFoundry/simulator.git 7749c8492664a8cfa60ffed2cdb5f10ec9a39c04 2026-12-24

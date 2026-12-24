@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-24",
+  "target": "HU_ENTRYNAV 1",
+  "completed_milestones": [],
+  "local_bootstrap_repeated": true,
+  "unittest_passed": 12,
+  "qemu": {
+    "arm": 42,
+    "aarch64": 42,
+    "arm_vfp": 42,
+    "arm_vfp_d16_no_neon": 42,
+    "virt_uart": "OK",
+    "interp_handoff": 42,
+    "interp_rejection": 91
+  },
+  "sample": {
+    "name": "UPD07041",
+    "elf_count": 22,
+    "distinct_needed": 59,
+    "without_matching_soname": 54,
+    "cortex_a9_targets": 18,
+    "linux_interp_entries": 4
+  },
+  "static_inventory": {
+    "scope": "UPD07041",
+    "packages": 5,
+    "regular_payload_files": 35,
+    "symlinks": 22,
+    "linux_abi_tag": "3.1.10",
+    "tagged_executables": 4,
+    "installed_kernel": null
+  },
+  "platform_evidence": {
+    "scope": "UPD07041",
+    "tegra_files": 5,
+    "physical_soc": null
+  },
+  "acceptance_recheck": {
+    "independent_board_record_found": false,
+    "interpreter_controls_passed": 2
+  },
+  "fis_review": {
+    "databases": 5,
+    "entities_tagged_T2": 31,
+    "hardware_meaning": null
+  },
+  "phase_2": "blocked_board_evidence_missing",
+  "id4_preview": {
+    "size": [
+      800,
+      480
+    ],
+    "native_resolution_verified": false,
+    "layouts_checked": 14,
+    "guest_clicks": 9
+  },
+  "design_review": {
+    "emulators_compared": 3,
+    "verified_entrynav1_skin": false
+  },
+  "phase_4": {
+    "status": "blocked_missing_source_material",
+    "graphics_notices": 9,
+    "hmi_path_reference": true,
+    "swfl_roles_confirmed": 0,
+    "matching_file_lists": 0,
+    "synthetic_import_tested": true,
+    "original_assets_loaded": 0
+  },
+  "firmware_source_review": {
+    "repositories": 4,
+    "verified_target_source": false
+  },
+  "phase_3": "complete_synthetic_simulator",
+  "descriptor_check": {
+    "matching_swup_ids": 5,
+    "target_hwel_word_hits": 0
+  },
+  "photo_review": {
+    "distinct_swfl": 16,
+    "matching_display_versions": [
+      "MV"
+    ],
+    "diagnostic_hwel_confirmed": true,
+    "swfl_00002466": "100.011.001",
+    "upd07041_prerequisite_met": false
+  },
+  "hwel_family": {
+    "source": "BMW SI B65 15 19 pp. 2-3",
+    "id": "00002747",
+    "family": "ID4 Entry Nav / Entry Media",
+    "board_revision_verified": false
+  },
+  "hwel_match": "unverified",
+  "original_execution": false,
+  "blockers": [
+    "runtime and HWEL mapping",
+    "rootless namespace",
+    "HMI unavailable"
+  ],
+  "ghidra_headless": {
+    "version": "12.1.4",
+    "synthetic_arm_analysis": "passed"
+  },
+  "guest": {
+    "kernel": "6.1.0-50-armmp",
+    "cpu": "cortex-a9",
+    "cores": 2,
+    "ram_mib": 1024,
+    "memtotal_kib": 1020732,
+    "glibc": "2.36",
+    "gui_clicks_passed": 13,
+    "menu_items": 7,
+    "serial_replay": true,
+    "covered_sonames": 6,
+    "absent_sonames": 53
+  }
+}

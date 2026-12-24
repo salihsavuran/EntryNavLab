@@ -1,0 +1,9 @@
+FROM registry.fedoraproject.org/fedora:44
+RUN dnf -y install git gcc binutils python3 uv cpio rpm-build qemu-user-static-arm qemu-user-static-aarch64 qemu-system-arm-core qemu-img dtc clang lld && dnf clean all
+WORKDIR /lab
+RUN chown 1000:1000 /lab
+COPY --chown=1000:1000 . .
+USER 1000
+ENV HOME=/tmp
+RUN uv venv .lab/venv && uv pip install --python .lab/venv/bin/python --require-hashes -r requirements.txt
+CMD ["scripts/run-tests.sh"]

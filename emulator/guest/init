@@ -1,0 +1,25 @@
+#!/bin/sh
+export PATH=/bin
+busybox mount -t devtmpfs devtmpfs /dev
+busybox mount -t proc proc /proc
+busybox mount -t sysfs sysfs /sys
+exec </dev/ttyAMA0 >/dev/ttyAMA0 2>&1
+busybox stty -echo
+/bin/runtime || exit 1
+echo "BOOT $(busybox uname -m) $(busybox uname -r) $(busybox grep -c '^processor' /proc/cpuinfo) $(busybox awk '/MemTotal/{print $2}' /proc/meminfo)"
+# Lab-only state. No bus, audio device, radio or phone is opened.
+. /services.sh
+position=0 menu=0 page=0 phone=0 play=0 volume=5 ignition=1 speed=0 rpm=800
+state() {
+    echo "STATE $menu $page $phone $play $volume $ignition $speed $rpm $position"
+}
+state
+while IFS= read -r key; do
+    if [ "$key" = quit ]; then
+        echo HALT
+        busybox poweroff -f
+        while :; do busybox sleep 30; done
+    fi
+    controller "$key"
+    state
+done

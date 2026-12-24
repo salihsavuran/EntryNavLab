@@ -1,0 +1,17 @@
+clang-22.1.8-4.fc44.x86_64
+dtc-1.8.1-6.fc44.x86_64
+igvm-libs-0.4.0-10.fc44.x86_64
+ipxe-roms-qemu-20240119-5.gitde8a0821.fc44.noarch
+libpmem-2.1.0-5.fc44.x86_64
+librdmacm-61.1^20260812git975bdaf-1.fc44.x86_64
+libxdp-1.6.3-1.fc44.x86_64
+lld-22.1.8-4.fc44.x86_64
+lld-libs-22.1.8-4.fc44.x86_64
+qatlib-26.08.0-1.fc44.x86_64
+qatlib-service-26.08.0-1.fc44.x86_64
+qatzip-libs-2.0.0-1.fc44.x86_64
+qemu-common-10.2.2-1.fc44.x86_64
+qemu-img-10.2.2-1.fc44.x86_64
+qemu-system-arm-core-10.2.2-1.fc44.x86_64
+qemu-user-static-aarch64-10.2.2-1.fc44.x86_64
+qemu-user-static-arm-10.2.2-1.fc44.x86_64
