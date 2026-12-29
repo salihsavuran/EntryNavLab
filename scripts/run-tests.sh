@@ -17,4 +17,8 @@ echo "virt UART=$out"
 [[ $out == OK ]]
 scripts/vfp.sh
 bash scripts/interp.sh
-.lab/venv/bin/python -m unittest discover -s tests -v
+if [[ ${1:-} == --smoke ]]; then
+  .lab/venv/bin/python -m unittest -v tests/test_{lab,services,update_runtime,bus,controller,merge,metrics,recording}.py
+else
+  .lab/venv/bin/python -m unittest discover -s tests -v
+fi

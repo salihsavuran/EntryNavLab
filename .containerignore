@@ -3,6 +3,7 @@
 !scripts/**
 !requirements.txt
 !tests
+tests/**
 !tests/test_lab.py
 !tests/test_services.py
 !tests/test_update_runtime.py
@@ -12,6 +13,7 @@
 !tests/test_metrics.py
 !tests/test_recording.py
 !tests/fixtures
+tests/fixtures/**
 !tests/fixtures/scenario_idle_acceleration_stop.json
 !simulation/*.py
 !simulation/controller
