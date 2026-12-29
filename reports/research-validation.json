@@ -1,0 +1,743 @@
+{
+  "date": "2026-12-25",
+  "allowed_status": [
+    "VERIFIED",
+    "PARTIALLY_VERIFIED",
+    "REPORTED_ONLY",
+    "CONFLICTING",
+    "NOT_REPRODUCIBLE",
+    "BLOCKED"
+  ],
+  "summary": {
+    "packages": 24,
+    "distinct_packages": 23,
+    "files": 258,
+    "distinct_files": 154,
+    "elf": 161,
+    "unique_elf": 92,
+    "needed": 103,
+    "missing": 88
+  },
+  "inputs": {
+    "UPD07032": [
+      "c09d91b5d41337595a7c0cd81c55d09624bb143d028abe4560a8706c293d8277",
+      "91edfc52714ab949521c698361bc6196e3c1ad1962c3510b41c81bcbc11ff390"
+    ],
+    "UPD07041": [
+      "6669a51c8b75cb50d42256cf23735f11f8bafbd115a991d7116cf19b95a2a693",
+      "771d6552e7d5c16d6c27134c0c21372503ba1f0e09680a433c08f7ae5b7000b0"
+    ],
+    "UPD07044": [
+      "15e2d46690b498992d7d0b2cbdec63a5ef6744345459f2dc0a44254e2175468a",
+      "48d0f37713747a06252228e593202531153e00679fedbf4512e7b5dca1de1ee4"
+    ],
+    "UPD07052": [
+      "a1469047115a455a18d19bbfc04a7ac538f24f24f173efb83afb770b157c915f",
+      "93eb7dd8c07c59ace6c0dd2301c02be75d23a1adcebcbce0ea2f3aa93dd3bed5"
+    ]
+  },
+  "packages": {
+    "UPD07032/SWUP_00001E44_010_013_011.bin": {
+      "sha256": "cf67f467d684f78aa93d6deba6707664b7d88e727b709ea064f13789a63cae8d",
+      "target": false
+    },
+    "UPD07032/SWUP_00001E44_110_005_011.bin": {
+      "sha256": "eb78f57c20048662dae06a72cd64b79a8d0e5423e5e8be11cf761ef4db2ef226",
+      "target": true
+    },
+    "UPD07032/SWUP_00001E44_130_008_020.bin": {
+      "sha256": "20ff3a37b24b3d3bb153609567fc82c911e5ad6abb5e156f9949e577cc15b985",
+      "target": false
+    },
+    "UPD07032/SWUP_00001E44_130_009_020.bin": {
+      "sha256": "d035d023183f09cf3581ac4fabeec77cf2eaca5eb4e7f808012f4e6fcc8fa7f8",
+      "target": false
+    },
+    "UPD07032/SWUP_00001E45_010_013_011.bin": {
+      "sha256": "108862f5193de7a77f080b6e13a5edbc20cbf7e3c71d4097cb862288c29719f1",
+      "target": false
+    },
+    "UPD07032/SWUP_00001E45_110_005_011.bin": {
+      "sha256": "19f03a1eb6b8bd5d3cd3aa665707484aa34b01a9ea907e6ba648e673cfd0073e",
+      "target": true
+    },
+    "UPD07032/SWUP_00001E45_130_017_020.bin": {
+      "sha256": "83fffc3aaed2066115cd688e993ebc2f8eb56fc2ee3c4ceb55818a06805fc20c",
+      "target": false
+    },
+    "UPD07032/SWUP_0000244D_010_013_011.bin": {
+      "sha256": "1cb4c71982ccf1276ae0ceef1f64f13f3bff5d456b1af6bc8018ed49bf70e814",
+      "target": false
+    },
+    "UPD07032/SWUP_0000244D_110_005_011.bin": {
+      "sha256": "318be8b8df9895d56188a70860387da5122f69c0ffcd9c102b40467aa728bc96",
+      "target": true
+    },
+    "UPD07032/SWUP_0000244D_130_008_020.bin": {
+      "sha256": "b4002f0d4b69815b2df2afc8e452ce2fd237eeb14118ab98d8ff53eb05b876e7",
+      "target": false
+    },
+    "UPD07032/SWUP_00002450_130_017_021.bin": {
+      "sha256": "fd83738d567b6d8d090b4605b8861dd410cb03cc85e0b7e2bf751220ce9f5ce4",
+      "target": true
+    },
+    "UPD07032/SWUP_00002452_110_005_010.bin": {
+      "sha256": "fb33bade228ec11c419a7039b39f5fb4e89a544b4d6b2cb07601c3f3d6bfb49d",
+      "target": true
+    },
+    "UPD07041/SWUP_00001E44_110_005_011.bin": {
+      "sha256": "caf08427102c9d2a986cb314e9299a08bb81564486c1ab3d93c87388acb2f88b",
+      "target": false
+    },
+    "UPD07041/SWUP_00001E45_110_005_030.bin": {
+      "sha256": "9449d68241e6a057d6757c2c9c5d292bf2dbf7cdd55b48f5e7d5236f6b0b126d",
+      "target": false
+    },
+    "UPD07041/SWUP_0000244D_110_005_011.bin": {
+      "sha256": "0eccb2cf75c7a2717981252075b5b05860e4e9aa20b3eddd4d40a9ee097cc2c8",
+      "target": false
+    },
+    "UPD07041/SWUP_00002450_130_017_032.bin": {
+      "sha256": "ca5b7ec68d0aca3096ee1aa34c8ba18aacf3cea7d5f8a82cad8d32c9437210bb",
+      "target": false
+    },
+    "UPD07041/SWUP_00002452_110_005_010.bin": {
+      "sha256": "fb33bade228ec11c419a7039b39f5fb4e89a544b4d6b2cb07601c3f3d6bfb49d",
+      "target": false
+    },
+    "UPD07044/SWUP_00001E44_130_008_020.bin": {
+      "sha256": "2a2f9656099cbcc7b5bdb5852fcffdb63d79f59c0b3a0c501eed372f0d624707",
+      "target": false
+    },
+    "UPD07044/SWUP_00001E44_130_009_020.bin": {
+      "sha256": "0be35d4f658e16152ba59fac00603acbd10eee0b0635bf9fc20e077ee2653633",
+      "target": false
+    },
+    "UPD07044/SWUP_00001E45_130_025_041.bin": {
+      "sha256": "607d8b2f8eabd8ce0c551ffeebe588d78a0f746eb1c406f0861d3761590c1269",
+      "target": false
+    },
+    "UPD07044/SWUP_0000244D_130_008_020.bin": {
+      "sha256": "62cd6c0d32dcd3056e34c352e5bf5079146d35dedcaf80e8f96c901286648993",
+      "target": false
+    },
+    "UPD07044/SWUP_00002450_130_025_041.bin": {
+      "sha256": "e6eea13d6da8f0bcac4d5691c6e8608707de145793d8b254d4304bdff59ba96f",
+      "target": false
+    },
+    "UPD07052/SWUP_00001E45_130_027_051.bin": {
+      "sha256": "e185372bfc17f899c7dd8d700ec9d0cb9435cf26658c2dd78b7e08c4941e113c",
+      "target": false
+    },
+    "UPD07052/SWUP_00002450_130_027_051.bin": {
+      "sha256": "96625a149127e3a373fb1b9e4a05a89dd8be2bf49c1b817570fb2e387f870700",
+      "target": false
+    }
+  },
+  "target_files": {
+    "fisdb/17333J.xml": {
+      "package": "UPD07032/SWUP_00001E44_110_005_011.bin",
+      "sha256": "8c490d8db0951a59c99702e3cdd108507acca71915a1e7abeda0858a0a8643e9"
+    },
+    "media/bin/vmostAuxInUSB": {
+      "package": "UPD07032/SWUP_00001E44_110_005_011.bin",
+      "sha256": "ca59504bcd042fe9b4a3731d055b0106a6cc781d1646d77e8678aee1c61730cb"
+    },
+    "media/bin/vmostMMP": {
+      "package": "UPD07032/SWUP_00001E44_110_005_011.bin",
+      "sha256": "740e2647d4e3589d1e83bcdc996d1a79f9453158a11ab8ba48fb882b8764c2ac"
+    },
+    "media/lib/libtracker-sparql-0.9.so.0.919.0": {
+      "package": "UPD07032/SWUP_00001E44_110_005_011.bin",
+      "sha256": "7aa92740d0d7624dfdc695991b70da72a6a0c02e1869041f579d6527e28f3225"
+    },
+    "media/lib/libtracker-client-0.9.so.0.919.0": {
+      "package": "UPD07032/SWUP_00001E44_110_005_011.bin",
+      "sha256": "2313c398a903f5ff2bc5b76797b5a1e63cb373e4c343aeb0c492ddc875295fb1"
+    },
+    "media/lib/libtag_c.so.0.0.0": {
+      "package": "UPD07032/SWUP_00001E44_110_005_011.bin",
+      "sha256": "19e46063ea49214b5ca18e9e67d6c8d20b70c00834e86091518b13482a05153e"
+    },
+    "media/lib/libtag.so.1.14.0": {
+      "package": "UPD07032/SWUP_00001E44_110_005_011.bin",
+      "sha256": "8dce5a512b3e5e3f070eb0eeff9a3c7f695f7d46fbf2f08d5cee3da9be26f9ee"
+    },
+    "media/lib/libtracker-miner-0.9.so.0.919.0": {
+      "package": "UPD07032/SWUP_00001E44_110_005_011.bin",
+      "sha256": "983a011e119ba3843b827f19b4f469631e269c0fe8340c90a482a4c90591ca55"
+    },
+    "media/lib/libtracker-extract-0.9.so.0.919.0": {
+      "package": "UPD07032/SWUP_00001E44_110_005_011.bin",
+      "sha256": "5eeef2daa8c8e4dc29c9735be1af6950e11e2d25fe8698fa8de4a56761bc4f75"
+    },
+    "media/lib/tracker-0.9/extract-modules/libextract-mp3.so": {
+      "package": "UPD07032/SWUP_00001E44_110_005_011.bin",
+      "sha256": "4ad37f6d4332e0fa157c956ef17712a39242234b85361628e585ee7850ec1018"
+    },
+    "conn/data/JPN/PIM.rnf": {
+      "package": "UPD07032/SWUP_00001E45_110_005_011.bin",
+      "sha256": "ed018d5ad32dbb0aeb2964a28ab2dc78e61d2c78f21024491eccbb4e2d48737d"
+    },
+    "conn/data/label.txt": {
+      "package": "UPD07032/SWUP_00001E45_110_005_011.bin",
+      "sha256": "f0520593decef3e2b2df2567360a06841a2e18a08abadde36172224a04adddfa"
+    },
+    "conn/data/PIM.rnf": {
+      "package": "UPD07032/SWUP_00001E45_110_005_011.bin",
+      "sha256": "dd5bc25cc64b9a463e07413d77f1fb5fcd2a7669b74cd65ad2419aef019fdbbc"
+    },
+    "conn/data/pim_settings.yml": {
+      "package": "UPD07032/SWUP_00001E45_110_005_011.bin",
+      "sha256": "98b9042e9acf8f2c86f184a99945daa27c9ee22c389362cb4fd4a532235e637c"
+    },
+    "conn/WiCoME/subsystem/libphoneservice.so": {
+      "package": "UPD07032/SWUP_00001E45_110_005_011.bin",
+      "sha256": "e5cea67c5e2f84c5325266b35757bf6f04dc2603f5f1822c8fabba5b3277ee2d"
+    },
+    "conn/WiCoME/subsystem/libdsiservice.so": {
+      "package": "UPD07032/SWUP_00001E45_110_005_011.bin",
+      "sha256": "37d55f27a15e8a4ed53318b6f8dbc933628a81f69228a55ad091daf41a17591d"
+    },
+    "conn/WiCoME/subsystem/libdmlservice.so": {
+      "package": "UPD07032/SWUP_00001E45_110_005_011.bin",
+      "sha256": "259848725cfc673b30b4c004a4a25cfa400c42b1d465bdbdfef3843ed11c03ce"
+    },
+    "conn/WiCoME/subsystem/libnetworkingservice.so": {
+      "package": "UPD07032/SWUP_00001E45_110_005_011.bin",
+      "sha256": "1114ddbebcb3b4429228e01e6eff34063d1dba3d1129499a5781ad97a81d0b60"
+    },
+    "conn/WiCoME/subsystem/libpimservice.so": {
+      "package": "UPD07032/SWUP_00001E45_110_005_011.bin",
+      "sha256": "d07c16bfa4d1f10c6e91281db23eaf2c3a71a8243b890f421c1cf06ffe8c6894"
+    },
+    "conn/WiCoME/subsystem/libbtmediafsservice.so": {
+      "package": "UPD07032/SWUP_00001E45_110_005_011.bin",
+      "sha256": "970ac11f8d964bf725679975b62e366c235667332ce67348de95ec48f8f04917"
+    },
+    "conn/WiCoME/subsystem/libparsercreatorcollection.so": {
+      "package": "UPD07032/SWUP_00001E45_110_005_011.bin",
+      "sha256": "8f74e925f225a0a7918b07862d9da63e090113f8f17174a80bb42cc8320a5adf"
+    },
+    "conn/WiCoME/subsystem/libbssservice.so": {
+      "package": "UPD07032/SWUP_00001E45_110_005_011.bin",
+      "sha256": "a63d710c39ead7fa80cb58e3ef20db07c762ab8faab33d15ca83cbb9a5ac7b52"
+    },
+    "conn/Connectivity/ConnStarter": {
+      "package": "UPD07032/SWUP_00001E45_110_005_011.bin",
+      "sha256": "561310e64f6182c661aa2989b0dd26a7f807baba5f46322d6956e16f9f65dfa1"
+    },
+    "conn/Connectivity/Connectivity": {
+      "package": "UPD07032/SWUP_00001E45_110_005_011.bin",
+      "sha256": "ce83f80f22b026aef86b42e7af66908f6e56450abb577ab4557b8e1da08658da"
+    },
+    "fisdb/17333E.xml": {
+      "package": "UPD07032/SWUP_00001E45_110_005_011.bin",
+      "sha256": "be43dfce50b38e7032465161cb984d7fa670e143c3eb7e218f8141e8778a588a"
+    },
+    "ceconn/bin/ceconn": {
+      "package": "UPD07032/SWUP_0000244D_110_005_011.bin",
+      "sha256": "fa44d51ca38405e1cd103d4a475608aa46f4d8338672541a3fc9e3a6058d4e37"
+    },
+    "ceconn/etc/custom.conf": {
+      "package": "UPD07032/SWUP_0000244D_110_005_011.bin",
+      "sha256": "926421aea1a9018b71c90622ebb7da2aa31d54291bbc1aa9d5d6feece5693092"
+    },
+    "ceconn/etc/platform.conf": {
+      "package": "UPD07032/SWUP_0000244D_110_005_011.bin",
+      "sha256": "cdd95926b9564b04fd79f4b764d1a1267c949f39cf025e3838a0d900366d77cc"
+    },
+    "ceconn/lib/ceconn/add-ons/libcodingdataproxy.so.0.0.0": {
+      "package": "UPD07032/SWUP_0000244D_110_005_011.bin",
+      "sha256": "9a6175c212ff3e6d25206ec4446f21aab7203c95271769bacb99efa3c763409d"
+    },
+    "ceconn/lib/ceconn/add-ons/libglueaddoninterface.so.0.0.0": {
+      "package": "UPD07032/SWUP_0000244D_110_005_011.bin",
+      "sha256": "a4fdfe236b769abdec1f1345789ab9355ba4d25d6601151c8dee8c4d6ddbd655"
+    },
+    "ceconn/lib/ceconn/logo.bmp": {
+      "package": "UPD07032/SWUP_0000244D_110_005_011.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ceconn/lib/ceconn/plugins/libAndroid_plugin.so.0.0.1": {
+      "package": "UPD07032/SWUP_0000244D_110_005_011.bin",
+      "sha256": "bdc9e6f7d9732f91c19df4abbd3316dcf50bfa7ff1403f5295272bf98fc3ac9a"
+    },
+    "ceconn/lib/ceconn/plugins/libApple_plugin.so.0.0.1": {
+      "package": "UPD07032/SWUP_0000244D_110_005_011.bin",
+      "sha256": "1a0f0000711c404b71f5faf8df860b9579b59fcb41d473ca8d2404ff69f04f6e"
+    },
+    "ceconn/lib/ceconn/plugins/libBMWiAP.so.0.0.1": {
+      "package": "UPD07032/SWUP_0000244D_110_005_011.bin",
+      "sha256": "a7169bd55c5aaf492419b4841719442eda57c41752f633802747b5e70475913e"
+    },
+    "ceconn/lib/ceconn/plugins/libDummy_plugin.so.0.0.1": {
+      "package": "UPD07032/SWUP_0000244D_110_005_011.bin",
+      "sha256": "25c60aff0338b770fd3d70483e580a3a1e7637d9668c422270c971c1bf7886a9"
+    },
+    "ceconn/lib/ceconn/plugins/libMtp_plugin.so.0.0.1": {
+      "package": "UPD07032/SWUP_0000244D_110_005_011.bin",
+      "sha256": "c51bf7df945760300ca1eb3195efb22450090de8cbf01563403ad6ff8f148b27"
+    },
+    "ceconn/lib/ceconn/plugins/libMassStorage_plugin.so.0.0.1": {
+      "package": "UPD07032/SWUP_0000244D_110_005_011.bin",
+      "sha256": "e81e6b71afc3481fb4878026ed5be227516ad6b05868133b15d01d1dde7d7f15"
+    },
+    "fisdb/17333B.xml": {
+      "package": "UPD07032/SWUP_0000244D_110_005_011.bin",
+      "sha256": "e0dcdaa39ad6b0e51c7b6cad09e6d35dedc38d095af5065912975e16d408631a"
+    },
+    "fisdb/17384A.xml": {
+      "package": "UPD07032/SWUP_00002450_130_017_021.bin",
+      "sha256": "84a9fb9cfad8325c333ffdc7699e36a765abb9dcbb1210f1dc053105578ad298"
+    },
+    "hmi/data/ro/license.txt": {
+      "package": "UPD07032/SWUP_00002450_130_017_021.bin",
+      "sha256": "3083e85ce1a1e52af6a6c5e13bf73a9ab311a28950bbc335a7751127ae82e2fd"
+    },
+    "bin/earlystarter": {
+      "package": "UPD07032/SWUP_00002452_110_005_010.bin",
+      "sha256": "ba8d16883a66caf208bebc0b8991534f4c0c37696801a1bd530391afb41f35d2"
+    },
+    "fisdb/15034A.xml": {
+      "package": "UPD07032/SWUP_00002452_110_005_010.bin",
+      "sha256": "fe3a14472c48317a7987292792051adbce2cd65d34323af731e2feace5175aac"
+    },
+    "lib/systemd/scripts/wait_start_bootwart.sh": {
+      "package": "UPD07032/SWUP_00002452_110_005_010.bin",
+      "sha256": "b5a89c18b5963c59090f63f3a21b2987bf1c1458520f10215dfc18e3520ef9de"
+    },
+    "lib/systemd/system/load-cddriver.service": {
+      "package": "UPD07032/SWUP_00002452_110_005_010.bin",
+      "sha256": "a59c06d6db07fa32725c12de887758e09cae6109c66ccb6d41858987907f1461"
+    },
+    "lib/systemd/system/bootwart-vmost-signal.service": {
+      "package": "UPD07032/SWUP_00002452_110_005_010.bin",
+      "sha256": "9f07f96dd354677e7c518de806f94bab201f85d80e564690937eb08d7e775724"
+    }
+  },
+  "groups": {
+    "boot": [
+      "bin/earlystarter"
+    ],
+    "conn": [
+      "conn/Connectivity/Connectivity"
+    ],
+    "starter": [
+      "conn/Connectivity/ConnStarter"
+    ],
+    "usb": [
+      "ceconn/bin/ceconn",
+      "ceconn/etc/custom.conf",
+      "ceconn/etc/platform.conf",
+      "ceconn/lib/ceconn/add-ons/libcodingdataproxy.so.0.0.0",
+      "ceconn/lib/ceconn/add-ons/libglueaddoninterface.so.0.0.0",
+      "ceconn/lib/ceconn/logo.bmp",
+      "ceconn/lib/ceconn/plugins/libAndroid_plugin.so.0.0.1",
+      "ceconn/lib/ceconn/plugins/libApple_plugin.so.0.0.1",
+      "ceconn/lib/ceconn/plugins/libBMWiAP.so.0.0.1",
+      "ceconn/lib/ceconn/plugins/libDummy_plugin.so.0.0.1",
+      "ceconn/lib/ceconn/plugins/libMtp_plugin.so.0.0.1",
+      "ceconn/lib/ceconn/plugins/libMassStorage_plugin.so.0.0.1"
+    ],
+    "both": [
+      "conn/Connectivity/Connectivity",
+      "ceconn/bin/ceconn",
+      "ceconn/etc/custom.conf",
+      "ceconn/etc/platform.conf",
+      "ceconn/lib/ceconn/add-ons/libcodingdataproxy.so.0.0.0",
+      "ceconn/lib/ceconn/add-ons/libglueaddoninterface.so.0.0.0",
+      "ceconn/lib/ceconn/logo.bmp",
+      "ceconn/lib/ceconn/plugins/libAndroid_plugin.so.0.0.1",
+      "ceconn/lib/ceconn/plugins/libApple_plugin.so.0.0.1",
+      "ceconn/lib/ceconn/plugins/libBMWiAP.so.0.0.1",
+      "ceconn/lib/ceconn/plugins/libDummy_plugin.so.0.0.1",
+      "ceconn/lib/ceconn/plugins/libMtp_plugin.so.0.0.1",
+      "ceconn/lib/ceconn/plugins/libMassStorage_plugin.so.0.0.1",
+      "conn/Connectivity/ConnStarter"
+    ]
+  },
+  "local_sha256": {
+    "tools/community_tracker.py": "c0eea80063dfdb267f38be6e9c1a1288b91fcfc26eebd0c600a6d83fcf3b1114",
+    "tools/verify_corpus.py": "d4f8ce73226127434caa9cde042dc87985610d9469bf980738c0f2ad4d8018fd",
+    "tools/static_tables.py": "7355524563b78587329cde9038613772d0e27549f4f35720a2de8ecb21d5472b",
+    "tools/tol_export.py": "8ba4b846be71d258951782d3ef0f6662b5cd536bf6671224774e494d04d007a9",
+    "knowledge/findings.jsonl": "aa3e1bd2b6cb98ad60bad7dd5d9aa0bf5d9eabd27c406cabb2c905c2ed736300",
+    "knowledge/interface-specifications.json": "91dd69ea33cb53d398834ae82fe8e5927bbdaa4b50296c799c9ef3b99f93dcdb",
+    "knowledge/tables.md": "b26cff3968b87b53755fdaeb218df0f9a103fe5c315c5ca141aa57c82883d4b6"
+  },
+  "external_git_blobs": {
+    "S-023": "4af1ff8c207e2896ec5f96abfb0058c94a21027a",
+    "S-024": "92544fc203e74044ebb2df288f4edd95f8088e7a",
+    "S-025": "e0f0a2120f5bf7304cc301ddf4e29b4fa1383daa"
+  },
+  "findings": [
+    {
+      "id": "FW-001",
+      "status": "VERIFIED",
+      "historical_evidence": "CONFIRMED",
+      "sources": [
+        "S-001",
+        "S-002",
+        "S-003",
+        "S-004",
+        "S-005",
+        "S-006"
+      ],
+      "scope": "all",
+      "review": "Vier BIN und vier PDFs gegen Pins geprüft, alle 24 SWUP-Digests und Paketnamen stimmen. RSA-Vertrauenskette ungeprüft."
+    },
+    {
+      "id": "FW-002",
+      "status": "VERIFIED",
+      "historical_evidence": "CONFIRMED",
+      "sources": [
+        "S-001",
+        "S-002",
+        "S-003",
+        "S-004",
+        "S-006",
+        "S-035"
+      ],
+      "scope": "all",
+      "review": "Nur UPD07032 trifft die abgelesene 2466-Version. Fünf Paketversionen stimmen mit der Diagnose überein. Kein Installationsnachweis."
+    },
+    {
+      "id": "FW-003",
+      "status": "VERIFIED",
+      "historical_evidence": "CONFIRMED",
+      "sources": [
+        "S-006",
+        "S-001",
+        "S-002",
+        "S-003",
+        "S-004"
+      ],
+      "scope": "all",
+      "review": "24/23 Paket-, 258/154 Datei- und 161/92 ELF-Einträge/Unikate. GNU readelf bestätigt 103 benötigte Namen."
+    },
+    {
+      "id": "FW-004",
+      "status": "VERIFIED",
+      "historical_evidence": "CONFIRMED",
+      "sources": [
+        "S-006",
+        "S-010",
+        "S-013"
+      ],
+      "scope": "all",
+      "review": "88 Namen ohne SONAME-Anbieter im Gesamtkorpus. Dateialiasse und externe Sysroots nicht aufgelöst."
+    },
+    {
+      "id": "FW-005",
+      "status": "PARTIALLY_VERIFIED",
+      "historical_evidence": "CONFIRMED",
+      "sources": [
+        "S-013",
+        "S-001",
+        "S-002",
+        "S-006"
+      ],
+      "scope": "boot",
+      "review": "Kernelpfad, /aufs/kisu und /optmmc in earlystarter bestätigt. Mountfolge, Overlay und tatsächlicher Kernel offen."
+    },
+    {
+      "id": "FW-006",
+      "status": "VERIFIED",
+      "historical_evidence": "CONFIRMED",
+      "sources": [
+        "S-006",
+        "S-010",
+        "S-013"
+      ],
+      "scope": "all",
+      "review": "Sieben gesuchte HMI-Dateinamen fehlen als reguläre Dateien, alle sieben sind in earlystarter referenziert. Keine Aussage über andere Pakete."
+    },
+    {
+      "id": "FW-007",
+      "status": "PARTIALLY_VERIFIED",
+      "historical_evidence": "CONFIRMED",
+      "sources": [
+        "S-007",
+        "S-009"
+      ],
+      "scope": "usb",
+      "review": "Zwei EHCI-Pfade, KDZ=1 und SIA=2 in Konfiguration sowie Plugins bestätigt. Worker-Verhalten und Verdrahtung offen."
+    },
+    {
+      "id": "FW-008",
+      "status": "PARTIALLY_VERIFIED",
+      "historical_evidence": "CONFIRMED",
+      "sources": [
+        "S-007",
+        "S-009",
+        "S-010"
+      ],
+      "scope": "usb",
+      "review": "MOUNT_READONLY=YES und Erkennungssymbole bestätigt. 27 Ethernet-Paare und Fallbackzweige nicht unabhängig rekonstruiert."
+    },
+    {
+      "id": "FW-009",
+      "status": "PARTIALLY_VERIFIED",
+      "historical_evidence": "CONFIRMED",
+      "sources": [
+        "S-007",
+        "S-010",
+        "S-011"
+      ],
+      "scope": "both",
+      "review": "Historienpfade und Exportklassen vorhanden. Persistenz und Triggerbedingungen nicht durch Aufrufe geprüft."
+    },
+    {
+      "id": "FW-010",
+      "status": "PARTIALLY_VERIFIED",
+      "historical_evidence": "CONFIRMED",
+      "sources": [
+        "S-007",
+        "S-010",
+        "S-032",
+        "S-034"
+      ],
+      "scope": "usb",
+      "review": "iPod, DRM und AOA vorhanden. Sechs iAP2-Teiltreffer in C++-Namen mit Längenziffern, kein belastbarer Protokollnachweis. Kein CarPlay-Literal."
+    },
+    {
+      "id": "FW-011",
+      "status": "REPORTED_ONLY",
+      "historical_evidence": "REPORTED",
+      "sources": [
+        "S-016",
+        "S-017",
+        "S-018",
+        "S-019",
+        "S-032"
+      ],
+      "scope": "external",
+      "review": "Diskussionen #68/#90 und XanderSDK33 gelesen. Keine Zuordnung fremder Boardberichte zur Ziel-HWEL."
+    },
+    {
+      "id": "FW-012",
+      "status": "PARTIALLY_VERIFIED",
+      "historical_evidence": "CONFIRMED",
+      "sources": [
+        "S-013",
+        "S-001",
+        "S-006"
+      ],
+      "scope": "boot",
+      "review": "Startusbrecovery in earlystarter gefunden. Ablauf und externe Programme nicht verifiziert."
+    },
+    {
+      "id": "FW-013",
+      "status": "PARTIALLY_VERIFIED",
+      "historical_evidence": "CONFIRMED",
+      "sources": [
+        "S-011",
+        "S-010",
+        "S-009"
+      ],
+      "scope": "starter",
+      "review": "Zwei Feature-Bezeichner im ConnStarter bestätigt. Keine vollständige Prüfung aller Querverweise oder Aktivierungen."
+    },
+    {
+      "id": "FW-014",
+      "status": "CONFLICTING",
+      "historical_evidence": "CONFIRMED",
+      "sources": [
+        "S-007",
+        "S-008",
+        "S-009"
+      ],
+      "scope": "usb",
+      "review": "Frühere Caps- und Reihenfolge-Angaben widersprechen den dbus-glib-Daten. C-009 bestätigt zehn Info-Methoden und Vendor vor Product."
+    },
+    {
+      "id": "FW-015",
+      "status": "PARTIALLY_VERIFIED",
+      "historical_evidence": "CONFIRMED",
+      "sources": [
+        "S-007",
+        "S-008",
+        "S-009",
+        "S-010"
+      ],
+      "scope": "usb",
+      "review": "DLT-, SaveFileHistory- und UpdateFileHistory-Bezeichner vorhanden. DLT-Schalter, DTC-Logik und Persistenz nicht ausgeführt."
+    },
+    {
+      "id": "FW-016",
+      "status": "PARTIALLY_VERIFIED",
+      "historical_evidence": "CONFIRMED",
+      "sources": [
+        "S-010"
+      ],
+      "scope": "conn",
+      "review": "A32-Aufruf 0x374630 → 0x3c0a2c und vCard-/Tabellenmarker bestätigt. Datenfluss und tatsächlicher Export offen."
+    },
+    {
+      "id": "FW-017",
+      "status": "PARTIALLY_VERIFIED",
+      "historical_evidence": "CONFIRMED",
+      "sources": [
+        "S-010"
+      ],
+      "scope": "conn",
+      "review": "PIA-, POI- und Trip-Agenten in Connectivity gefunden. Keine vollständige Kontrollfluss- oder Variantenprüfung."
+    },
+    {
+      "id": "FW-018",
+      "status": "PARTIALLY_VERIFIED",
+      "historical_evidence": "CONFIRMED",
+      "sources": [
+        "S-010"
+      ],
+      "scope": "conn",
+      "review": "Drei direkte Aufrufe ab 0x85a978 sowie Job-zu-Writer-Aufruf 0x873dcc bestätigt. Trigger bis Job nicht lückenlos belegt."
+    },
+    {
+      "id": "FW-019",
+      "status": "VERIFIED",
+      "historical_evidence": "CONFIRMED",
+      "sources": [
+        "S-001",
+        "S-003",
+        "S-004",
+        "S-006",
+        "S-010",
+        "S-012"
+      ],
+      "scope": "all",
+      "review": "45 Dateien und 29 ELF im Zielset. 130er Teilpakete enthalten bullet und libauxin, Qt4 und ICU46 als Bedarf. Identischer Boot-Inhalt nur in 32 und 41."
+    },
+    {
+      "id": "FW-020",
+      "status": "REPORTED_ONLY",
+      "historical_evidence": "REPORTED",
+      "sources": [
+        "S-016",
+        "S-017",
+        "S-018",
+        "S-019",
+        "S-020",
+        "S-021",
+        "S-022",
+        "S-023",
+        "S-024",
+        "S-025",
+        "S-026",
+        "S-033",
+        "S-034",
+        "S-031"
+      ],
+      "scope": "external",
+      "review": "F48-Berichte am Commit b635db68 geprüft. Hardware, Originaldateien und Laufzeit anderer Forscher bleiben Fremdangaben."
+    },
+    {
+      "id": "FW-021",
+      "status": "PARTIALLY_VERIFIED",
+      "historical_evidence": "CONFIRMED",
+      "sources": [
+        "S-010",
+        "S-007",
+        "S-009",
+        "S-029"
+      ],
+      "scope": "conn",
+      "review": "Zwei Aufrufer desselben Writers, vier direkte Folgeaufrufe und Trip-Export-Indizien. Synthetischer Parser belegt keine reale Containerkompatibilität oder vollständige Feldabdeckung."
+    },
+    {
+      "id": "FW-022",
+      "status": "CONFLICTING",
+      "historical_evidence": "CONFIRMED",
+      "sources": [
+        "S-007",
+        "S-008",
+        "S-009",
+        "S-010",
+        "S-011",
+        "S-029"
+      ],
+      "scope": "usb",
+      "review": "15 Methodendeklarationen gelesen. Drei Ausgabetypen von Diag_USBOvercurrent falsch übertragen, siehe FW-027. Andere Dienste und Signale nicht vollständig geprüft."
+    },
+    {
+      "id": "FW-023",
+      "status": "REPORTED_ONLY",
+      "historical_evidence": "REPORTED",
+      "sources": [
+        "S-016",
+        "S-018",
+        "S-020",
+        "S-021",
+        "S-022",
+        "S-023",
+        "S-024",
+        "S-025",
+        "S-027",
+        "S-028",
+        "S-030",
+        "S-033",
+        "S-034"
+      ],
+      "scope": "external",
+      "review": "S-023 bis S-025 belegen die Veröffentlichung der Zuordnung. Kein autorisiertes Zielmanifest und kein unabhängiger Paketinhalt."
+    },
+    {
+      "id": "FW-024",
+      "status": "VERIFIED",
+      "historical_evidence": "CONFIRMED",
+      "sources": [
+        "S-006",
+        "S-029"
+      ],
+      "scope": "kb",
+      "review": "Ursprünglich 25 eindeutige IDs mit AI-Brain abgeglichen. Validator, Deduplizierung und Tabellengenerierung bestanden. Keine inhaltliche Garantie für jedes Feld."
+    },
+    {
+      "id": "FW-025",
+      "status": "VERIFIED",
+      "historical_evidence": "REPORTED",
+      "sources": [
+        "S-016",
+        "S-017",
+        "S-018",
+        "S-020",
+        "S-021",
+        "S-022",
+        "S-029"
+      ],
+      "scope": "tracker",
+      "review": "Vier Quellen und 25 private Vorschläge lokal geprüft. GET und Änderungen per Fixture getestet. Kein Live-Vollabgleich aller Revisionen."
+    },
+    {
+      "id": "FW-026",
+      "status": "VERIFIED",
+      "historical_evidence": "CONFIRMED",
+      "sources": [
+        "S-001",
+        "S-002",
+        "S-003",
+        "S-004",
+        "S-006"
+      ],
+      "scope": "all",
+      "review": "92 ARMv7 mit VFPv3-D16 und VFP-Registerübergabe. 66 Cortex-A9, 26 7-A, 26 Linux-ABI-Notizen 3.1.10. Kein SoC-Beweis."
+    },
+    {
+      "id": "FW-027",
+      "status": "VERIFIED",
+      "historical_evidence": "CONFIRMED",
+      "sources": [
+        "S-001",
+        "S-008"
+      ],
+      "scope": "usb",
+      "review": "Diag_USBOvercurrent deklariert u → bbb(u(i)). Die übrigen 14 Methoden stimmen einschließlich Argumentnamen und Reihenfolge."
+    }
+  ],
+  "gates": {
+    "target_hmi": "BLOCKED",
+    "physical_soc": "BLOCKED",
+    "non_nav_reachability": "BLOCKED"
+  }
+}

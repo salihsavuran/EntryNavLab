@@ -1,0 +1,627 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-25",
+  "updates": [
+    {
+      "artifact_id": "UPD07032",
+      "url": "https://static.bmw.com/content/dam/bmw/staticContent/static_bmw_com/bluetooth/updates/bmw/bin/UPD07032.bin",
+      "size": 38471680,
+      "sha256": "c09d91b5d41337595a7c0cd81c55d09624bb143d028abe4560a8706c293d8277",
+      "readme": {
+        "file": "Readme_UPD07032_en.pdf",
+        "size": 853360,
+        "sha256": "91edfc52714ab949521c698361bc6196e3c1ad1962c3510b41c81bcbc11ff390",
+        "matches_pinned": true
+      },
+      "swip": {
+        "id": "00001E40",
+        "version": "130.017.025",
+        "file": "SWIP_00001E40_130_017_025.xml",
+        "sha256": "4ff70b56094e6a2642df91bd1c39e79c31315bcc4099e3f20df07b3ec11ec3a0",
+        "release_status": "released",
+        "vin_wildcard": true
+      },
+      "packages": [
+        {
+          "id": "00001E44",
+          "version": "010.013.011",
+          "subsystem": "MV",
+          "file": "SWUP_00001E44_010_013_011.bin",
+          "file_size": 1341440,
+          "file_sha256": "cf67f467d684f78aa93d6deba6707664b7d88e727b709ea064f13789a63cae8d",
+          "payload_file_count": 11,
+          "res_reqs": "5MB",
+          "hwel_word_present": false
+        },
+        {
+          "id": "00001E44",
+          "version": "110.005.011",
+          "subsystem": "MV",
+          "file": "SWUP_00001E44_110_005_011.bin",
+          "file_size": 1024000,
+          "file_sha256": "eb78f57c20048662dae06a72cd64b79a8d0e5423e5e8be11cf761ef4db2ef226",
+          "payload_file_count": 10,
+          "res_reqs": "4MB",
+          "hwel_word_present": false
+        },
+        {
+          "id": "00001E44",
+          "version": "130.008.020",
+          "subsystem": "MV",
+          "file": "SWUP_00001E44_130_008_020.bin",
+          "file_size": 1628160,
+          "file_sha256": "20ff3a37b24b3d3bb153609567fc82c911e5ad6abb5e156f9949e577cc15b985",
+          "payload_file_count": 15,
+          "res_reqs": "6MB",
+          "hwel_word_present": false
+        },
+        {
+          "id": "00001E44",
+          "version": "130.009.020",
+          "subsystem": "MV",
+          "file": "SWUP_00001E44_130_009_020.bin",
+          "file_size": 1300480,
+          "file_sha256": "d035d023183f09cf3581ac4fabeec77cf2eaca5eb4e7f808012f4e6fcc8fa7f8",
+          "payload_file_count": 13,
+          "res_reqs": "5MB",
+          "hwel_word_present": false
+        },
+        {
+          "id": "00001E45",
+          "version": "010.013.011",
+          "subsystem": "TV",
+          "file": "SWUP_00001E45_010_013_011.bin",
+          "file_size": 10670080,
+          "file_sha256": "108862f5193de7a77f080b6e13a5edbc20cbf7e3c71d4097cb862288c29719f1",
+          "payload_file_count": 12,
+          "res_reqs": "30MB",
+          "hwel_word_present": false
+        },
+        {
+          "id": "00001E45",
+          "version": "110.005.011",
+          "subsystem": "TV",
+          "file": "SWUP_00001E45_110_005_011.bin",
+          "file_size": 11243520,
+          "file_sha256": "19f03a1eb6b8bd5d3cd3aa665707484aa34b01a9ea907e6ba648e673cfd0073e",
+          "payload_file_count": 15,
+          "res_reqs": "30MB",
+          "hwel_word_present": false
+        },
+        {
+          "id": "00001E45",
+          "version": "130.017.020",
+          "subsystem": "TV",
+          "file": "SWUP_00001E45_130_017_020.bin",
+          "file_size": 8581120,
+          "file_sha256": "83fffc3aaed2066115cd688e993ebc2f8eb56fc2ee3c4ceb55818a06805fc20c",
+          "payload_file_count": 9,
+          "res_reqs": "24MB",
+          "hwel_word_present": false
+        },
+        {
+          "id": "0000244D",
+          "version": "010.013.011",
+          "subsystem": "",
+          "file": "SWUP_0000244D_010_013_011.bin",
+          "file_size": 839680,
+          "file_sha256": "1cb4c71982ccf1276ae0ceef1f64f13f3bff5d456b1af6bc8018ed49bf70e814",
+          "payload_file_count": 13,
+          "res_reqs": "3MB",
+          "hwel_word_present": false
+        },
+        {
+          "id": "0000244D",
+          "version": "110.005.011",
+          "subsystem": "",
+          "file": "SWUP_0000244D_110_005_011.bin",
+          "file_size": 849920,
+          "file_sha256": "318be8b8df9895d56188a70860387da5122f69c0ffcd9c102b40467aa728bc96",
+          "payload_file_count": 13,
+          "res_reqs": "3MB",
+          "hwel_word_present": false
+        },
+        {
+          "id": "0000244D",
+          "version": "130.008.020",
+          "subsystem": "",
+          "file": "SWUP_0000244D_130_008_020.bin",
+          "file_size": 849920,
+          "file_sha256": "b4002f0d4b69815b2df2afc8e452ce2fd237eeb14118ab98d8ff53eb05b876e7",
+          "payload_file_count": 13,
+          "res_reqs": "3MB",
+          "hwel_word_present": false
+        },
+        {
+          "id": "00002450",
+          "version": "130.017.021",
+          "subsystem": "HV",
+          "file": "SWUP_00002450_130_017_021.bin",
+          "file_size": 81920,
+          "file_sha256": "fd83738d567b6d8d090b4605b8861dd410cb03cc85e0b7e2bf751220ce9f5ce4",
+          "payload_file_count": 2,
+          "res_reqs": "4KB",
+          "hwel_word_present": false
+        },
+        {
+          "id": "00002452",
+          "version": "110.005.010",
+          "subsystem": "",
+          "file": "SWUP_00002452_110_005_010.bin",
+          "file_size": 25600,
+          "file_sha256": "fb33bade228ec11c419a7039b39f5fb4e89a544b4d6b2cb07601c3f3d6bfb49d",
+          "payload_file_count": 5,
+          "res_reqs": "48KB",
+          "hwel_word_present": false
+        }
+      ],
+      "summary": {
+        "package_entries": 12,
+        "payload_file_entries": 131,
+        "elf_entries": 95
+      }
+    },
+    {
+      "artifact_id": "UPD07041",
+      "url": "https://static.bmw.com/content/dam/bmw/staticContent/static_bmw_com/bluetooth/updates/bmw/bin/UPD07041.bin",
+      "size": 2775040,
+      "sha256": "6669a51c8b75cb50d42256cf23735f11f8bafbd115a991d7116cf19b95a2a693",
+      "readme": {
+        "file": "Readme_UPD07041_en.pdf",
+        "size": 2269916,
+        "sha256": "771d6552e7d5c16d6c27134c0c21372503ba1f0e09680a433c08f7ae5b7000b0",
+        "matches_pinned": true
+      },
+      "swip": {
+        "id": "00001E40",
+        "version": "130.017.033",
+        "file": "SWIP_00001E40_130_017_033.xml",
+        "sha256": "9f99935e59bdcd3669d12bf07b2f2dc4e1ec93120e1e9f16b93875f3dea025ed",
+        "release_status": "released",
+        "vin_wildcard": true
+      },
+      "packages": [
+        {
+          "id": "00001E44",
+          "version": "110.005.011",
+          "subsystem": "MV",
+          "file": "SWUP_00001E44_110_005_011.bin",
+          "file_size": 1024000,
+          "file_sha256": "caf08427102c9d2a986cb314e9299a08bb81564486c1ab3d93c87388acb2f88b",
+          "payload_file_count": 10,
+          "res_reqs": "4MB",
+          "hwel_word_present": false
+        },
+        {
+          "id": "00001E45",
+          "version": "110.005.030",
+          "subsystem": "TV",
+          "file": "SWUP_00001E45_110_005_030.bin",
+          "file_size": 716800,
+          "file_sha256": "9449d68241e6a057d6757c2c9c5d292bf2dbf7cdd55b48f5e7d5236f6b0b126d",
+          "payload_file_count": 5,
+          "res_reqs": "2MB",
+          "hwel_word_present": false
+        },
+        {
+          "id": "0000244D",
+          "version": "110.005.011",
+          "subsystem": "",
+          "file": "SWUP_0000244D_110_005_011.bin",
+          "file_size": 849920,
+          "file_sha256": "0eccb2cf75c7a2717981252075b5b05860e4e9aa20b3eddd4d40a9ee097cc2c8",
+          "payload_file_count": 13,
+          "res_reqs": "3MB",
+          "hwel_word_present": false
+        },
+        {
+          "id": "00002450",
+          "version": "130.017.032",
+          "subsystem": "HV",
+          "file": "SWUP_00002450_130_017_032.bin",
+          "file_size": 143360,
+          "file_sha256": "ca5b7ec68d0aca3096ee1aa34c8ba18aacf3cea7d5f8a82cad8d32c9437210bb",
+          "payload_file_count": 2,
+          "res_reqs": "4KB",
+          "hwel_word_present": false
+        },
+        {
+          "id": "00002452",
+          "version": "110.005.010",
+          "subsystem": "",
+          "file": "SWUP_00002452_110_005_010.bin",
+          "file_size": 25600,
+          "file_sha256": "fb33bade228ec11c419a7039b39f5fb4e89a544b4d6b2cb07601c3f3d6bfb49d",
+          "payload_file_count": 5,
+          "res_reqs": "48KB",
+          "hwel_word_present": false
+        }
+      ],
+      "summary": {
+        "package_entries": 5,
+        "payload_file_entries": 35,
+        "elf_entries": 22
+      }
+    },
+    {
+      "artifact_id": "UPD07044",
+      "url": "https://static.bmw.com/content/dam/bmw/staticContent/static_bmw_com/bluetooth/updates/bmw/bin/UPD07044.bin",
+      "size": 11100160,
+      "sha256": "15e2d46690b498992d7d0b2cbdec63a5ef6744345459f2dc0a44254e2175468a",
+      "readme": {
+        "file": "Readme_UPD07044_en.pdf",
+        "size": 995580,
+        "sha256": "48d0f37713747a06252228e593202531153e00679fedbf4512e7b5dca1de1ee4",
+        "matches_pinned": true
+      },
+      "swip": {
+        "id": "00001E40",
+        "version": "130.025.044",
+        "file": "SWIP_00001E40_130_025_044.xml",
+        "sha256": "06407a4fc1ae41396b54b6fa92853dbb3b7a103060944725d0b8a4b9fbed15eb",
+        "release_status": "released",
+        "vin_wildcard": true
+      },
+      "packages": [
+        {
+          "id": "00001E44",
+          "version": "130.008.020",
+          "subsystem": "MV",
+          "file": "SWUP_00001E44_130_008_020.bin",
+          "file_size": 1628160,
+          "file_sha256": "2a2f9656099cbcc7b5bdb5852fcffdb63d79f59c0b3a0c501eed372f0d624707",
+          "payload_file_count": 15,
+          "res_reqs": "6MB",
+          "hwel_word_present": false
+        },
+        {
+          "id": "00001E44",
+          "version": "130.009.020",
+          "subsystem": "MV",
+          "file": "SWUP_00001E44_130_009_020.bin",
+          "file_size": 1300480,
+          "file_sha256": "0be35d4f658e16152ba59fac00603acbd10eee0b0635bf9fc20e077ee2653633",
+          "payload_file_count": 13,
+          "res_reqs": "5MB",
+          "hwel_word_present": false
+        },
+        {
+          "id": "00001E45",
+          "version": "130.025.041",
+          "subsystem": "TV",
+          "file": "SWUP_00001E45_130_025_041.bin",
+          "file_size": 7147520,
+          "file_sha256": "607d8b2f8eabd8ce0c551ffeebe588d78a0f746eb1c406f0861d3761590c1269",
+          "payload_file_count": 20,
+          "res_reqs": "2MB",
+          "hwel_word_present": false
+        },
+        {
+          "id": "0000244D",
+          "version": "130.008.020",
+          "subsystem": "",
+          "file": "SWUP_0000244D_130_008_020.bin",
+          "file_size": 849920,
+          "file_sha256": "62cd6c0d32dcd3056e34c352e5bf5079146d35dedcaf80e8f96c901286648993",
+          "payload_file_count": 13,
+          "res_reqs": "3MB",
+          "hwel_word_present": false
+        },
+        {
+          "id": "00002450",
+          "version": "130.025.041",
+          "subsystem": "HV",
+          "file": "SWUP_00002450_130_025_041.bin",
+          "file_size": 153600,
+          "file_sha256": "e6eea13d6da8f0bcac4d5691c6e8608707de145793d8b254d4304bdff59ba96f",
+          "payload_file_count": 2,
+          "res_reqs": "4KB",
+          "hwel_word_present": false
+        }
+      ],
+      "summary": {
+        "package_entries": 5,
+        "payload_file_entries": 63,
+        "elf_entries": 37
+      }
+    },
+    {
+      "artifact_id": "UPD07052",
+      "url": "https://static.bmw.com/content/dam/bmw/staticContent/static_bmw_com/bluetooth/updates/bmw/bin/UPD07052.bin",
+      "size": 9164800,
+      "sha256": "a1469047115a455a18d19bbfc04a7ac538f24f24f173efb83afb770b157c915f",
+      "readme": {
+        "file": "Readme_UPD07052_en.pdf",
+        "size": 1384977,
+        "sha256": "93eb7dd8c07c59ace6c0dd2301c02be75d23a1adcebcbce0ea2f3aa93dd3bed5",
+        "matches_pinned": true
+      },
+      "swip": {
+        "id": "00001E40",
+        "version": "130.027.052",
+        "file": "SWIP_00001E40_130_027_052.xml",
+        "sha256": "85d0c42438550186fb66fd9378958d3a67f5c496aa31f3665a68c7960bb2a9be",
+        "release_status": "released",
+        "vin_wildcard": true
+      },
+      "packages": [
+        {
+          "id": "00001E45",
+          "version": "130.027.051",
+          "subsystem": "TV",
+          "file": "SWUP_00001E45_130_027_051.bin",
+          "file_size": 9021440,
+          "file_sha256": "e185372bfc17f899c7dd8d700ec9d0cb9435cf26658c2dd78b7e08c4941e113c",
+          "payload_file_count": 27,
+          "res_reqs": "25MB",
+          "hwel_word_present": false
+        },
+        {
+          "id": "00002450",
+          "version": "130.027.051",
+          "subsystem": "HV",
+          "file": "SWUP_00002450_130_027_051.bin",
+          "file_size": 133120,
+          "file_sha256": "96625a149127e3a373fb1b9e4a05a89dd8be2bf49c1b817570fb2e387f870700",
+          "payload_file_count": 2,
+          "res_reqs": "750KB",
+          "hwel_word_present": false
+        }
+      ],
+      "summary": {
+        "package_entries": 2,
+        "payload_file_entries": 29,
+        "elf_entries": 7
+      }
+    }
+  ],
+  "target_packages": [
+    {
+      "update": "UPD07032",
+      "package_id": "00001E44",
+      "version": "110.005.011",
+      "subsystem": "MV",
+      "file": "SWUP_00001E44_110_005_011.bin",
+      "role": "MV: Medien/USB-Audio/Voice, vmostAuxInUSB/vmostMMP, libtag, Tracker-Stack, FIS 17333J.",
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-001",
+        "S-006",
+        "S-010"
+      ]
+    },
+    {
+      "update": "UPD07032",
+      "package_id": "00001E45",
+      "version": "110.005.011",
+      "subsystem": "TV",
+      "file": "SWUP_00001E45_110_005_011.bin",
+      "role": "TV: Connectivity, ConnStarter, WiCoME-Services, PIM.rnf/pim_settings.yml, label RL_EntryNav_Conn_PU1114_16311A, FIS 17333E.",
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-001",
+        "S-006",
+        "S-010"
+      ]
+    },
+    {
+      "update": "UPD07032",
+      "package_id": "0000244D",
+      "version": "110.005.011",
+      "subsystem": "",
+      "file": "SWUP_0000244D_110_005_011.bin",
+      "role": "CEConn: ceconn, custom.conf/platform.conf, libcodingdataproxy, libglueaddoninterface, Apple/BMWiAP/MTP/MSD/Android/Dummy-Plugins, FIS 17333B.",
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-001",
+        "S-006",
+        "S-010"
+      ]
+    },
+    {
+      "update": "UPD07032",
+      "package_id": "00002450",
+      "version": "130.017.021",
+      "subsystem": "HV",
+      "file": "SWUP_00002450_130_017_021.bin",
+      "role": "HV: FIS 17384A und hmi/data/ro/license.txt (Grafik-Notices), keine HMI-Binaries.",
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-001",
+        "S-006",
+        "S-010"
+      ]
+    },
+    {
+      "update": "UPD07032",
+      "package_id": "00002452",
+      "version": "110.005.010",
+      "subsystem": "",
+      "file": "SWUP_00002452_110_005_010.bin",
+      "role": "Boot: earlystarter, FIS 15034A, Systemd-Units load-cddriver/bootwart-vmost-signal, wait_start_bootwart.sh, post_inst.scr.",
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-001",
+        "S-006",
+        "S-010"
+      ]
+    }
+  ],
+  "swfl_catalog": [
+    {
+      "swfl_id": "00002466",
+      "version": "100.011.001",
+      "role": "Ziel-SWFL (Hauptanwendungs-/Payload-Referenz); von UPD07032-SWIP-Bedingungen akzeptiert; Update-Dateien liefern nur die fünf Zielpakete, kein vollständiges 2466-Image.",
+      "labels": [
+        "target baseline"
+      ],
+      "platform_ids": [
+        "EN1-F20-2015-2747-004001007"
+      ],
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-001",
+        "S-035",
+        "S-006"
+      ],
+      "limitations": [
+        "Vollständige Dateiliste/Partitionsinhalt nicht im Korpus.",
+        "Keine HWEL-/Board-Zuordnung."
+      ]
+    },
+    {
+      "swfl_id": "0000225E",
+      "version": "130.026.001",
+      "role": "Externe Offline-Analyse: LZMA-TAR mit HmiMain3D, libAppFramework.A.so, libCoreFramework.A.so, NavigationMapViewer/NavigationGuidanceViewer, TerminalUI-Deskriptoren; 1.552 Dateien/71 ELF.",
+      "labels": [
+        "HMI ENTRYNAV / application"
+      ],
+      "platform_ids": [
+        "EN1-F48-2016-1703-004003003"
+      ],
+      "evidence": "REPORTED",
+      "sources": [
+        "S-022",
+        "S-023",
+        "S-024"
+      ],
+      "limitations": [
+        "Fremde Version/HWEL; keine eigene Extraktion.",
+        "Keine Installations-/Kompatibilitätsbestätigung für 110.005.011."
+      ]
+    },
+    {
+      "swfl_id": "00002465",
+      "version": "130.026.001",
+      "role": "Externe Offline-Analyse: Early Video File System (LZMA/UBI, 48.758.784 B expandiert, 1.813 Inodes) mit LayerManagerService, libwal2d.so, libilmClient.so, libLayerManagerCommands.so, libLayerManagerGraphicGLESv2.so, libTegra2Renderer.so, libEGL/libGLESv2, videoserver.",
+      "labels": [
+        "Early Video"
+      ],
+      "platform_ids": [
+        "EN1-F48-2016-1703-004003003"
+      ],
+      "evidence": "REPORTED",
+      "sources": [
+        "S-022",
+        "S-023"
+      ],
+      "limitations": [
+        "Fremde Version/HWEL; nur Metadaten/Extraktionen des Drittprojekts beschrieben."
+      ]
+    },
+    {
+      "swfl_id": "00002466",
+      "version": "130.026.001",
+      "role": "Externe Offline-Analyse: LZMA-UBI mit 2.095 Inodes/913 ELFs, u. a. hmi/data/ro/Plugins/TerminalUIApp und Medien-/Systempfade.",
+      "labels": [
+        "application/plugin tree"
+      ],
+      "platform_ids": [
+        "EN1-F48-2016-1703-004003003"
+      ],
+      "evidence": "REPORTED",
+      "sources": [
+        "S-022",
+        "S-023",
+        "S-024"
+      ],
+      "limitations": [
+        "Andere Version als Ziel; Plugin-API nicht belegt."
+      ]
+    },
+    {
+      "swfl_id": "0000246D",
+      "version": "130.026.001",
+      "role": "Externe Offline-Analyse: APPKERN (ANDROID!-Header, Kernel 4.367.598 B, eingebettete IKCONFIG, 206 Module/3.1.10-Referenzen).",
+      "labels": [
+        "APPKERN"
+      ],
+      "platform_ids": [
+        "EN1-F48-2016-1703-004003003"
+      ],
+      "evidence": "REPORTED",
+      "sources": [
+        "S-022",
+        "S-024"
+      ],
+      "limitations": [
+        "Kernel-Config belegt USB-Hostbausteine, keinen Role-Switch.",
+        "Fremde HWEL/Version."
+      ]
+    },
+    {
+      "swfl_id": "0000225F",
+      "version": "130.026.001",
+      "role": "Externe Offline-Analyse: HMI_EVA LZMA-TAR mit 450 Dateien (Lua/GLSL); keine passenden HMI-Bibliotheken/ELF-Marker in den beschriebenen Pfaden.",
+      "labels": [
+        "HMI_EVA"
+      ],
+      "platform_ids": [
+        "EN1-F48-2016-1703-004003003"
+      ],
+      "evidence": "REPORTED",
+      "sources": [
+        "S-022",
+        "S-023"
+      ],
+      "limitations": [
+        "Keine eigene Dateiextraktion; Inhalte nur als Metadaten berichtet."
+      ]
+    },
+    {
+      "swfl_id": "0000245B",
+      "version": "130.026.001",
+      "role": "Externe Offline-Analyse: HMI ENTRYNAV, 4.557 B, zwei Segmente, kein ELF/ausgewählte Grafiknamen; Inhalt unbekannt.",
+      "labels": [
+        "HMI ENTRYNAV"
+      ],
+      "platform_ids": [
+        "EN1-F48-2016-1703-004003003"
+      ],
+      "evidence": "REPORTED",
+      "sources": [
+        "S-022",
+        "S-023"
+      ],
+      "limitations": [
+        "Rolle für Ziel-HMI nicht geklärt."
+      ]
+    },
+    {
+      "swfl_id": "0000245C",
+      "version": "130.020.001",
+      "role": "Community-Identifikation F30 2015 Nav; SWFL-zu-HMI-Rolle nicht belegt.",
+      "labels": [],
+      "platform_ids": [
+        "EN1-F30-2015-19FA-004002001-nav"
+      ],
+      "evidence": "REPORTED",
+      "sources": [
+        "S-020"
+      ],
+      "limitations": [
+        "Nur Identifikationsmeldung."
+      ]
+    },
+    {
+      "swfl_id": "00002250",
+      "version": "110.003.005 / 110.x",
+      "role": "XanderSDK33 F31 nennt SWFL-Familie 00002250; Ziel-Fotos enthalten 00002250 in der 100.008.003-Gruppe.",
+      "labels": [
+        "F31 SWFL family"
+      ],
+      "platform_ids": [
+        "EN1-F31-2015-19FA-004002001"
+      ],
+      "evidence": "REPORTED",
+      "sources": [
+        "S-018",
+        "S-035"
+      ],
+      "limitations": [
+        "Keine Dateizuordnung; Familienbezeichnung aus Community/Photos."
+      ]
+    }
+  ],
+  "privacy": "public"
+}

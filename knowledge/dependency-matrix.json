@@ -1,0 +1,460 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-25",
+  "summary": {
+    "update_corpus_packages": 24,
+    "payload_file_entries": 258,
+    "unique_payload_files": 154,
+    "unique_elf_objects": 92,
+    "dt_needed_union": 103,
+    "dt_needed_without_provider": 88,
+    "dependency_records": 17,
+    "hmi_main3d_in_update_corpus": false,
+    "layer_manager_service_in_update_corpus": false
+  },
+  "dependencies": [
+    {
+      "id": "DEP-001",
+      "component": "HmiMain3D",
+      "kind": "binary",
+      "expected_paths": [
+        "/optmmc/hmi/bin/HmiMain3D",
+        "hmi/bin/HmiMain3D (SWFL 225E relative)"
+      ],
+      "needed_by": [
+        "HMI.service",
+        "TerminalUIApp host"
+      ],
+      "present_in_update_corpus": false,
+      "provider_status": "reported_external",
+      "evidence": "REPORTED",
+      "sources": [
+        "S-013",
+        "S-023",
+        "S-024"
+      ],
+      "limitations": [
+        "Nicht in den vier Updates enthalten.",
+        "Pfad relativ zu SWFL 225E/130.026.001 berichtet; Zielpfad und Version 110.005.011 nicht bestätigt."
+      ],
+      "privacy": "public",
+      "abi": {
+        "architecture": "ARMv7 EABI5",
+        "float_abi": "hard-float VFPv3-D16",
+        "interpreter": "/lib/ld-linux.so.3",
+        "gnu_symbols_min_glibc": "GLIBC_2.4/2.7; GLIBCXX_3.4.14 per external report"
+      }
+    },
+    {
+      "id": "DEP-002",
+      "component": "libAppFramework.A.so",
+      "kind": "shared_library",
+      "expected_paths": [
+        "/optmmc/hmi/lib/libAppFramework.A.so",
+        "225e/hmi/lib/libAppFramework.A.so"
+      ],
+      "needed_by": [
+        "HmiMain3D"
+      ],
+      "present_in_update_corpus": false,
+      "provider_status": "reported_external",
+      "evidence": "REPORTED",
+      "sources": [
+        "S-013",
+        "S-023"
+      ],
+      "limitations": [
+        "Externe 130.026.001-Beobachtung; keine Datei im Korpus.",
+        "Direkte Abhängigkeit von HmiMain3D nur extern berichtet."
+      ],
+      "privacy": "public",
+      "abi": {
+        "architecture": "ARMv7 EABI5 hard-float",
+        "symbol_versions": "GLIBC_2.4/GLIBCXX_3.4 per report",
+        "size_bytes_reported": 41092
+      }
+    },
+    {
+      "id": "DEP-003",
+      "component": "libCoreFramework.A.so",
+      "kind": "shared_library",
+      "expected_paths": [
+        "/optmmc/hmi/lib/libCoreFramework.A.so",
+        "225e/hmi/lib/libCoreFramework.A.so"
+      ],
+      "needed_by": [
+        "HmiMain3D",
+        "libAppFramework.A.so"
+      ],
+      "present_in_update_corpus": false,
+      "provider_status": "reported_external",
+      "evidence": "REPORTED",
+      "sources": [
+        "S-013",
+        "S-023"
+      ],
+      "limitations": [
+        "Externe 130.026.001-Beobachtung; keine Datei im Korpus."
+      ],
+      "privacy": "public",
+      "abi": {
+        "architecture": "ARMv7 EABI5 hard-float",
+        "symbol_versions": "GLIBC_2.4/GLIBCXX_3.4 per report",
+        "size_bytes_reported": 75604
+      }
+    },
+    {
+      "id": "DEP-004",
+      "component": "libTegra2Renderer.so",
+      "kind": "shared_library",
+      "expected_paths": [
+        "/usr/lib/layermanager/renderer/libTegra2Renderer.so",
+        "2465/usr/lib/layermanager/renderer/libTegra2Renderer.so"
+      ],
+      "needed_by": [
+        "LayerManagerService"
+      ],
+      "present_in_update_corpus": false,
+      "provider_status": "reported_external",
+      "evidence": "REPORTED",
+      "sources": [
+        "S-013",
+        "S-023"
+      ],
+      "limitations": [
+        "In earlystarter referenziert; Datei extern in Early Video 2465 berichtet.",
+        "Tegra2-Name belegt keinen physikalischen SoC der Ziel-HU."
+      ],
+      "privacy": "public"
+    },
+    {
+      "id": "DEP-005",
+      "component": "LayerManagerService",
+      "kind": "binary",
+      "expected_paths": [
+        "/usr/bin/LayerManagerService",
+        "2465/usr/bin/LayerManagerService"
+      ],
+      "needed_by": [
+        "LayerManager.service",
+        "HMI.service"
+      ],
+      "present_in_update_corpus": false,
+      "provider_status": "reported_external",
+      "evidence": "REPORTED",
+      "sources": [
+        "S-023"
+      ],
+      "limitations": [
+        "Externe 130.026.001-Beobachtung; Zielversion unbekannt.",
+        "D-Bus-Service org.genivi.layermanagementservice nur als externe Beobachtung."
+      ],
+      "privacy": "public"
+    },
+    {
+      "id": "DEP-006",
+      "component": "libLayerManagerCommands.so",
+      "kind": "shared_library",
+      "expected_paths": [
+        "/usr/lib/libLayerManagerCommands.so",
+        "2465/usr/lib/libLayerManagerCommands.so"
+      ],
+      "needed_by": [
+        "LayerManagerService",
+        "LayerManager clients"
+      ],
+      "present_in_update_corpus": false,
+      "provider_status": "reported_external",
+      "evidence": "REPORTED",
+      "sources": [
+        "S-023"
+      ],
+      "limitations": [
+        "Externe Beobachtung; keine API-Header/ABI-Prüfung."
+      ],
+      "privacy": "public"
+    },
+    {
+      "id": "DEP-007",
+      "component": "libLayerManagerGraphicGLESv2.so",
+      "kind": "shared_library",
+      "expected_paths": [
+        "/usr/lib/libLayerManagerGraphicGLESv2.so",
+        "2465/usr/lib/libLayerManagerGraphicGLESv2.so"
+      ],
+      "needed_by": [
+        "LayerManagerService"
+      ],
+      "present_in_update_corpus": false,
+      "provider_status": "reported_external",
+      "evidence": "REPORTED",
+      "sources": [
+        "S-023"
+      ],
+      "limitations": [
+        "Externe Beobachtung; GLESv2-Backend und Versionskompatibilität ungeprüft."
+      ],
+      "privacy": "public"
+    },
+    {
+      "id": "DEP-008",
+      "component": "libwal2d.so",
+      "kind": "shared_library",
+      "expected_paths": [
+        "/usr/lib/libwal2d.so",
+        "2465/usr/lib/libwal2d.so"
+      ],
+      "needed_by": [
+        "HmiMain3D",
+        "NavigationMapViewer",
+        "NavigationGuidanceViewer"
+      ],
+      "present_in_update_corpus": false,
+      "provider_status": "reported_external",
+      "evidence": "REPORTED",
+      "sources": [
+        "S-023",
+        "S-010"
+      ],
+      "limitations": [
+        "Connectivity linkt libwal2d/cximage laut Korpus; Datei nicht im Korpus.",
+        "Externe 130.026.001-Beobachtung: libwal2d benötigt libilmClient.so, libGLESv2.so, libX11.so.6, libEGL.so."
+      ],
+      "privacy": "public"
+    },
+    {
+      "id": "DEP-009",
+      "component": "libilmClient.so",
+      "kind": "shared_library",
+      "expected_paths": [
+        "/usr/lib/libilmClient.so",
+        "2465/usr/lib/libilmClient.so"
+      ],
+      "needed_by": [
+        "libwal2d.so"
+      ],
+      "present_in_update_corpus": false,
+      "provider_status": "reported_external",
+      "evidence": "REPORTED",
+      "sources": [
+        "S-023"
+      ],
+      "limitations": [
+        "Externe Beobachtung; ILM-Protokollversion unbekannt."
+      ],
+      "privacy": "public"
+    },
+    {
+      "id": "DEP-010",
+      "component": "libEGL.so and libGLESv2.so",
+      "kind": "shared_library",
+      "expected_paths": [
+        "/usr/lib/libEGL.so",
+        "/usr/lib/libGLESv2.so",
+        "2465/usr/lib/libEGL.so",
+        "2465/usr/lib/libGLESv2.so"
+      ],
+      "needed_by": [
+        "HmiMain3D",
+        "libwal2d.so",
+        "Connectivity"
+      ],
+      "present_in_update_corpus": false,
+      "provider_status": "reported_external",
+      "evidence": "REPORTED",
+      "sources": [
+        "S-023",
+        "S-010"
+      ],
+      "limitations": [
+        "Connectivity und HmiMain3D benötigen Grafikbibliotheken; Dateien nur extern im Early-Video-Paket berichtet.",
+        "NVIDIA-eigene Implementierung vermutet; keine lokale Datei."
+      ],
+      "privacy": "public"
+    },
+    {
+      "id": "DEP-011",
+      "component": "libX11.so.6 and libxcb.so.1",
+      "kind": "shared_library",
+      "expected_paths": [
+        "/usr/lib/libX11.so.6",
+        "/usr/lib/libxcb.so.1"
+      ],
+      "needed_by": [
+        "HmiMain3D",
+        "libwal2d.so"
+      ],
+      "present_in_update_corpus": false,
+      "provider_status": "missing",
+      "evidence": "REPORTED",
+      "sources": [
+        "S-023"
+      ],
+      "limitations": [
+        "Externe HMI-Abhängigkeit; Dateien nicht im Update-Korpus.",
+        "Wayland-Ersatz nicht kompatibel ohne Prüfung."
+      ],
+      "privacy": "public"
+    },
+    {
+      "id": "DEP-012",
+      "component": "libDevIL.so, libfribidi.so, libiwnn.so.1",
+      "kind": "shared_library",
+      "expected_paths": [
+        "/usr/lib/libDevIL.so",
+        "/usr/lib/libfribidi.so",
+        "/usr/lib/libiwnn.so.1"
+      ],
+      "needed_by": [
+        "HmiMain3D"
+      ],
+      "present_in_update_corpus": false,
+      "provider_status": "reported_external",
+      "evidence": "REPORTED",
+      "sources": [
+        "S-013",
+        "S-023"
+      ],
+      "limitations": [
+        "Von HmiMain3D direkt benötigt (extern berichtet); nicht im Korpus.",
+        "Keine Runtime-/ABI-Prüfung."
+      ],
+      "privacy": "public"
+    },
+    {
+      "id": "DEP-013",
+      "component": "libvmost.so.1 / libvmostclient.so.1 / libdbus-1.so.3 / libdbus-glib-1.so.2",
+      "kind": "shared_library",
+      "expected_paths": [
+        "/usr/lib/libvmost.so.1",
+        "/usr/lib/libvmostclient.so.1",
+        "/usr/lib/libdbus-1.so.3",
+        "/usr/lib/libdbus-glib-1.so.2"
+      ],
+      "needed_by": [
+        "HmiMain3D",
+        "Connectivity",
+        "ConnStarter"
+      ],
+      "present_in_update_corpus": false,
+      "provider_status": "missing",
+      "evidence": "REPORTED",
+      "sources": [
+        "S-023",
+        "S-010",
+        "S-011"
+      ],
+      "limitations": [
+        "System-IPC-Bibliotheken; nicht in den Updates enthalten.",
+        "HmiMain3D-Abhängigkeiten aus externer 130.026.001-Analyse."
+      ],
+      "privacy": "public"
+    },
+    {
+      "id": "DEP-014",
+      "component": "libdlt.so.2 and libsystemd-daemon.so.0",
+      "kind": "shared_library",
+      "expected_paths": [
+        "/usr/lib/libdlt.so.2",
+        "/usr/lib/libsystemd-daemon.so.0"
+      ],
+      "needed_by": [
+        "CEConn",
+        "HmiMain3D",
+        "Connectivity"
+      ],
+      "present_in_update_corpus": false,
+      "provider_status": "missing",
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-007",
+        "S-023"
+      ],
+      "limitations": [
+        "CEConn/HMI referenzieren DLT/systemd-Notify; Bibliotheken nicht im Korpus.",
+        "DLT_LOGGING ist in custom.conf aktivierbar, Laufzeitbibliothek aber nicht verifiziert."
+      ],
+      "privacy": "public"
+    },
+    {
+      "id": "DEP-015",
+      "component": "Qt4 runtime (libQtCore.so.4 etc.) and bullet/libauxin stack",
+      "kind": "shared_library",
+      "expected_paths": [
+        "/usr/lib/libQtCore.so.4",
+        "/usr/lib/libbullet*",
+        "/usr/lib/libauxin-generic*.so"
+      ],
+      "needed_by": [
+        "130.x media bullet/Qt4 components"
+      ],
+      "present_in_update_corpus": false,
+      "provider_status": "reported_external",
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-003",
+        "S-004",
+        "S-019"
+      ],
+      "limitations": [
+        "130.x-Updatepakete enthalten libbullet/libauxin-generic-Objekte; Qt4-Basis nicht im Korpus.",
+        "Nur für 130er-Vergleich; Ziel 110 nutzt Tracker-Stack."
+      ],
+      "privacy": "public"
+    },
+    {
+      "id": "DEP-016",
+      "component": "libglueaddoninterface.so.0.0.0",
+      "kind": "shared_library",
+      "expected_paths": [
+        "/opt/ceconn/lib/ceconn/add-ons/libglueaddoninterface.so"
+      ],
+      "needed_by": [
+        "CEConn",
+        "Diagnosis service"
+      ],
+      "present_in_update_corpus": true,
+      "provider_status": "present",
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-007",
+        "S-008",
+        "S-009"
+      ],
+      "limitations": [
+        "Im UPD07032-CEConn-Paket 110.005.011 enthalten; Diagnose-Callbacks benötigen Laufzeitregistrierung.",
+        "Keine Originalausführung."
+      ],
+      "privacy": "public"
+    },
+    {
+      "id": "DEP-017",
+      "component": "EntryNav HMI/LayerManager base partition",
+      "kind": "config",
+      "expected_paths": [
+        "/optmmc/hmi",
+        "/opt/mmc?",
+        "/hmi/data/ro"
+      ],
+      "needed_by": [
+        "HmiMain3D",
+        "LayerManagerService",
+        "HMI.service"
+      ],
+      "present_in_update_corpus": false,
+      "provider_status": "unknown",
+      "evidence": "UNKNOWN",
+      "sources": [
+        "S-006",
+        "S-013",
+        "S-023"
+      ],
+      "limitations": [
+        "Kein vollständiges Basisimage im Korpus; Pfad /optmmc/hmi aus earlystarter-Referenzen, /hmi/data/ro aus SWFL 2466-Bericht.",
+        "Rechte, Variantenauswahl und Non-Nav-Ausstattung ungeklärt."
+      ],
+      "privacy": "public"
+    }
+  ],
+  "privacy": "public"
+}

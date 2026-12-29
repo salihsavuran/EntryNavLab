@@ -1,0 +1,160 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hardware-variant.schema.json",
+  "type": "object",
+  "required": [
+    "variant_id",
+    "label",
+    "head_unit",
+    "identifiers",
+    "evidence_class",
+    "hardware_claims",
+    "sources",
+    "conflict_ids",
+    "privacy"
+  ],
+  "properties": {
+    "variant_id": {
+      "type": "string",
+      "pattern": "^EN1-[A-Za-z0-9._-]+$"
+    },
+    "label": {
+      "type": "string"
+    },
+    "vehicle_family": {
+      "type": "string"
+    },
+    "head_unit": {
+      "type": "string"
+    },
+    "identifiers": {
+      "type": "object",
+      "properties": {
+        "hwel": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "cafd": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "btld": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "flsl": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "swfl": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "istep": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "software": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "display_versions": {
+      "type": "object"
+    },
+    "evidence_class": {
+      "type": "string",
+      "enum": [
+        "CONFIRMED",
+        "REPORTED",
+        "INFERRED",
+        "HYPOTHESIS",
+        "UNKNOWN"
+      ]
+    },
+    "hardware_claims": {
+      "type": "object",
+      "properties": {
+        "soc": {
+          "type": "string"
+        },
+        "cpu": {
+          "type": "string"
+        },
+        "ram": {
+          "type": "string"
+        },
+        "storage": {
+          "type": "string"
+        },
+        "uart": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^S-[0-9]{3}$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "conflict_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^C-[0-9]{3}$"
+      },
+      "uniqueItems": true
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "privacy": {
+      "type": "string",
+      "enum": [
+        "public"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

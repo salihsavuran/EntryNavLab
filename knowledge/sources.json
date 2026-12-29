@@ -1,0 +1,352 @@
+[
+  {
+    "id": "S-001",
+    "type": "vendor_document",
+    "title": "BMW UPD07032 update binary",
+    "url": "https://static.bmw.com/content/dam/bmw/staticContent/static_bmw_com/bluetooth/updates/bmw/bin/UPD07032.bin",
+    "version": "UPD07032",
+    "accessed_at": "2026-12-25",
+    "notes": "Official public update file; package extraction only in ignored private storage.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-002",
+    "type": "vendor_document",
+    "title": "BMW UPD07041 update binary",
+    "url": "https://static.bmw.com/content/dam/bmw/staticContent/static_bmw_com/bluetooth/updates/bmw/bin/UPD07041.bin",
+    "version": "UPD07041",
+    "accessed_at": "2026-12-25",
+    "notes": "Comparison sample only; does not match target SWFL 100.011.001.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-003",
+    "type": "vendor_document",
+    "title": "BMW UPD07044 update binary",
+    "url": "https://static.bmw.com/content/dam/bmw/staticContent/static_bmw_com/bluetooth/updates/bmw/bin/UPD07044.bin",
+    "version": "UPD07044",
+    "accessed_at": "2026-12-25",
+    "notes": "Comparison sample only.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-004",
+    "type": "vendor_document",
+    "title": "BMW UPD07052 update binary",
+    "url": "https://static.bmw.com/content/dam/bmw/staticContent/static_bmw_com/bluetooth/updates/bmw/bin/UPD07052.bin",
+    "version": "UPD07052",
+    "accessed_at": "2026-12-25",
+    "notes": "Comparison sample only.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-005",
+    "type": "vendor_document",
+    "title": "BMW update Readme PDFs UPD07032/041/044/052",
+    "url": "https://static.bmw.com/",
+    "version": "Readme_UPD07032_en.pdf..Readme_UPD07052_en.pdf",
+    "accessed_at": "2026-12-25",
+    "notes": "Official Readmes; pinned hashes in private catalog.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-006",
+    "type": "firmware_static",
+    "title": "EntryNavLab pinned update inventory/catalog tool",
+    "url": "tools/update_matrix.py",
+    "version": "catalog 2026-12-25",
+    "accessed_at": "2026-12-25",
+    "notes": "Deterministic re-derivation of counts, hashes, SWIP compatibility and DT_NEEDED union.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-007",
+    "type": "firmware_static",
+    "title": "CEConn executable and plugins in UPD07032/41/44",
+    "url": "artifact:ceconn/bin/ceconn",
+    "version": "110.005.011 and 130.x",
+    "accessed_at": "2026-12-25",
+    "notes": "Static Ghidra/strings analysis; binary files stay in ignored private storage.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-008",
+    "type": "firmware_static",
+    "title": "CEConn Glue add-on interface library",
+    "url": "artifact:ceconn/lib/ceconn/add-ons/libglueaddoninterface.so.0.0.0",
+    "version": "110.005.011",
+    "accessed_at": "2026-12-25",
+    "notes": "Implements DeviceInfo/Diagnosis D-Bus methods and DTC adapter.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-009",
+    "type": "firmware_static",
+    "title": "CEConn configuration custom.conf/platform.conf",
+    "url": "artifact:ceconn/etc/custom.conf;artifact:ceconn/etc/platform.conf",
+    "version": "110.005.011",
+    "accessed_at": "2026-12-25",
+    "notes": "D-Bus service names, GPIO paths, DTC codes, file paths and plugin switches.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-010",
+    "type": "firmware_static",
+    "title": "Connectivity executable in UPD07032/44/52",
+    "url": "artifact:conn/Connectivity/Connectivity",
+    "version": "110.005.011 and 130.x",
+    "accessed_at": "2026-12-25",
+    "notes": "TeleServices TOL, PIA, KML, ContactBook and diagnostic D-Bus classes.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-011",
+    "type": "firmware_static",
+    "title": "ConnStarter executable in UPD07032/44/52",
+    "url": "artifact:conn/Connectivity/ConnStarter",
+    "version": "110.005.011 and 130.x",
+    "accessed_at": "2026-12-25",
+    "notes": "Syset metadata and ApplLauncher D-Bus front-end.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-012",
+    "type": "firmware_static",
+    "title": "WiCoME service libraries in TV update packages",
+    "url": "artifact:conn/WiCoME/subsystem/*",
+    "version": "110.005.011 / 130.x",
+    "accessed_at": "2026-12-25",
+    "notes": "BT/PIM/DSI/DML/parser/network service libraries; not HMI runtime.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-013",
+    "type": "firmware_static",
+    "title": "earlystarter boot executable",
+    "url": "artifact:boot/bin/earlystarter",
+    "version": "110.005.010",
+    "accessed_at": "2026-12-25",
+    "notes": "Identical in UPD07032/41; references HMI paths and module paths but contains no HMI assets.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-014",
+    "type": "vendor_document",
+    "title": "BMW SI B65 15 19 Entry Nav/Entry Media",
+    "url": "https://static.nhtsa.gov/odi/tsbs/2019/MC-10165266-9999.pdf#page=2",
+    "version": "B65 15 19",
+    "accessed_at": "2026-12-25",
+    "notes": "Corroborates HWEL 00002747 family at model level only.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-015",
+    "type": "vendor_document",
+    "title": "Marelli EN2 RFQ reference design document",
+    "url": "https://fccid.io/m/9f4f94e9196ea80229d33ede904fec45493c609d7cd897c88cb2ddf79da79a9d.pdf#page=55",
+    "version": "EN2 RFQ figures 47-48",
+    "accessed_at": "2026-12-25",
+    "notes": "Reference-design parameters only; no verified target board link.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-016",
+    "type": "community_issue",
+    "title": "JayJay3071/nbt-android-auto issue 68",
+    "url": "https://github.com/JayJay3071/nbt-android-auto/issues/68",
+    "version": "comment 7327967343 and 7656380814",
+    "accessed_at": "2026-12-25",
+    "notes": "2015 F30 ROUTE / F31 observations; community claims remain REPORTED.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-017",
+    "type": "community_issue",
+    "title": "JayJay3071/nbt-android-auto issue 90",
+    "url": "https://github.com/JayJay3071/nbt-android-auto/issues/90",
+    "version": "issue thread",
+    "accessed_at": "2026-12-25",
+    "notes": "Additional EntryNav variant discussion; secondary claims.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-018",
+    "type": "community_repo",
+    "title": "XanderSDK33 EntryNav1 reverse-engineering repository",
+    "url": "https://github.com/XanderSDK33/bmw-entrynav1--entrynav-reverse-engineering",
+    "version": "main branch / README",
+    "accessed_at": "2026-12-25",
+    "notes": "Public hardware/firmware claims; no firmware files imported.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-019",
+    "type": "community_issue",
+    "title": "XanderSDK33 repository issue 1",
+    "url": "https://github.com/XanderSDK33/bmw-entrynav1--entrynav-reverse-engineering/issues/1",
+    "version": "issue 1",
+    "accessed_at": "2026-12-25",
+    "notes": "F30 non-nav identifier report.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-020",
+    "type": "community_issue",
+    "title": "SimonRenggli1/entrynav1-carplay issue 1",
+    "url": "https://github.com/SimonRenggli1/entrynav1-carplay/issues/1",
+    "version": "issue 1",
+    "accessed_at": "2026-12-25",
+    "notes": "F30 2015 nav identifier report.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-021",
+    "type": "community_issue",
+    "title": "SimonRenggli1/entrynav1-carplay issue 2",
+    "url": "https://github.com/SimonRenggli1/entrynav1-carplay/issues/2",
+    "version": "issue 2",
+    "accessed_at": "2026-12-25",
+    "notes": "ARMv7/glibc QEMU/HMI work-in-progress report; separate HU_ENTRY CarPlay demo.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-022",
+    "type": "community_repo",
+    "title": "mahmoodali-01/entrynav1-carplay",
+    "url": "https://github.com/mahmoodali-01/entrynav1-carplay",
+    "version": "b635db68c363c46df31a41ae3d3b93de97d468c0",
+    "accessed_at": "2026-12-25",
+    "notes": "MIT-licensed docs/source reviewed; no proprietary firmware imported or executed.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-023",
+    "type": "community_repo",
+    "title": "mahmoodali-01 HMI-PROFILE.md",
+    "url": "https://github.com/mahmoodali-01/entrynav1-carplay/blob/b635db68c363c46df31a41ae3d3b93de97d468c0/docs/HMI-PROFILE.md",
+    "version": "b635db68",
+    "accessed_at": "2026-12-25",
+    "notes": "130.026.001 SWFL 225E/2466/2465 ABI, HMI dependencies and Early Video inventory.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-024",
+    "type": "community_repo",
+    "title": "mahmoodali-01 STATIC-ANALYSIS.md",
+    "url": "https://github.com/mahmoodali-01/entrynav1-carplay/blob/b635db68c363c46df31a41ae3d3b93de97d468c0/docs/STATIC-ANALYSIS.md",
+    "version": "b635db68",
+    "accessed_at": "2026-12-25",
+    "notes": "Offline extraction counts and F48 identifier report.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-025",
+    "type": "community_repo",
+    "title": "mahmoodali-01 FRAMEWORK.md",
+    "url": "https://github.com/mahmoodali-01/entrynav1-carplay/blob/b635db68c363c46df31a41ae3d3b93de97d468c0/docs/FRAMEWORK.md",
+    "version": "b635db68",
+    "accessed_at": "2026-12-25",
+    "notes": "HmiMain3D video/remote HMI/audio observations and no native launch path.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-026",
+    "type": "community_issue",
+    "title": "RFQ-derived alpayhuzur hardware quote in EntryNav community thread",
+    "url": "docs/hardware.md#external-public-research-reported-2026-12-25",
+    "version": "secondary quote excerpt",
+    "accessed_at": "2026-12-25",
+    "notes": "Secondary RFQ quote excerpt; not independently verified.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-027",
+    "type": "web_reference",
+    "title": "EntryNavLab source comparison of emulator/firmware projects",
+    "url": "docs/firmware-sources.md",
+    "version": "2026-12-24",
+    "accessed_at": "2026-12-25",
+    "notes": "Covers IDEmu, IDEmuEx, NBTFoundry, BMW-NBT-Emulator and official ISTA/AOS documentation limits.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-028",
+    "type": "web_reference",
+    "title": "GENIVI gdp-hmi reference controller",
+    "url": "https://github.com/GENIVI/gdp-hmi/blob/master/src/gdp-hmi-controller.cpp",
+    "version": "master",
+    "accessed_at": "2026-12-25",
+    "notes": "Public reference for surface/focus concepts; not a binary compatibility proof.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-029",
+    "type": "local_test",
+    "title": "EntryNavLab synthetic tests and validation tools",
+    "url": "tests/",
+    "version": "phase 3",
+    "accessed_at": "2026-12-25",
+    "notes": "Synthetic-only tests for TOL parser, knowledge base and tracker; no original code executed.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-030",
+    "type": "vendor_document",
+    "title": "BMW ISTA/AOS technical information",
+    "url": "https://bmwtechinfo.bmwgroup.com/tisUI/assets/site_information.pdf#page=6",
+    "version": "ISTA/AOS pages",
+    "accessed_at": "2026-12-25",
+    "notes": "Separate ISTA client/programming data; no proof of arbitrary historical offline data access.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-031",
+    "type": "vendor_document",
+    "title": "Apple WWDC 2016 CarPlay systems requirements (secondary reference)",
+    "url": "https://devstreaming-cdn.apple.com/videos/wwdc/2016/722x2eefo3u2rp8k8qs/722/722_developing_carplay_systems_part_1.pdf?dl=1#page=53",
+    "version": "WWDC16 session 722",
+    "accessed_at": "2026-12-25",
+    "notes": "Secondary requirement reference cited by external research; no hardware test.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-032",
+    "type": "community_issue",
+    "title": "NBT #68 comment on UPD07041 inspection",
+    "url": "https://github.com/JayJay3071/nbt-android-auto/issues/68#issuecomment-7327967343",
+    "version": "comment 7327967343",
+    "accessed_at": "2026-12-25",
+    "notes": "Community observation of ARM32 and Apple libraries; independently corroborated in UPD07041 inventory.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-033",
+    "type": "community_repo",
+    "title": "mahmoodali-01 RECEIVER-LAB.md and CAPABILITY-AUDIT.md",
+    "url": "https://github.com/mahmoodali-01/entrynav1-carplay/blob/b635db68c363c46df31a41ae3d3b93de97d468c0/docs/RECEIVER-LAB.md",
+    "version": "b635db68",
+    "accessed_at": "2026-12-25",
+    "notes": "HMI/plugin/video limitation context.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-034",
+    "type": "community_repo",
+    "title": "mahmoodali-01 COMPATIBILITY.md",
+    "url": "https://github.com/mahmoodali-01/entrynav1-carplay/blob/b635db68c363c46df31a41ae3d3b93de97d468c0/docs/COMPATIBILITY.md",
+    "version": "b635db68",
+    "accessed_at": "2026-12-25",
+    "notes": "Comparison matrix across EntryNav1 and successor projects.",
+    "privacy": "public"
+  },
+  {
+    "id": "S-035",
+    "type": "local_test",
+    "title": "Owner-supplied diagnostic baseline (no personal images stored)",
+    "url": "local:owner-diagnostic-baseline",
+    "version": "HWEL 00002747-004.001.007",
+    "accessed_at": "2026-12-25",
+    "notes": "Photo-derived identifiers recorded in docs/hardware.md; no images or VIN copied.",
+    "privacy": "public"
+  }
+]

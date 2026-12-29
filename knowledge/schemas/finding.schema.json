@@ -1,0 +1,162 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "finding.schema.json",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "area",
+    "evidence",
+    "version_scope",
+    "claim",
+    "observation",
+    "sources",
+    "limitations",
+    "privacy"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^FW-[0-9]{3}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 3
+    },
+    "area": {
+      "type": "string",
+      "minLength": 2
+    },
+    "evidence": {
+      "type": "string",
+      "enum": [
+        "CONFIRMED",
+        "REPORTED",
+        "INFERRED",
+        "HYPOTHESIS",
+        "UNKNOWN"
+      ]
+    },
+    "version_scope": {
+      "type": "object",
+      "properties": {
+        "scope": {
+          "type": "string",
+          "enum": [
+            "target",
+            "cross-version",
+            "comparison",
+            "unknown",
+            "variant"
+          ]
+        },
+        "platform_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "updates": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "swfl": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "software": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "versions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "scope"
+      ],
+      "additionalProperties": false
+    },
+    "claim": {
+      "type": "string",
+      "minLength": 10
+    },
+    "observation": {
+      "type": "string",
+      "minLength": 10
+    },
+    "interpretation": {
+      "type": "string"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^S-[0-9]{3}$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 3
+      },
+      "minItems": 1
+    },
+    "open_questions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "related": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "supersedes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "supplemented_by": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "privacy": {
+      "type": "string",
+      "enum": [
+        "public"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

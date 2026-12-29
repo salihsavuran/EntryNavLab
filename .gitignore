@@ -38,3 +38,4 @@ reports/*
 *credentials*
 __pycache__/
 .venv/
+!reports/research-validation.json

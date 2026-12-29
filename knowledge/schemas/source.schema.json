@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "source.schema.json",
+  "type": "object",
+  "required": [
+    "id",
+    "type",
+    "title",
+    "version",
+    "accessed_at",
+    "privacy"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^S-[0-9]{3}$"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "vendor_document",
+        "firmware_static",
+        "local_test",
+        "community_issue",
+        "community_repo",
+        "web_reference"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 3
+    },
+    "url": {
+      "type": "string",
+      "minLength": 1
+    },
+    "artifact_id": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "commit": {
+      "type": "string"
+    },
+    "accessed_at": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "privacy": {
+      "type": "string",
+      "enum": [
+        "public",
+        "restricted"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

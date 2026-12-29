@@ -1,0 +1,311 @@
+[
+  {
+    "conflict_id": "C-001",
+    "topic": "SoC-Generation der EntryNav1-HU",
+    "positions": [
+      {
+        "finding_id": "FW-020",
+        "source_ids": [
+          "S-022",
+          "S-023",
+          "S-024"
+        ],
+        "variant_ids": [
+          "EN1-F48-2016-1703-004003003"
+        ],
+        "claim": "F48 130.026.001: Candera/Tegra2-Framebuffer-Klassen und Tegra20-SPDIF-Modul sprechen für Tegra 2/T20.",
+        "evidence": "REPORTED"
+      },
+      {
+        "finding_id": "FW-011",
+        "source_ids": [
+          "S-018"
+        ],
+        "variant_ids": [
+          "EN1-F31-2015-19FA-004002001"
+        ],
+        "claim": "F31 10/2015: Tegra 3/T30 behauptet (TEGRA_R19064A, NVIDIA-OUI).",
+        "evidence": "REPORTED"
+      },
+      {
+        "finding_id": "FW-020",
+        "source_ids": [
+          "S-015",
+          "S-026"
+        ],
+        "variant_ids": [
+          "EN1-F10-2015-ESoC3"
+        ],
+        "claim": "RFQ-Zitat: ESoC3 dual-core Cortex-A9 1 GHz, 1 GB DDR2.",
+        "evidence": "REPORTED"
+      }
+    ],
+    "status": "open",
+    "discriminating_evidence": "HWEL-/Board-gebundene Chip-Markings, Boardfotos oder autorisierte BOM zu 00002747-004.001.007.",
+    "privacy": "public"
+  },
+  {
+    "conflict_id": "C-002",
+    "topic": "Speichergrößen und Speichermedien",
+    "positions": [
+      {
+        "finding_id": "FW-011",
+        "source_ids": [
+          "S-018"
+        ],
+        "variant_ids": [
+          "EN1-F31-2015-19FA-004002001"
+        ],
+        "claim": "XanderSDK33: Toshiba eMMC ca. 4 GB, Micron NAND unbekannt.",
+        "evidence": "REPORTED"
+      },
+      {
+        "finding_id": "FW-020",
+        "source_ids": [
+          "S-015",
+          "S-026"
+        ],
+        "variant_ids": [
+          "EN1-F10-2015-ESoC3"
+        ],
+        "claim": "RFQ-Zitat: 1 GB DDR2, 512 MB NAND, 16 GB eMMC.",
+        "evidence": "REPORTED"
+      }
+    ],
+    "status": "open",
+    "discriminating_evidence": "Board-BOM, Chip-Markings mit Kapazitätsdaten oder autorisierter Speicherauszug.",
+    "privacy": "public"
+  },
+  {
+    "conflict_id": "C-003",
+    "topic": "Debug-UART-Zugang",
+    "positions": [
+      {
+        "finding_id": "FW-020",
+        "source_ids": [
+          "S-015",
+          "S-026"
+        ],
+        "variant_ids": [
+          "EN1-F10-2015-ESoC3"
+        ],
+        "claim": "RFQ-Zitat: Fakra-Debug-UART Pin 11 RX / 14 TX / 16 GND.",
+        "evidence": "REPORTED"
+      },
+      {
+        "finding_id": "FW-011",
+        "source_ids": [
+          "S-018"
+        ],
+        "variant_ids": [
+          "EN1-F31-2015-19FA-004002001"
+        ],
+        "claim": "XanderSDK33: keine async-Konsole an erreichbaren Board-Punkten, vermutet auf VCM-Kante.",
+        "evidence": "REPORTED"
+      }
+    ],
+    "status": "open",
+    "discriminating_evidence": "Pin-/Signal-Messung an der passenden Board-Revision oder autorisierte Schematics.",
+    "privacy": "public"
+  },
+  {
+    "conflict_id": "C-004",
+    "topic": "Betriebssystem/Middleware",
+    "positions": [
+      {
+        "finding_id": "FW-020",
+        "source_ids": [
+          "S-033"
+        ],
+        "variant_ids": [
+          "EN1-F31-2015-19FA-004002001"
+        ],
+        "claim": "Ältere Community-Diskussion erwähnt QNX als Möglichkeit.",
+        "evidence": "REPORTED"
+      },
+      {
+        "finding_id": "FW-005",
+        "source_ids": [
+          "S-013",
+          "S-001"
+        ],
+        "variant_ids": [
+          "EN1-F20-2015-2747-004001007"
+        ],
+        "claim": "Earlystarter/Updates belegen Linux, glibc/ELF und Wind-River-Kernelpfade 3.1.10.",
+        "evidence": "CONFIRMED"
+      }
+    ],
+    "status": "resolved_by_new_evidence",
+    "discriminating_evidence": "Statische Linux-Binaries und Bootpfade widerlegen QNX für die geprüften EntryNav1-Softwarestände; GENIVI-/Middleware-Version bleibt offen.",
+    "privacy": "public"
+  },
+  {
+    "conflict_id": "C-005",
+    "topic": "Non-Nav-Bezeichnung und SWFL-Familie",
+    "positions": [
+      {
+        "finding_id": "FW-002",
+        "source_ids": [
+          "S-035",
+          "S-001"
+        ],
+        "variant_ids": [
+          "EN1-F20-2015-2747-004001007"
+        ],
+        "claim": "Ziel zeigt HU_ENTRYNAV/ID4 ohne Nav-Menü; SWFL 00002466-100.011.001.",
+        "evidence": "CONFIRMED"
+      },
+      {
+        "finding_id": "FW-020",
+        "source_ids": [
+          "S-018",
+          "S-019"
+        ],
+        "variant_ids": [
+          "EN1-F30-2017-19F8-004003003-nonav"
+        ],
+        "claim": "Community: evtl. HU_ENTRY (Non-Nav) oder andere SWFL-Familie (2250/2466).",
+        "evidence": "REPORTED"
+      }
+    ],
+    "status": "open",
+    "discriminating_evidence": "Vollständige SWFL-/SVT-Liste und Teilekatalog für 00002747-004.001.007.",
+    "privacy": "public"
+  },
+  {
+    "conflict_id": "C-006",
+    "topic": "CarPlay-/iAP2-Eignung",
+    "positions": [
+      {
+        "finding_id": "FW-010",
+        "source_ids": [
+          "S-007",
+          "S-032"
+        ],
+        "variant_ids": [
+          "EN1-F20-2015-2747-004001007"
+        ],
+        "claim": "Apple-Plugin = iAP/iPod-Out/DRM; keine iAP2-/CarPlay-Spur in geprüften Updates.",
+        "evidence": "CONFIRMED"
+      },
+      {
+        "finding_id": "FW-020",
+        "source_ids": [
+          "S-022",
+          "S-025"
+        ],
+        "variant_ids": [
+          "EN1-F48-2016-1703-004003003"
+        ],
+        "claim": "Externe Analyse findet ebenfalls kein iAP2/CarPlay und keine wired Role-Switch-Implementierung.",
+        "evidence": "REPORTED"
+      }
+    ],
+    "status": "resolved_by_new_evidence",
+    "discriminating_evidence": "CarPlay ist für die geprüften Pakete nicht belegt; andere Pakete/Basis und physische Rolle bleiben offen (FW-008/FW-010).",
+    "privacy": "public"
+  },
+  {
+    "conflict_id": "C-007",
+    "topic": "SWFL-Anwendbarkeit von UPD07032 vs UPD07041",
+    "positions": [
+      {
+        "finding_id": "FW-002",
+        "source_ids": [
+          "S-001",
+          "S-006"
+        ],
+        "variant_ids": [
+          "EN1-F20-2015-2747-004001007"
+        ],
+        "claim": "UPD07032 akzeptiert SWFL 00002466-100.011.001 und liefert die fotografierten MV/TV/HV-Versionen.",
+        "evidence": "CONFIRMED"
+      },
+      {
+        "finding_id": "FW-002",
+        "source_ids": [
+          "S-002",
+          "S-006"
+        ],
+        "variant_ids": [
+          "EN1-F20-2015-2747-004001007"
+        ],
+        "claim": "UPD07041 verlangt für SWFL 00002466 exakt 110.002.002 und passt daher nicht zur fotografierten 100.011.001-Basis.",
+        "evidence": "CONFIRMED"
+      }
+    ],
+    "status": "resolved_by_new_evidence",
+    "discriminating_evidence": "SWIP-Bedingungen statisch ausgewertet; keine Installation durchgeführt.",
+    "privacy": "public",
+    "resolution_note": "UPD07041-Mismatch und UPD07032-Match sind statisch geklärt; keine Installation durchgeführt."
+  },
+  {
+    "conflict_id": "C-008",
+    "topic": "TOL-USB-Export Verschlüsselungs-/Prüfsummen-Details",
+    "positions": [
+      {
+        "finding_id": "FW-018",
+        "source_ids": [
+          "S-010"
+        ],
+        "variant_ids": [
+          "EN1-F20-2015-2747-004001007"
+        ],
+        "claim": "Phase-2-Zusammenfassung nannte Encryption/MD5-Referenzen und noch nicht vollständig aufgelöstes Format.",
+        "evidence": "CONFIRMED"
+      },
+      {
+        "finding_id": "FW-021",
+        "source_ids": [
+          "S-010",
+          "S-029"
+        ],
+        "variant_ids": [
+          "EN1-F20-2015-2747-004001007"
+        ],
+        "claim": "Phase-3-Rekonstruktion: Exportdatei = AES-128-CBC + zlib + XML mit HMAC-SHA256; MD5-/Encryption-Referenzen betreffen getrennte Persistenz-/Lizenzpfade.",
+        "evidence": "CONFIRMED"
+      }
+    ],
+    "status": "resolved_by_new_evidence",
+    "discriminating_evidence": "Ghidra-Callgraph/Writer-Funktionen; FW-018 bleibt erhalten und wird durch FW-021 präzisiert.",
+    "resolution_note": "Kein Überschreiben; FW-021 ergänzt FW-018.",
+    "privacy": "public"
+  },
+  {
+    "conflict_id": "C-009",
+    "topic": "CEConn-D-Bus-Methodenmenge und usb_test_start-Argumentreihenfolge",
+    "positions": [
+      {
+        "finding_id": "FW-014",
+        "source_ids": [
+          "S-007",
+          "S-008",
+          "S-009"
+        ],
+        "variant_ids": [
+          "EN1-F20-2015-2747-004001007"
+        ],
+        "claim": "FW-014 beschrieb u. a. info__get_caps als D-Bus-Methode und nannte die usb_test_start-Folge handle,kdz_product_id,kdz_vendor_id,sia_product_id,sia_vendor_id.",
+        "evidence": "CONFIRMED"
+      },
+      {
+        "finding_id": "FW-022",
+        "source_ids": [
+          "S-007",
+          "S-008"
+        ],
+        "variant_ids": [
+          "EN1-F20-2015-2747-004001007"
+        ],
+        "claim": "Introspection-Tabelle exportiert zehn Info_Get*-Methoden (ohne Info_GetCaps) und nennt die usb_test_start-Argumente in der Reihenfolge p_kdz_vendor_id, p_kdz_product_id, p_sia_vendor_id, p_sia_product_id; FW-014 bleibt als frühere Zusammenfassung erhalten.",
+        "evidence": "CONFIRMED"
+      }
+    ],
+    "status": "resolved_by_new_evidence",
+    "discriminating_evidence": "Statische Introspection-Strings und Funktionssignaturen; FW-014 wird nicht überschrieben, sondern durch FW-022 präzisiert.",
+    "resolution_note": "Maschinenlesbare Spezifikation in knowledge/interface-specifications.json ist maßgeblich für die Introspection-Reihenfolge.",
+    "privacy": "public"
+  }
+]

@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "conflict.schema.json",
+  "type": "object",
+  "required": [
+    "conflict_id",
+    "topic",
+    "positions",
+    "status",
+    "discriminating_evidence",
+    "privacy"
+  ],
+  "properties": {
+    "conflict_id": {
+      "type": "string",
+      "pattern": "^C-[0-9]{3}$"
+    },
+    "topic": {
+      "type": "string"
+    },
+    "positions": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": [
+          "finding_id",
+          "claim",
+          "evidence"
+        ],
+        "properties": {
+          "finding_id": {
+            "type": "string"
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "variant_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "claim": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "string",
+            "enum": [
+              "CONFIRMED",
+              "REPORTED",
+              "INFERRED",
+              "HYPOTHESIS",
+              "UNKNOWN"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "open",
+        "resolved_by_new_evidence",
+        "unresolvable_with_current_data"
+      ]
+    },
+    "discriminating_evidence": {
+      "type": "string"
+    },
+    "resolution_note": {
+      "type": "string"
+    },
+    "privacy": {
+      "type": "string",
+      "enum": [
+        "public"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

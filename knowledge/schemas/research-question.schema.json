@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "research-question.schema.json",
+  "type": "object",
+  "required": [
+    "question_id",
+    "question",
+    "priority",
+    "status",
+    "needed_evidence",
+    "related_findings",
+    "privacy"
+  ],
+  "properties": {
+    "question_id": {
+      "type": "string",
+      "pattern": "^RQ-[0-9]{3}$"
+    },
+    "question": {
+      "type": "string",
+      "minLength": 10
+    },
+    "priority": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "open",
+        "blocked",
+        "in_progress",
+        "resolved"
+      ]
+    },
+    "needed_evidence": {
+      "type": "string"
+    },
+    "related_findings": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "related_conflicts": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "next_step": {
+      "type": "string"
+    },
+    "privacy": {
+      "type": "string",
+      "enum": [
+        "public"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

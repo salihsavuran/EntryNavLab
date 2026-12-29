@@ -1,0 +1,230 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "firmware-matrix.schema.json",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "generated_at",
+    "updates",
+    "target_packages",
+    "swfl_catalog",
+    "privacy"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "generated_at": {
+      "type": "string"
+    },
+    "updates": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "artifact_id",
+          "url",
+          "size",
+          "sha256",
+          "packages",
+          "summary"
+        ],
+        "properties": {
+          "artifact_id": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "size": {
+            "type": "integer"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "readme": {
+            "type": "object"
+          },
+          "swip": {
+            "type": "object"
+          },
+          "packages": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "version",
+                "subsystem",
+                "file",
+                "file_size",
+                "payload_file_count"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "version": {
+                  "type": "string"
+                },
+                "subsystem": {
+                  "type": "string"
+                },
+                "file": {
+                  "type": "string"
+                },
+                "file_size": {
+                  "type": "integer"
+                },
+                "file_sha256": {
+                  "type": "string"
+                },
+                "payload_file_count": {
+                  "type": "integer"
+                },
+                "elf_entry_count": {
+                  "type": "integer"
+                },
+                "res_reqs": {
+                  "type": "string"
+                },
+                "hwel_word_present": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "summary": {
+            "type": "object"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "target_packages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "update",
+          "package_id",
+          "version",
+          "role",
+          "evidence",
+          "sources"
+        ],
+        "properties": {
+          "update": {
+            "type": "string"
+          },
+          "package_id": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          },
+          "subsystem": {
+            "type": "string"
+          },
+          "file": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "string",
+            "enum": [
+              "CONFIRMED",
+              "REPORTED",
+              "INFERRED",
+              "HYPOTHESIS",
+              "UNKNOWN"
+            ]
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "swfl_catalog": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "swfl_id",
+          "version",
+          "role",
+          "evidence",
+          "sources",
+          "limitations"
+        ],
+        "properties": {
+          "swfl_id": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string"
+          },
+          "labels": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "platform_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "evidence": {
+            "type": "string",
+            "enum": [
+              "CONFIRMED",
+              "REPORTED",
+              "INFERRED",
+              "HYPOTHESIS",
+              "UNKNOWN"
+            ]
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "limitations": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "privacy": {
+      "type": "string",
+      "enum": [
+        "public"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "dependency-matrix.schema.json",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "generated_at",
+    "summary",
+    "dependencies",
+    "privacy"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "generated_at": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "dependencies": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "component",
+          "kind",
+          "expected_paths",
+          "needed_by",
+          "present_in_update_corpus",
+          "provider_status",
+          "evidence",
+          "sources",
+          "limitations",
+          "privacy"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^DEP-[0-9]{3}$"
+          },
+          "component": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "binary",
+              "shared_library",
+              "service_unit",
+              "config",
+              "protocol_service",
+              "toolchain"
+            ]
+          },
+          "expected_paths": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "needed_by": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "present_in_update_corpus": {
+            "type": "boolean"
+          },
+          "provider_status": {
+            "type": "string",
+            "enum": [
+              "present",
+              "missing",
+              "reported_external",
+              "unknown"
+            ]
+          },
+          "abi": {
+            "type": "object"
+          },
+          "evidence": {
+            "type": "string",
+            "enum": [
+              "CONFIRMED",
+              "REPORTED",
+              "INFERRED",
+              "HYPOTHESIS",
+              "UNKNOWN"
+            ]
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "limitations": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "privacy": {
+            "type": "string",
+            "enum": [
+              "public"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "privacy": {
+      "type": "string",
+      "enum": [
+        "public"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

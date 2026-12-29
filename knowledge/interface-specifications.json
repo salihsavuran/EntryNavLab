@@ -1,0 +1,1078 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-25",
+  "services": [
+    {
+      "id": "svc.ceconn.devinfo",
+      "bus": "system",
+      "service": "com.magnetimarelli.EntryNav.CEConn",
+      "object_path": "/com/magnetimarelli/EntryNav/CEConn/devInfo",
+      "interface": "com.magnetimarelli.EntryNav.CEConn.devInfo",
+      "methods": [
+        {
+          "name": "Info_GetBatteryLevel",
+          "in": [
+            {
+              "name": "handle",
+              "type": "u",
+              "semantic": "device handle"
+            }
+          ],
+          "out": [
+            {
+              "name": "p_batterylevel",
+              "type": "i",
+              "semantic": "battery level"
+            },
+            {
+              "name": "STATUS",
+              "type": "i",
+              "semantic": "CEConn status code"
+            }
+          ],
+          "evidence": "CONFIRMED",
+          "notes": "C wrapper int* output; log labels battery level."
+        },
+        {
+          "name": "Info_GetConnectedDevices",
+          "in": [],
+          "out": [
+            {
+              "name": "p_devices_number",
+              "type": "i",
+              "semantic": "number of handles"
+            },
+            {
+              "name": "p_devices_handles",
+              "type": "au",
+              "semantic": "array of connected device handles"
+            },
+            {
+              "name": "STATUS",
+              "type": "i",
+              "semantic": "CEConn status code"
+            }
+          ],
+          "evidence": "CONFIRMED",
+          "notes": "C wrapper GArray of uint; if no devices returns synthetic zero entry with error -1."
+        },
+        {
+          "name": "Info_GetConnectionStatus",
+          "in": [
+            {
+              "name": "handle",
+              "type": "u",
+              "semantic": "device handle"
+            }
+          ],
+          "out": [
+            {
+              "name": "p_status",
+              "type": "(i)",
+              "semantic": "GValueArray containing connection status int"
+            },
+            {
+              "name": "STATUS",
+              "type": "i",
+              "semantic": "CEConn status code"
+            }
+          ],
+          "evidence": "CONFIRMED",
+          "notes": "Generated wrapper uses GValueArray(1); exact wire type parentheses inferred from dbus-glib marshalling."
+        },
+        {
+          "name": "Info_GetDeviceInfo",
+          "in": [
+            {
+              "name": "handle",
+              "type": "u",
+              "semantic": "device handle"
+            }
+          ],
+          "out": [
+            {
+              "name": "p_info",
+              "type": "(u(i)usuuyyyuuusss)",
+              "semantic": "device info struct: handle, wrapped device_type(i), flags, hardware, port_id, usb_version, class/subclass/protocol(yyy), idVendor/idProduct/deviceRelease(uuu), manufacturer/product/serial(sss)"
+            },
+            {
+              "name": "STATUS",
+              "type": "i",
+              "semantic": "CEConn status code"
+            }
+          ],
+          "evidence": "CONFIRMED",
+          "notes": "The (i) field wraps device_type as a one-int GValueArray; values populated by CECONN_DEVINFO_info__get_device_info."
+        },
+        {
+          "name": "Info_GetDeviceName",
+          "in": [
+            {
+              "name": "handle",
+              "type": "u"
+            }
+          ],
+          "out": [
+            {
+              "name": "p_device_name",
+              "type": "s"
+            },
+            {
+              "name": "STATUS",
+              "type": "i"
+            }
+          ],
+          "evidence": "CONFIRMED"
+        },
+        {
+          "name": "Info_GetFirmwareVersion",
+          "in": [
+            {
+              "name": "handle",
+              "type": "u"
+            }
+          ],
+          "out": [
+            {
+              "name": "p_major_version_number",
+              "type": "i"
+            },
+            {
+              "name": "p_minor_version_number",
+              "type": "i"
+            },
+            {
+              "name": "p_revision_version_number",
+              "type": "i"
+            },
+            {
+              "name": "STATUS",
+              "type": "i"
+            }
+          ],
+          "evidence": "CONFIRMED"
+        },
+        {
+          "name": "Info_GetLingoVersion",
+          "in": [
+            {
+              "name": "handle",
+              "type": "u"
+            },
+            {
+              "name": "p_lingo",
+              "type": "i",
+              "semantic": "requested lingo identifier (by-value C int)"
+            }
+          ],
+          "out": [
+            {
+              "name": "p_revision_version",
+              "type": "i"
+            },
+            {
+              "name": "p_major_version",
+              "type": "i"
+            },
+            {
+              "name": "p_minor_version",
+              "type": "i"
+            },
+            {
+              "name": "STATUS",
+              "type": "i"
+            }
+          ],
+          "evidence": "CONFIRMED",
+          "notes": "Argument names/order from introspection table; wrapper log labels earlier three outputs as lingo/major/minor, retained as ambiguity."
+        },
+        {
+          "name": "Info_GetModelName",
+          "in": [
+            {
+              "name": "handle",
+              "type": "u"
+            }
+          ],
+          "out": [
+            {
+              "name": "p_device_model_name",
+              "type": "s"
+            },
+            {
+              "name": "STATUS",
+              "type": "i"
+            }
+          ],
+          "evidence": "CONFIRMED"
+        },
+        {
+          "name": "Info_GetSampleRate",
+          "in": [
+            {
+              "name": "handle",
+              "type": "u"
+            }
+          ],
+          "out": [
+            {
+              "name": "p_rate",
+              "type": "x",
+              "semantic": "64-bit sample rate"
+            },
+            {
+              "name": "STATUS",
+              "type": "i"
+            }
+          ],
+          "evidence": "CONFIRMED",
+          "notes": "C wrapper long long*."
+        },
+        {
+          "name": "Info_GetSerialNumber",
+          "in": [
+            {
+              "name": "handle",
+              "type": "u"
+            }
+          ],
+          "out": [
+            {
+              "name": "p_device_serial_number",
+              "type": "s"
+            },
+            {
+              "name": "STATUS",
+              "type": "i"
+            }
+          ],
+          "evidence": "CONFIRMED"
+        }
+      ],
+      "signals": [
+        "DeviceAttached",
+        "DeviceDetached",
+        "EventNotification",
+        "PlayTimeChangedEventNotification"
+      ],
+      "signature_note": "Method names are Info_Get* in the introspection table; internal C wrappers use CECONN_DEVINFO_info__*. Info_GetCaps exists internally in C_Interface but has no D-Bus introspection entry in the 110.005.011 binary.",
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-007",
+        "S-009"
+      ],
+      "limitations": [
+        "No live bus introspection; signatures reconstructed from dbus-glib tables/marshallers.",
+        "Service is exported on system bus per custom.conf DBUS=SYSTEM; runtime policy unverified."
+      ],
+      "privacy": "public"
+    },
+    {
+      "id": "svc.ceconn.diag",
+      "bus": "system",
+      "service": "com.magnetimarelli.EntryNav.CEConn.Diag",
+      "object_path": "/com/magnetimarelli/EntryNav/CEConn/Diag/diagnosis",
+      "interface": "com.magnetimarelli.EntryNav.CEConn.Diag.diagnosis",
+      "methods": [
+        {
+          "name": "Diag_USBHubTestStatus",
+          "in": [
+            {
+              "name": "handle",
+              "type": "u",
+              "semantic": "diagnostic handle"
+            }
+          ],
+          "out": [
+            {
+              "name": "p_kdz_hubtest_result",
+              "type": "y",
+              "semantic": "KDZ hub test result byte"
+            },
+            {
+              "name": "p_sia_hubtest_result",
+              "type": "y",
+              "semantic": "SIA hub test result byte"
+            },
+            {
+              "name": "ret_value",
+              "type": "(u(i))",
+              "semantic": "handle + status wrapper"
+            }
+          ],
+          "evidence": "CONFIRMED",
+          "notes": "C callback returns status; 0xff on failure/error; default result 1 when callback missing."
+        },
+        {
+          "name": "Diag_USBStackInfoStatus",
+          "in": [
+            {
+              "name": "handle",
+              "type": "u"
+            },
+            {
+              "name": "p_devicetype",
+              "type": "y",
+              "semantic": "1..4 selects stack info slot; otherwise OUT_OF_RANGE"
+            }
+          ],
+          "out": [
+            {
+              "name": "p_01_stackinfo",
+              "type": "(uuyyuuuuuyy)"
+            },
+            {
+              "name": "p_02_stackinfo",
+              "type": "(uuyyuuuuuyy)"
+            },
+            {
+              "name": "p_03_stackinfo",
+              "type": "(uuyyuuuuuyy)"
+            },
+            {
+              "name": "p_04_stackinfo",
+              "type": "(uuyyuuuuuyy)"
+            },
+            {
+              "name": "ret_value",
+              "type": "(u(i))"
+            }
+          ],
+          "evidence": "CONFIRMED",
+          "notes": "Callback signature t_status (*)(uchar, t_usb_stack_info*, t_usb_stack_info*, t_usb_stack_info*, t_usb_stack_info*); defaults when unset/error."
+        },
+        {
+          "name": "Diag_USBTestStart",
+          "in": [
+            {
+              "name": "handle",
+              "type": "u"
+            },
+            {
+              "name": "p_kdz_vendor_id",
+              "type": "u",
+              "semantic": "expected KDZ vendor ID"
+            },
+            {
+              "name": "p_kdz_product_id",
+              "type": "u",
+              "semantic": "expected KDZ product ID"
+            },
+            {
+              "name": "p_sia_vendor_id",
+              "type": "u",
+              "semantic": "expected SIA vendor ID"
+            },
+            {
+              "name": "p_sia_product_id",
+              "type": "u",
+              "semantic": "expected SIA product ID"
+            }
+          ],
+          "out": [
+            {
+              "name": "ret_value",
+              "type": "(u(i))"
+            }
+          ],
+          "evidence": "CONFIRMED",
+          "notes": "Introspection table order is vendor_id before product_id; log strings label product before vendor; conflict C-009. Stores IDs in configured files."
+        },
+        {
+          "name": "Diag_USBTestResult",
+          "in": [
+            {
+              "name": "handle",
+              "type": "u"
+            }
+          ],
+          "out": [
+            {
+              "name": "p_sia_result",
+              "type": "y"
+            },
+            {
+              "name": "p_sia_stored_vendor_id",
+              "type": "u"
+            },
+            {
+              "name": "p_sia_stored_product_id",
+              "type": "u"
+            },
+            {
+              "name": "p_sia_detected_vendor_id",
+              "type": "u"
+            },
+            {
+              "name": "p_sia_detected_product_id",
+              "type": "u"
+            },
+            {
+              "name": "p_sia_detected_vendor_str",
+              "type": "s"
+            },
+            {
+              "name": "p_kdz_result",
+              "type": "y"
+            },
+            {
+              "name": "p_kdz_stored_vendor_id",
+              "type": "u"
+            },
+            {
+              "name": "p_kdz_stored_product_id",
+              "type": "u"
+            },
+            {
+              "name": "p_kdz_detected_vendor_id",
+              "type": "u"
+            },
+            {
+              "name": "p_kdz_detected_product_id",
+              "type": "u"
+            },
+            {
+              "name": "p_kdz_detected_vendor_str",
+              "type": "s"
+            },
+            {
+              "name": "ret_value",
+              "type": "(u(i))"
+            }
+          ],
+          "evidence": "CONFIRMED",
+          "notes": "Header comment and strings order agree on SIA then KDZ order. Results are read from the registered USB device-info callback."
+        },
+        {
+          "name": "Diag_USBOvercurrent",
+          "in": [
+            {
+              "name": "handle",
+              "type": "u"
+            }
+          ],
+          "out": [
+            {
+              "name": "p_usb1_overcurrent_detected",
+              "type": "b"
+            },
+            {
+              "name": "p_usb2_overcurrent_detected",
+              "type": "b"
+            },
+            {
+              "name": "p_usb3_overcurrent_detected",
+              "type": "b"
+            },
+            {
+              "name": "ret_value",
+              "type": "(u(i))"
+            }
+          ],
+          "evidence": "CONFIRMED",
+          "notes": "Reads configured GPIO files /sys/class/gpio/gpio82|26|158/value; toggles DTCs when enabled."
+        }
+      ],
+      "signals": [],
+      "signature_note": "Method names and argument names come from libglueaddoninterface introspection strings; ret_value uses (u(i)) GValueArray status wrapper.",
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-008",
+        "S-009"
+      ],
+      "limitations": [
+        "Callbacks must be registered by the EntryNAV glue add-on; no live registration tested.",
+        "No D-Bus policy/systemd unit inspection."
+      ],
+      "privacy": "public"
+    },
+    {
+      "id": "svc.ceconn.psm",
+      "bus": "system",
+      "service": "com.windriver.PSM",
+      "object_path": "/com/windriver/PSM",
+      "interface": "com.windriver.PSM",
+      "methods": [
+        {
+          "name": "ClientStateChangeAllowed",
+          "in": [],
+          "out": [],
+          "evidence": "CONFIRMED",
+          "notes": "Method name observed in ConnStarter PSM client strings; full D-Bus signature not recovered."
+        },
+        {
+          "name": "ClientStateChangeRequested",
+          "in": [],
+          "out": [],
+          "evidence": "CONFIRMED",
+          "notes": "Method name observed in ConnStarter PSM client strings; full D-Bus signature not recovered."
+        }
+      ],
+      "signals": [],
+      "signature_note": "CEConn declares PSM client service com.windriver.CEConnPSM at /com/windriver/CEConnPSM; state-change handlers prestate_changed/state_change_complete observed.",
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-009",
+        "S-011"
+      ],
+      "limitations": [
+        "Method argument signatures not reconstructed.",
+        "PSM service presence/runtime behavior not tested."
+      ],
+      "privacy": "public"
+    },
+    {
+      "id": "svc.ceconn.hwvid",
+      "bus": "system",
+      "service": "com.windriver.variant1",
+      "object_path": "/com/windriver/variant1",
+      "interface": "com.windriver.variant1.Manager",
+      "methods": [],
+      "signals": [],
+      "signature_note": "Config also names unit com.windriver.variant1.Unit using org.freedesktop.DBus.Properties; variant/unit property access is dynamic.",
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-009"
+      ],
+      "limitations": [
+        "No method/property schema recovered."
+      ],
+      "privacy": "public"
+    },
+    {
+      "id": "svc.autosar.dem",
+      "bus": "system",
+      "service": "org.autosar.diagnostics.ddbser.demfw",
+      "object_path": "/org/autosar/diagnostics/ddbser/demfw",
+      "interface": "org.autosar.diagnostics.ddbser",
+      "methods": [
+        {
+          "name": "Dem_SetEventStatus_rpc",
+          "in": [],
+          "out": [],
+          "evidence": "CONFIRMED",
+          "notes": "Name referenced by C_CEConnClientDTC; exact signature not reconstructed."
+        },
+        {
+          "name": "Dem_ResetEventStatus",
+          "in": [],
+          "out": [],
+          "evidence": "CONFIRMED",
+          "notes": "Reset path referenced; exact suffix/signature not reconstructed."
+        }
+      ],
+      "signals": [],
+      "signature_note": "Configured in custom.conf/platform.conf; DTC codes 0xB7F8DA/0xB7F8AF/0xB7F8E6/0xB7F8D5.",
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-007",
+        "S-009"
+      ],
+      "limitations": [
+        "DEM instance presence on target base unverified.",
+        "No D-Bus call performed."
+      ],
+      "privacy": "public"
+    },
+    {
+      "id": "svc.connectivity.diag",
+      "bus": "system",
+      "service": "com.harman.CDRVEntryNavDiagnosis",
+      "object_path": "/com/harman/CDRVEntryNavDiagnosis",
+      "interface": "UNKNOWN",
+      "methods": [],
+      "signals": [],
+      "signature_note": "Connectivity also contains com.harman.DConnNBTBluetoothDiagnostics, DConnNBTTelematicDiagnostics, DConnNBTWlanDiagnostics and DConnNBTNtp; no method signatures or object paths fully reconstructed for those.",
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-010",
+        "S-011"
+      ],
+      "limitations": [
+        "Names only; method schema not recovered.",
+        "No direct CEConn client references found in Connectivity/ConnStarter; process relationship via system services is INFERRED/UNKNOWN."
+      ],
+      "privacy": "public"
+    },
+    {
+      "id": "svc.connstarter.appllauncher",
+      "bus": "system",
+      "service": "UNKNOWN",
+      "object_path": "/com/harman/ConnStarter/ApplLauncher",
+      "interface": "ConnStarter_ApplLauncher",
+      "methods": [],
+      "signals": [],
+      "signature_note": "ConnStarter strings show AppLauncher signals TaskStarted/TaskStopped and service requests via '%s.service'; also GENIVI AppL names org.GENIVI.AppL / /org/GENIVI/AppL.",
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-011"
+      ],
+      "limitations": [
+        "Bus service name and exact method argument schema not fully recovered."
+      ],
+      "privacy": "public"
+    }
+  ],
+  "signals": [
+    {
+      "id": "sig.devinfo.device_attached",
+      "service_id": "svc.ceconn.devinfo",
+      "name": "DeviceAttached",
+      "internal_name": "device_attached",
+      "args": [
+        {
+          "name": "device_info",
+          "type": "(u(i)usuuyyyuuusss)",
+          "semantic": "boxed device info struct (same 15-field layout as Info_GetDeviceInfo p_info)"
+        }
+      ],
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-007"
+      ],
+      "notes": "g_signal_new with g_cclosure_marshal_VOID__BOXED and one custom struct parameter; EmitGenericSignal builds GValueArray and emits it."
+    },
+    {
+      "id": "sig.devinfo.device_detached",
+      "service_id": "svc.ceconn.devinfo",
+      "name": "DeviceDetached",
+      "internal_name": "device_detached",
+      "args": [
+        {
+          "name": "device_info",
+          "type": "(u(i)usuuyyyuuusss)",
+          "semantic": "boxed device info struct"
+        }
+      ],
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-007"
+      ],
+      "notes": "Same GType/marshaller as DeviceAttached."
+    },
+    {
+      "id": "sig.devinfo.event_notification",
+      "service_id": "svc.ceconn.devinfo",
+      "name": "EventNotification",
+      "internal_name": "event_notification",
+      "args": [
+        {
+          "name": "handle",
+          "type": "u"
+        },
+        {
+          "name": "event_data",
+          "type": "(i)",
+          "semantic": "boxed single-int event payload"
+        }
+      ],
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-007"
+      ],
+      "notes": "g_signal_new uses custom ceconn_VOID__UINT_BOXED marshaller and two params (uint, struct(i)); logs also mention bus location/signal id, semantic field mapping not fully resolved."
+    },
+    {
+      "id": "sig.devinfo.play_time_changed",
+      "service_id": "svc.ceconn.devinfo",
+      "name": "PlayTimeChangedEventNotification",
+      "internal_name": "play_time_changed_event_notification",
+      "args": [
+        {
+          "name": "handle",
+          "type": "u"
+        },
+        {
+          "name": "time_info_1",
+          "type": "u"
+        },
+        {
+          "name": "time_info_2",
+          "type": "u"
+        }
+      ],
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-007"
+      ],
+      "notes": "g_signal_new with ceconn_VOID__UINT_UINT_UINT (3 uint params); EmitSignal_PlayTimeChangedEventNotification emits handle and two words from t_play_time_changed_event_payload."
+    }
+  ],
+  "state_machines": [
+    {
+      "id": "sm.ceconn.device_lifecycle",
+      "name": "CEConn device attach/event/detach and history",
+      "states": [
+        "detected",
+        "worker_created",
+        "plugin_loaded",
+        "device_attached_emitted",
+        "event_notification",
+        "device_detached_emitted",
+        "history_saved"
+      ],
+      "transitions": [
+        {
+          "from": "detected",
+          "to": "worker_created",
+          "event": "GenericDeviceManager assigns C_*DeviceWorker (MSD/MTP/PTP/Apple/Android/Serial/USB2Eth/BTDongle/NotSupported)"
+        },
+        {
+          "from": "worker_created",
+          "to": "plugin_loaded",
+          "event": "C_Engine instantiates plugin / C_Interface validates device"
+        },
+        {
+          "from": "plugin_loaded",
+          "to": "device_attached_emitted",
+          "event": "C_Engine::DeviceAttached sets C_DeviceHistory values and EmitGenericSignal(0)"
+        },
+        {
+          "from": "device_attached_emitted",
+          "to": "event_notification",
+          "event": "worker/plugin events EVT_PLAYING/PAUSE/CONNECT/etc. -> EmitGenericSignal(2)"
+        },
+        {
+          "from": "event_notification",
+          "to": "device_detached_emitted",
+          "event": "C_Engine::DeviceDetached -> EmitGenericSignal(1)"
+        },
+        {
+          "from": "device_detached_emitted",
+          "to": "history_saved",
+          "event": "C_Engine::syncDeviceHistory / SaveFileHistory / UpdateFileHistory"
+        }
+      ],
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-007",
+        "S-008"
+      ],
+      "notes": "State names and transition labels are reconstructed from symbols/log strings; exact thread/retry semantics not exhaustively verified."
+    },
+    {
+      "id": "sm.ceconn.usb_diag_test",
+      "name": "Diag USB test start/poll state",
+      "states": [
+        "NOT_CONNECTED(0)",
+        "IN_PROGRESS(1)",
+        "DEV_RECOGNIZED_BUT_WRONG_ID(2)",
+        "DEV_RECOGNIZED_AND_CORRECT_ID(3)",
+        "DEV_RECOGNIZED_BUT_NOT_MSD(0xfe)"
+      ],
+      "transitions": [
+        {
+          "from": "any",
+          "to": "NOT_CONNECTED(0)",
+          "event": "setStatusUsbTestTelOutputData sees device_status==0"
+        },
+        {
+          "from": "any",
+          "to": "IN_PROGRESS(1)",
+          "event": "device_status==2"
+        },
+        {
+          "from": "connected",
+          "to": "DEV_RECOGNIZED_BUT_NOT_MSD(0xfe)",
+          "event": "device_status==1 and device_type!=MSD(3)"
+        },
+        {
+          "from": "connected",
+          "to": "DEV_RECOGNIZED_BUT_WRONG_ID(2)",
+          "event": "MSD but stored/detected VID/PID mismatch"
+        },
+        {
+          "from": "connected",
+          "to": "DEV_RECOGNIZED_AND_CORRECT_ID(3)",
+          "event": "MSD and stored/detected VID/PID match; empty manufacturer sets ret_status INVALID_FORMAT"
+        }
+      ],
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-008"
+      ],
+      "notes": "Method Diag_USBTestStart stores expected IDs; Diag_USBTestResult polls registered callback. Top-level ret_status: 0 OK,1 APP_ERROR,2 INVALID_FORMAT,3 OUT_OF_RANGE."
+    },
+    {
+      "id": "sm.ceconn.overcurrent",
+      "name": "Diag overcurrent GPIO and DTC toggle",
+      "states": [
+        "port_disabled",
+        "gpio_read",
+        "value_ok",
+        "value_out_of_range",
+        "read_error",
+        "dtc_checked"
+      ],
+      "transitions": [
+        {
+          "from": "port_disabled",
+          "to": "value_ok",
+          "event": "isUsbPortEnabled false -> detected=0,status=0"
+        },
+        {
+          "from": "gpio_read",
+          "to": "value_ok",
+          "event": "GPIO file contains 0 or 1; detected=1 for 0, 0 for 1 (active-low observed)"
+        },
+        {
+          "from": "gpio_read",
+          "to": "value_out_of_range",
+          "event": "GPIO value >=2 -> status=3"
+        },
+        {
+          "from": "gpio_read",
+          "to": "read_error",
+          "event": "file open/parse failure -> status=1"
+        },
+        {
+          "from": "value_ok",
+          "to": "dtc_checked",
+          "event": "if DTC_CHECK_ON_USBx enabled, C_CEConnClientDTC::ToggleOvercurrentEvent"
+        }
+      ],
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-008",
+        "S-009"
+      ],
+      "notes": "USB2/USB3 DTC toggle guarded by current call/state value 3 in observed code; config enables USB1/2 and disables USB3 by default."
+    }
+  ],
+  "error_codes": [
+    {
+      "name": "DIAG_OK",
+      "value": 0,
+      "scope": "Diag ret_value / status",
+      "meaning": "Success",
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-008"
+      ]
+    },
+    {
+      "name": "DIAG_APP_ERROR",
+      "value": 1,
+      "scope": "Diag ret_value / status",
+      "meaning": "Application/callback error or missing callback",
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-008"
+      ]
+    },
+    {
+      "name": "DIAG_INVALID_FORMAT",
+      "value": 2,
+      "scope": "Diag_USBTestResult ret_value",
+      "meaning": "Detected manufacturer string empty / format invalid",
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-008"
+      ]
+    },
+    {
+      "name": "DIAG_OUT_OF_RANGE",
+      "value": 3,
+      "scope": "Diag ret_value / status",
+      "meaning": "device_type outside 1..4 or GPIO value out of range",
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-008"
+      ]
+    },
+    {
+      "name": "PORT_NOT_CONNECTED",
+      "value": 0,
+      "scope": "p_sia_result / p_kdz_result",
+      "meaning": "Device status 0 / not connected",
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-008"
+      ]
+    },
+    {
+      "name": "PORT_IN_PROGRESS",
+      "value": 1,
+      "scope": "p_sia_result / p_kdz_result",
+      "meaning": "Device status 2 / connection in progress",
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-008"
+      ]
+    },
+    {
+      "name": "PORT_WRONG_ID",
+      "value": 2,
+      "scope": "p_sia_result / p_kdz_result",
+      "meaning": "MSD recognized but VID/PID differs from stored expectation",
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-008"
+      ]
+    },
+    {
+      "name": "PORT_CORRECT_ID",
+      "value": 3,
+      "scope": "p_sia_result / p_kdz_result",
+      "meaning": "MSD recognized and stored/detected IDs match",
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-008"
+      ]
+    },
+    {
+      "name": "PORT_NOT_MSD",
+      "value": 254,
+      "scope": "p_sia_result / p_kdz_result",
+      "meaning": "Recognized device is not an MSD (device_type != 3)",
+      "evidence": "INFERRED",
+      "sources": [
+        "S-008"
+      ]
+    },
+    {
+      "name": "GPIO_READ_ERROR",
+      "value": 1,
+      "scope": "overcurrent helper status",
+      "meaning": "GPIO value could not be read/opened",
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-008"
+      ]
+    },
+    {
+      "name": "GPIO_OUT_OF_RANGE",
+      "value": 3,
+      "scope": "overcurrent helper status",
+      "meaning": "GPIO line is not 0/1",
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-008"
+      ]
+    }
+  ],
+  "data_types": {
+    "t_device_info": {
+      "dbus_signature": "(u(i)usuuyyyuuusss)",
+      "fields": [
+        "handle:u",
+        "device_type:(i) wrapped int",
+        "device_flags:u",
+        "hardware:s",
+        "port_id:u",
+        "usb_version:u",
+        "device_class:y",
+        "device_subclass:y",
+        "device_protocol:y",
+        "idVendor:u",
+        "idProduct:u",
+        "deviceRelease:u",
+        "manufacturer:s",
+        "product:s",
+        "serialNumber:s"
+      ],
+      "notes": "device_type is boxed as a one-int GValueArray (i) in both method p_info and attached/detached signals."
+    },
+    "t_usb_stack_info": {
+      "dbus_signature": "(uuyyuuuuuyy)",
+      "fields_note": "11-field GValueArray from t_usb_stack_info; semantic names partially recovered from diag callback copy/default helpers; exact field labels remain UNKNOWN."
+    },
+    "diag_ret_value": {
+      "dbus_signature": "(u(i))",
+      "fields": [
+        "handle:u",
+        "status:(i) wrapped int"
+      ],
+      "notes": "All Diag methods wrap return status in a one-int GValueArray inside the outer struct."
+    },
+    "t_diag_device_info": {
+      "c_fields_observed": [
+        "device_status (offset 0x8)",
+        "device_type (offset 0x0)",
+        "port_id (offset 0x4)",
+        "stored/detected IDs (0xc,0x10)",
+        "manufacturer string object (0x14)"
+      ],
+      "notes": "C++ struct inside glue add-on; callback copies data into GValueArrays."
+    }
+  },
+  "dependencies": [
+    {
+      "id": "IFDEP-001",
+      "from": "svc.ceconn.devinfo",
+      "to": "CEConnDaemon::C_Interface / C_Engine / plugins",
+      "kind": "in-process",
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-007"
+      ]
+    },
+    {
+      "id": "IFDEP-002",
+      "from": "svc.ceconn.diag",
+      "to": "CEConn Glue add-on callbacks registered by C_GlueAddOnInterface_EntryNAV",
+      "kind": "in-process",
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-008"
+      ]
+    },
+    {
+      "id": "IFDEP-003",
+      "from": "svc.ceconn.diag",
+      "to": "AUTOSAR DEM D-Bus",
+      "kind": "dbus",
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-007",
+        "S-009"
+      ]
+    },
+    {
+      "id": "IFDEP-004",
+      "from": "svc.ceconn.diag",
+      "to": "USB worker/device stack + /sys/class/gpio files + /var/log/kdz_device_ids.txt + /var/log/sia_device_ids.txt",
+      "kind": "filesystem/device",
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-008",
+        "S-009"
+      ]
+    },
+    {
+      "id": "IFDEP-005",
+      "from": "CEConn",
+      "to": "DLT context CECN (libdlt.so.2, only when DLT_LOGGING=YES) and systemd sd_notify/watchdog",
+      "kind": "library/daemon",
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-007",
+        "S-009"
+      ]
+    },
+    {
+      "id": "IFDEP-006",
+      "from": "CEConn",
+      "to": "PSM com.windriver.PSM / CEConnPSM state client, HWVariant com.windriver.variant1, coding data proxy",
+      "kind": "dbus",
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-009",
+        "S-011"
+      ]
+    },
+    {
+      "id": "IFDEP-007",
+      "from": "CEConn",
+      "to": "Connectivity (Diagnostic D-Bus names com.harman.*, com.windriver.PSM/PSMLink)",
+      "kind": "cross-process-unknown",
+      "evidence": "UNKNOWN",
+      "sources": [
+        "S-010",
+        "S-011"
+      ],
+      "notes": "No direct D-Bus client strings for CEConn devInfo/Diag were found in Connectivity or ConnStarter; shared system services/vehicle bus are plausible but not proven."
+    }
+  ],
+  "privacy": "public"
+}

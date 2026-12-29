@@ -1,0 +1,274 @@
+[
+  {
+    "question_id": "RQ-001",
+    "question": "Welche physische HWEL-/Board-Revision, SoC-Generation, Kernanzahl und GPU besitzt 00002747-004.001.007?",
+    "priority": 1,
+    "status": "open",
+    "needed_evidence": "Autorisierte BOM/Teilekatalog, Board-Fotos mit Chip-Markings oder Messdaten der Ziel-HU.",
+    "related_findings": [
+      "FW-020",
+      "FW-011"
+    ],
+    "related_conflicts": [
+      "C-001"
+    ],
+    "next_step": "Nur autorisierte Offline-Dokumente prüfen; keine Fahrzeugkommunikation.",
+    "privacy": "public"
+  },
+  {
+    "question_id": "RQ-002",
+    "question": "Welche RAM-/NAND-/eMMC-Kapazitäten und welche UART-Pins sind auf der Zielrevision bestückt?",
+    "priority": 1,
+    "status": "open",
+    "needed_evidence": "Board-BOM/Chip-Markings, Schematics oder unabhängige Pin-Messung.",
+    "related_findings": [
+      "FW-011",
+      "FW-020"
+    ],
+    "related_conflicts": [
+      "C-002",
+      "C-003"
+    ],
+    "next_step": "Referenzdesign-Angaben (RFQ) nicht mit Xander/F48-Beobachtungen vermischen.",
+    "privacy": "public"
+  },
+  {
+    "question_id": "RQ-003",
+    "question": "Welche autorisierte SWFL-/Basispartition liefert HmiMain3D, libAppFramework.A.so, libCoreFramework.A.so, LayerManagerService, libLayerManagerCommands.so, libLayerManagerGraphicGLESv2.so, libTegra2Renderer.so und libwal2d.so für 100.011.001?",
+    "priority": 1,
+    "status": "blocked",
+    "needed_evidence": "Autorisierte Basis-/SWFL-Paketliste und Dateiinventar passend zu HWEL/SWFL; rechtmäßige Bezugsquelle klären.",
+    "related_findings": [
+      "FW-004",
+      "FW-006",
+      "FW-023"
+    ],
+    "related_conflicts": [
+      "C-001",
+      "C-005"
+    ],
+    "next_step": "Nur autorisierte Quellen nutzen; keine fremden proprietären Dateien übernehmen.",
+    "privacy": "public"
+  },
+  {
+    "question_id": "RQ-004",
+    "question": "Wie lautet die vollständige SWFL-zu-HMI-Bestandteilszuordnung für die 16 fotografierten SWFL-IDs (100.011.001-Familie)?",
+    "priority": 1,
+    "status": "blocked",
+    "needed_evidence": "Teilekatalog/SVT-Daten oder autorisierte Paketmanifeste mit Dateipfaden je SWFL-ID.",
+    "related_findings": [
+      "FW-006",
+      "FW-023"
+    ],
+    "related_conflicts": [
+      "C-005"
+    ],
+    "next_step": "Keine Zuordnung aus bloßen Namensgleichheiten ableiten.",
+    "privacy": "public"
+  },
+  {
+    "question_id": "RQ-005",
+    "question": "Welche HMI-Runtime-/Middleware-Version (GENIVI/WAL/ILM/LayerManager/DevIL/Qt4) und welche ABI erwartet die Zielbasis 110.005.011?",
+    "priority": 2,
+    "status": "blocked",
+    "needed_evidence": "Passende HMI-Binaries oder autorisierte Paketmetadaten; ABI-/Symbolversionsvergleich.",
+    "related_findings": [
+      "FW-004",
+      "FW-020",
+      "FW-023"
+    ],
+    "related_conflicts": [
+      "C-001",
+      "C-004"
+    ],
+    "next_step": "Externe 130.026.001-Angaben nur als Vergleich nutzen.",
+    "privacy": "public"
+  },
+  {
+    "question_id": "RQ-006",
+    "question": "Ist die Ziel-HU als Non-Nav-/HU_ENTRY-Variante einzuordnen, und welche PIA-/Navi-/KML-/TOL-Exportpfade sind auf ihr freigeschaltet?",
+    "priority": 2,
+    "status": "open",
+    "needed_evidence": "SVT-/SWFL-/Coding-Baseline ohne Änderungen, autorisierte Variantendokumentation, statische Paketlisten.",
+    "related_findings": [
+      "FW-002",
+      "FW-016",
+      "FW-017",
+      "FW-021"
+    ],
+    "related_conflicts": [
+      "C-005"
+    ],
+    "next_step": "Keine Codierung oder Fahrzeugkommunikation.",
+    "privacy": "public"
+  },
+  {
+    "question_id": "RQ-007",
+    "question": "Welche systemd-/D-Bus-Aktivierung, Policy und Berechtigungen schützen CEConn-devInfo/Diag und wer registriert die Diag-Callbacks zur Laufzeit?",
+    "priority": 2,
+    "status": "open",
+    "needed_evidence": "Basis-Units/DBus-Policy und Varianten-Glue-Konfiguration.",
+    "related_findings": [
+      "FW-014",
+      "FW-015",
+      "FW-022"
+    ],
+    "related_conflicts": [
+      "C-009"
+    ],
+    "next_step": "Nur statische autorisierte Basisdateien prüfen; keine D-Bus-Aufrufe am Fahrzeug.",
+    "privacy": "public"
+  },
+  {
+    "question_id": "RQ-008",
+    "question": "Welche konkrete Callback-/Variantenimplementierung füllt t_usb_stack_info und die Diag-USB-Ergebnisse auf der Zielbasis?",
+    "priority": 2,
+    "status": "open",
+    "needed_evidence": "Autorisierte Glue-/Plugin-Binaries der Zielbasis und Callback-Symbole.",
+    "related_findings": [
+      "FW-014",
+      "FW-022"
+    ],
+    "related_conflicts": [
+      "C-009"
+    ],
+    "next_step": "Keine Diagnoseumgehung.",
+    "privacy": "public"
+  },
+  {
+    "question_id": "RQ-009",
+    "question": "Welches exakte persistente Binärformat und welche Schlüsselableitung nutzt CLogbookManager für Fahrtenlisten (Magic 'TeleServices TOL', Drive-Blobs)?",
+    "priority": 2,
+    "status": "open",
+    "needed_evidence": "Weitere statische Analyse der Writer-/Reader-Pfade mit synthetischen Tests; keine Veröffentlichung von Schlüsseln.",
+    "related_findings": [
+      "FW-021"
+    ],
+    "related_conflicts": [
+      "C-008"
+    ],
+    "next_step": "Parser nur mit synthetischen Daten testen; keine echten personenbezogenen Daten extrahieren.",
+    "privacy": "public"
+  },
+  {
+    "question_id": "RQ-010",
+    "question": "Wie wertet die Firmware fTOL_CFG_EXP_USB_OVERWRITE aus, und welche Bedingungen gelten für bestehende Exportdateien?",
+    "priority": 2,
+    "status": "open",
+    "needed_evidence": "Autorisierte Syset-/Coding-Definitionen oder gezielte statische Analyse der Konfigurationsleser.",
+    "related_findings": [
+      "FW-013",
+      "FW-021"
+    ],
+    "related_conflicts": [
+      "C-008"
+    ],
+    "next_step": "Keine Umgehung von Lizenz-/Aktivierungsprüfungen.",
+    "privacy": "public"
+  },
+  {
+    "question_id": "RQ-011",
+    "question": "Welche konkreten Datenformate/HTTP-Header/Authentifizierung nutzen PIA-, Navi- und KML-Agenten?",
+    "priority": 2,
+    "status": "open",
+    "needed_evidence": "Weitere statische Analyse der Connectivity-Provisioning-/DUMM-Pfade und ggf. autorisierte Konfigurationen.",
+    "related_findings": [
+      "FW-017"
+    ],
+    "related_conflicts": [],
+    "next_step": "Keine DUMM-/HTTP-Aufrufe am Fahrzeug.",
+    "privacy": "public"
+  },
+  {
+    "question_id": "RQ-012",
+    "question": "Welche Rolle haben USB-MSD-Mountpfade und -Dateisysteme bei TOL-Export und Gerätehistorie genau (FUN_0082d678 etc.)?",
+    "priority": 2,
+    "status": "open",
+    "needed_evidence": "Ghidra-Trace der USB-Pfad-/Mountvariablen und autorisierte Systemkonfiguration.",
+    "related_findings": [
+      "FW-007",
+      "FW-018",
+      "FW-021"
+    ],
+    "related_conflicts": [
+      "C-008"
+    ],
+    "next_step": "Kein USB-Test am Fahrzeug.",
+    "privacy": "public"
+  },
+  {
+    "question_id": "RQ-013",
+    "question": "Existiert eine direkte D-Bus-/IPC-Clientbeziehung zwischen Connectivity/ConnStarter und CEConn-devInfo/Diag, oder nur gemeinsame Systemdienste?",
+    "priority": 3,
+    "status": "open",
+    "needed_evidence": "Weitere Cross-Binary-Xref-/String-/D-Bus-Aufrufanalyse; autorisierte Service-Konfiguration.",
+    "related_findings": [
+      "FW-015",
+      "FW-022"
+    ],
+    "related_conflicts": [
+      "C-009"
+    ],
+    "next_step": "Keine D-Bus-Aufrufe am Fahrzeug.",
+    "privacy": "public"
+  },
+  {
+    "question_id": "RQ-014",
+    "question": "Welche rechtmäßig zugänglichen öffentlichen Quellen dokumentieren weitere HMI-/Basisbestandteile oder SWFL-Karten, ohne proprietäre Dateien zu veröffentlichen?",
+    "priority": 3,
+    "status": "open",
+    "needed_evidence": "Kontinuierliche Beobachtung der Community-Repos/Issues und offizieller BMW-/GENIVI-Dokumentation; nur Review-Vorschläge.",
+    "related_findings": [
+      "FW-020",
+      "FW-023"
+    ],
+    "related_conflicts": [
+      "C-001",
+      "C-005"
+    ],
+    "next_step": "Keine öffentlichen Posts/Commits/Pushes; keine proprietären Dateien übernehmen.",
+    "privacy": "public"
+  },
+  {
+    "question_id": "RQ-015",
+    "question": "Wie lässt sich der Community-Tracker zuverlässig gegen API-Ratenlimits, Pagination und private Thread-Inhalte absichern?",
+    "priority": 4,
+    "status": "open",
+    "needed_evidence": "Ausbau der Fixture-Tests, dokumentierte Token-/Rate-Limit-Strategie, Review-Gates.",
+    "related_findings": [
+      "FW-024",
+      "FW-025"
+    ],
+    "related_conflicts": [],
+    "next_step": "Lokale private Ablage beibehalten; keine automatische Veröffentlichung.",
+    "privacy": "public"
+  },
+  {
+    "question_id": "RQ-016",
+    "question": "Welche USB-Rollen belegt ein autorisiertes Kernelmanifest für 0000246D-100.011.001?",
+    "priority": 2,
+    "status": "open",
+    "needed_evidence": "Versionsgebundene Konfigurationsliste mit Herkunft und Hash.",
+    "related_findings": [
+      "FW-020",
+      "FW-025"
+    ],
+    "related_conflicts": [],
+    "next_step": "Öffentliche Metadaten prüfen und synthetische Ergebnisse getrennt erfassen.",
+    "privacy": "public"
+  },
+  {
+    "question_id": "RQ-017",
+    "question": "Sind die gemeldeten Frame-Vergleiche mit synthetischen Testbildern reproduzierbar?",
+    "priority": 2,
+    "status": "open",
+    "needed_evidence": "Öffentlicher Test mit Pixelmaßen, Farbraum, Vergleichsmetrik und Toleranz.",
+    "related_findings": [
+      "FW-020",
+      "FW-025"
+    ],
+    "related_conflicts": [],
+    "next_step": "Öffentliche Metadaten prüfen und synthetische Ergebnisse getrennt erfassen.",
+    "privacy": "public"
+  }
+]

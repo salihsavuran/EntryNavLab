@@ -1,0 +1,359 @@
+[
+  {
+    "variant_id": "EN1-F20-2015-2747-004001007",
+    "label": "Ziel-HU EntryNavLab",
+    "vehicle_family": "F20 (Zielhinweis aus Projektkontext)",
+    "head_unit": "HU_ENTRYNAV 1",
+    "identifiers": {
+      "hwel": [
+        "00002747-004.001.007"
+      ],
+      "cafd": [
+        "00000DED-003.013.025"
+      ],
+      "btld": [
+        "00001ABA-100.011.001"
+      ],
+      "flsl": [
+        "0000246E-100.011.001"
+      ],
+      "swfl": [
+        "000022C4-100.008.001",
+        "0000245F-100.008.003",
+        "00002250-100.008.003",
+        "00002251-100.008.003",
+        "00002460-100.008.003",
+        "00002461-100.008.003",
+        "00002462-100.008.003",
+        "0000225D-100.011.001",
+        "0000225F-100.011.001",
+        "0000245B-100.011.001",
+        "0000245C-100.011.001",
+        "0000245D-100.011.001",
+        "0000245E-100.011.001",
+        "0000246D-100.011.001",
+        "00002465-100.011.001",
+        "00002466-100.011.001"
+      ],
+      "istep": [],
+      "software": [
+        "MV 110.005.011",
+        "TV 110.005.011",
+        "HV 130.017.021",
+        "Boot 110.005.010"
+      ]
+    },
+    "display_versions": {
+      "MV": "110.005.011",
+      "TV": "110.005.011",
+      "HV": "130.017.021"
+    },
+    "evidence_class": "CONFIRMED",
+    "hardware_claims": {
+      "soc": "UNKNOWN",
+      "cpu": "UNKNOWN",
+      "ram": "UNKNOWN",
+      "storage": "UNKNOWN",
+      "uart": "UNKNOWN",
+      "notes": "HWEL/CAFD/BTLD/FLSL/SWFL aus Eigentümerdiagnose; UPD07032 ist statischer SWFL-Match ohne Board-Nachweis."
+    },
+    "sources": [
+      "S-035",
+      "S-001",
+      "S-002",
+      "S-006",
+      "S-014"
+    ],
+    "conflict_ids": [
+      "C-001",
+      "C-002",
+      "C-003"
+    ],
+    "limitations": [
+      "Keine unabhängige Board-/BOM-Zuordnung.",
+      "Keine Basispartition oder HMI-Dateien.",
+      "Keine Originalausführung."
+    ],
+    "privacy": "public"
+  },
+  {
+    "variant_id": "EN1-F31-2015-19FA-004002001",
+    "label": "XanderSDK33 F31 10/2015",
+    "vehicle_family": "F31 330d 10/2015 EU",
+    "head_unit": "HU_ENTRYNAV 1",
+    "identifiers": {
+      "hwel": [
+        "000019FA-004.002.001"
+      ],
+      "cafd": [
+        "00000DED-003.015.007"
+      ],
+      "btld": [
+        "00001ABA-110.003.005"
+      ],
+      "flsl": [],
+      "swfl": [
+        "00002250-Familie"
+      ],
+      "istep": [
+        "F020-15-07-501"
+      ],
+      "software": [
+        "110.003.005"
+      ]
+    },
+    "display_versions": {},
+    "evidence_class": "REPORTED",
+    "hardware_claims": {
+      "soc": "REPORTED: Tegra 3/T30 (TEGRA_R19064A/NVIDIA-OUI claims)",
+      "cpu": "REPORTED: ARMv7",
+      "ram": "UNKNOWN",
+      "storage": "REPORTED: Toshiba eMMC ~4 GB, Micron NAND unknown",
+      "uart": "REPORTED: no async console at reachable board points, suspected VCM edge",
+      "notes": "Quelle XanderSDK33 README; widerspricht F48/T20- und ESoC3-Angaben."
+    },
+    "sources": [
+      "S-018",
+      "S-017"
+    ],
+    "conflict_ids": [
+      "C-001",
+      "C-002",
+      "C-003"
+    ],
+    "limitations": [
+      "Nicht unabhängig verifiziert.",
+      "Andere Revision/Baujahr als Ziel."
+    ],
+    "privacy": "public"
+  },
+  {
+    "variant_id": "EN1-F48-2016-1703-004003003",
+    "label": "mahmoodali-01 F48 X1 2016",
+    "vehicle_family": "F48 X1 2016",
+    "head_unit": "HU_ENTRYNAV 1",
+    "identifiers": {
+      "hwel": [
+        "00001703-004.003.003"
+      ],
+      "cafd": [
+        "00000DED-003.015.041"
+      ],
+      "btld": [
+        "00001ABA-130.026.001"
+      ],
+      "flsl": [],
+      "swfl": [
+        "0000225E",
+        "00002466",
+        "00002465",
+        "0000246D"
+      ],
+      "istep": [
+        "F056-16-11-504"
+      ],
+      "software": [
+        "130.026.001"
+      ]
+    },
+    "display_versions": {},
+    "evidence_class": "REPORTED",
+    "hardware_claims": {
+      "soc": "REPORTED: Tegra 2/T20 indicators (Candera/Tegra2 framebuffer classes, Tegra20 SPDIF module)",
+      "cpu": "REPORTED: ARMv7 EABI5 VFPv3-D16 hard-float",
+      "ram": "UNKNOWN",
+      "storage": "REPORTED: 130.026.001 SWFL/UBI filesystems; no board BOM",
+      "uart": "UNKNOWN",
+      "notes": "Kernel config USB_EHCI_TEGRA=y, USB_NET_CDC_NCM=m, USB_GADGET=m, USB_DUMMY_HCD=m, USB_AUDIO=m; no USB_TEGRA_OTG/role-switch found; no Wayland string match in initial scan."
+    },
+    "sources": [
+      "S-022",
+      "S-023",
+      "S-024",
+      "S-025"
+    ],
+    "conflict_ids": [
+      "C-001",
+      "C-002",
+      "C-003",
+      "C-006"
+    ],
+    "limitations": [
+      "Fremde HWEL/SWFL; nur Dokumente gelesen.",
+      "Keine Dateien aus dem Repo übernommen oder ausgeführt."
+    ],
+    "privacy": "public"
+  },
+  {
+    "variant_id": "EN1-F30-2015-19FA-004002001-nav",
+    "label": "SimonRenggli1 F30 2015 Nav",
+    "vehicle_family": "F30 2015",
+    "head_unit": "HU_ENTRYNAV 1",
+    "identifiers": {
+      "hwel": [
+        "000019FA-004.002.001"
+      ],
+      "cafd": [
+        "00000DED-003.015.039"
+      ],
+      "btld": [
+        "00001ABA-130.020.001"
+      ],
+      "flsl": [],
+      "swfl": [
+        "0000245C-130.020.001"
+      ],
+      "istep": [],
+      "software": [
+        "130.020.001"
+      ]
+    },
+    "display_versions": {},
+    "evidence_class": "REPORTED",
+    "hardware_claims": {
+      "soc": "UNKNOWN",
+      "cpu": "REPORTED: ARMv7 EABI5 hard-float VFPv3-D16 for 130.026.001 discussion",
+      "ram": "UNKNOWN",
+      "storage": "UNKNOWN",
+      "uart": "UNKNOWN",
+      "notes": "Issue 1 identifier report; Issue 2 QEMU/Mesa HmiMain3D work in progress (REPORTED)."
+    },
+    "sources": [
+      "S-020",
+      "S-021"
+    ],
+    "conflict_ids": [
+      "C-001"
+    ],
+    "limitations": [
+      "Keine unabhängige Extraktion.",
+      "Nav-Variante, andere SWFL."
+    ],
+    "privacy": "public"
+  },
+  {
+    "variant_id": "EN1-F30-2017-19F8-004003003-nonav",
+    "label": "XanderSDK33 Issue 1 F30 08/2016 Non-Nav",
+    "vehicle_family": "F30 2016/2017",
+    "head_unit": "HU_ENTRYNAV 1 (Non-Nav laut Quelle)",
+    "identifiers": {
+      "hwel": [
+        "000019F8-004.003.003"
+      ],
+      "cafd": [
+        "00000DED-003.015.028"
+      ],
+      "btld": [
+        "00001ABA-130.008.001"
+      ],
+      "flsl": [],
+      "swfl": [],
+      "istep": [
+        "F020-16-07-504"
+      ],
+      "software": [
+        "Media/Phone 130.008.003"
+      ]
+    },
+    "display_versions": {},
+    "evidence_class": "REPORTED",
+    "hardware_claims": {
+      "soc": "UNKNOWN",
+      "cpu": "UNKNOWN",
+      "ram": "UNKNOWN",
+      "storage": "UNKNOWN",
+      "uart": "UNKNOWN",
+      "notes": "Community issue report; 18 SWFL entries mentioned in discussion."
+    },
+    "sources": [
+      "S-019"
+    ],
+    "conflict_ids": [
+      "C-005"
+    ],
+    "limitations": [
+      "Keine HMI-/Non-Nav-Dateiliste.",
+      "Nicht unabhängig verifiziert."
+    ],
+    "privacy": "public"
+  },
+  {
+    "variant_id": "EN1-F11-130x-nonav-19F7",
+    "label": "F11 Non-Nav 19F7 130.x",
+    "vehicle_family": "F11",
+    "head_unit": "HU_ENTRYNAV 1",
+    "identifiers": {
+      "hwel": [],
+      "cafd": [],
+      "btld": [],
+      "flsl": [],
+      "swfl": [],
+      "istep": [],
+      "software": [
+        "130.x"
+      ]
+    },
+    "display_versions": {},
+    "evidence_class": "REPORTED",
+    "hardware_claims": {
+      "soc": "UNKNOWN",
+      "cpu": "UNKNOWN",
+      "ram": "UNKNOWN",
+      "storage": "UNKNOWN",
+      "uart": "UNKNOWN",
+      "notes": "Issue-Kommentar in NBT #90; HWEL/SoC nicht bestätigt."
+    },
+    "sources": [
+      "S-017"
+    ],
+    "conflict_ids": [
+      "C-005"
+    ],
+    "limitations": [
+      "Nur Thread-Erwähnung.",
+      "Keine vollständigen IDs."
+    ],
+    "privacy": "public"
+  },
+  {
+    "variant_id": "EN1-F10-2015-ESoC3",
+    "label": "F10 2015 Reference/ROUTE (RFQ quote)",
+    "vehicle_family": "F10 2015",
+    "head_unit": "HU_ENTRYNAV 1",
+    "identifiers": {
+      "hwel": [],
+      "cafd": [],
+      "btld": [],
+      "flsl": [],
+      "swfl": [],
+      "istep": [],
+      "software": [
+        "ROUTE"
+      ]
+    },
+    "display_versions": {},
+    "evidence_class": "REPORTED",
+    "hardware_claims": {
+      "soc": "REPORTED: ESoC3 dual-core Cortex-A9 1 GHz",
+      "cpu": "REPORTED: dual Cortex-A9 1 GHz",
+      "ram": "REPORTED: 1 GB DDR2",
+      "storage": "REPORTED: 512 MB NAND, 16 GB eMMC",
+      "uart": "REPORTED: Fakra UART pin 11 RX / 14 TX / 16 GND (not tested)",
+      "notes": "Marelli EN2 RFQ reference design parameters; no verified link to 004.001.007. SPC5668G aux controller mentioned."
+    },
+    "sources": [
+      "S-015",
+      "S-026"
+    ],
+    "conflict_ids": [
+      "C-001",
+      "C-002",
+      "C-003"
+    ],
+    "limitations": [
+      "Referenzdesign, nicht zwingend installiertes Board.",
+      "Community-Zitat nicht unabhängig geprüft."
+    ],
+    "privacy": "public"
+  }
+]

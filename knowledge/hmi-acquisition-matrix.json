@@ -1,0 +1,398 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-25",
+  "items": [
+    {
+      "id": "ACQ-001",
+      "component": "SWFL-zu-HMI-Zuordnung und Dateiinventar für die 16 fotografierten SWFL-IDs",
+      "priority": 1,
+      "public_sources": [
+        {
+          "name": "mahmoodali-01/entrynav1-carplay docs (MIT, b635db68)",
+          "type": "community_repo",
+          "url": "https://github.com/mahmoodali-01/entrynav1-carplay",
+          "notes": "Reports private PSdZData 4.55.11 Full extraction; repository contains no proprietary firmware."
+        },
+        {
+          "name": "XanderSDK33 EntryNav1 RE",
+          "type": "community_repo",
+          "url": "https://github.com/XanderSDK33/bmw-entrynav1--entrynav-reverse-engineering"
+        },
+        {
+          "name": "EntryNavLab source notes",
+          "type": "docs",
+          "url": "docs/firmware-sources.md"
+        }
+      ],
+      "compatibility": "Ziel: SWFL 00002466-100.011.001 und 16 IDs der 100.008/100.011-Familie; öffentliche 130.026.001-Labels sind nur Vergleich.",
+      "availability": "Kein vollständiges Manifest oder SWFL-zu-Datei-Inventar öffentlich verfügbar; Xander nennt ~21 SWFL-IDs, aber keine Dateiliste; mahmoodali nennt nur 130.026.001-Rollen für 225E/2465/245B/225F/246D.",
+      "legal_prerequisites": [
+        "Nur autorisierte BMW-Daten/offizielle Kanäle; keine Umgehung von Zugriffsbeschränkungen.",
+        "Keine Weitergabe proprietärer Dateien/Inventare ohne Rechteklärung."
+      ],
+      "uncertainties": [
+        "Welche der 16 IDs gehören zu HMI, Early Video, Applikation, Kernel?",
+        "Welche IDs gelten für Non-Nav?"
+      ],
+      "evidence": "REPORTED",
+      "sources": [
+        "S-018",
+        "S-020",
+        "S-023",
+        "S-024",
+        "S-027",
+        "S-035"
+      ],
+      "privacy": "public"
+    },
+    {
+      "id": "ACQ-002",
+      "component": "EntryNav1-Basisfirmware 100.011.001 (vollständige Basispartition inkl. /optmmc, /hmi, /opt)",
+      "priority": 1,
+      "public_sources": [
+        {
+          "name": "mahmoodali-01/entrynav1-carplay docs (MIT, b635db68)",
+          "type": "community_repo",
+          "url": "https://github.com/mahmoodali-01/entrynav1-carplay",
+          "notes": "Reports private PSdZData 4.55.11 Full extraction; repository contains no proprietary firmware."
+        },
+        {
+          "name": "BMW PSdZData / ISTA programming data (authorized copy required)",
+          "type": "vendor_document",
+          "url": "https://www.bmwtechinfo.bmwgroup.com/tisUI/assets/site_information.pdf#page=6",
+          "notes": "Selected SWFL pairs reported from 4.55.11 Full; licensing/ToS and availability must be verified with BMW/AOS; no download performed."
+        },
+        {
+          "name": "BMW official public updates",
+          "type": "vendor_document",
+          "url": "https://static.bmw.com/",
+          "notes": "UPD07032/41/44/52 enthalten keine vollständige HMI/Basis."
+        }
+      ],
+      "compatibility": "Ziel-HWEL 00002747-004.001.007 / SWFL 00002466-100.011.001; Updatekorpus ist nur inkrementell/delta-artig.",
+      "availability": "Nicht öffentlich verfügbar; UPD07032 liefert nur Anwendungs-/Plugin-Pakete. Mahmmoodali nennt PSdZData 4.55.11 Full für 130.026.001; Xander wollte Full-PSdZData getrennt beschaffen (nicht aus Mirrors).",
+      "legal_prerequisites": [
+        "PSdZData/ISTA ist BMW-proprietär und lizenzpflichtig; keine Mirror-/Piraterie-Downloads.",
+        "Eigene/autorisiert beschaffte Datenträger nur offline und read-only auswerten.",
+        "Keine Fahrzeugkommunikation/Flashvorgänge."
+      ],
+      "uncertainties": [
+        "Existiert ein autorisierter historischer 100.011.001-Datensatz?",
+        "Sind Dateien signiert/verschlüsselt?"
+      ],
+      "evidence": "REPORTED",
+      "sources": [
+        "S-001",
+        "S-018",
+        "S-022",
+        "S-023",
+        "S-027",
+        "S-030"
+      ],
+      "privacy": "public"
+    },
+    {
+      "id": "ACQ-003",
+      "component": "HmiMain3D",
+      "priority": 2,
+      "public_sources": [
+        {
+          "name": "mahmoodali-01/entrynav1-carplay docs (MIT, b635db68)",
+          "type": "community_repo",
+          "url": "https://github.com/mahmoodali-01/entrynav1-carplay",
+          "notes": "Reports private PSdZData 4.55.11 Full extraction; repository contains no proprietary firmware."
+        },
+        {
+          "name": "BMW PSdZData / ISTA programming data (authorized copy required)",
+          "type": "vendor_document",
+          "url": "https://www.bmwtechinfo.bmwgroup.com/tisUI/assets/site_information.pdf#page=6",
+          "notes": "Selected SWFL pairs reported from 4.55.11 Full; licensing/ToS and availability must be verified with BMW/AOS; no download performed."
+        },
+        {
+          "name": "EntryNavLab earlystarter reference",
+          "type": "docs",
+          "url": "docs/hardware.md"
+        }
+      ],
+      "compatibility": "Extern belegt in SWFL 0000225E 130.026.001 (ARMv7 EABI5 VFPv3-D16 hard-float, /lib/ld-linux.so.3, glibc>=2.15 symbol versions); Ziel 110.005.011 nicht bestätigt.",
+      "availability": "Nicht in den vier Updates; öffentlich nur in privaten Extraktionen Dritter beschrieben, keine Binärdatei im Repo.",
+      "legal_prerequisites": [
+        "Proprietär; nur über autorisierte BMW-Daten oder dokumentierte eigene Hardware.",
+        "Keine Redistribution; nur offline analysieren."
+      ],
+      "uncertainties": [
+        "Versions-/ABI-Abweichung zu 110.005.011",
+        "HMI-Start-/Viewer-/Remote-HMI-Verhalten"
+      ],
+      "evidence": "REPORTED",
+      "sources": [
+        "S-013",
+        "S-023",
+        "S-024",
+        "S-025"
+      ],
+      "privacy": "public"
+    },
+    {
+      "id": "ACQ-004",
+      "component": "libAppFramework.A.so",
+      "priority": 2,
+      "public_sources": [
+        {
+          "name": "mahmoodali-01/entrynav1-carplay docs (MIT, b635db68)",
+          "type": "community_repo",
+          "url": "https://github.com/mahmoodali-01/entrynav1-carplay",
+          "notes": "Reports private PSdZData 4.55.11 Full extraction; repository contains no proprietary firmware."
+        },
+        {
+          "name": "BMW PSdZData / ISTA programming data (authorized copy required)",
+          "type": "vendor_document",
+          "url": "https://www.bmwtechinfo.bmwgroup.com/tisUI/assets/site_information.pdf#page=6",
+          "notes": "Selected SWFL pairs reported from 4.55.11 Full; licensing/ToS and availability must be verified with BMW/AOS; no download performed."
+        }
+      ],
+      "compatibility": "SWFL 225E 130.026.001: direkt von HmiMain3D gelinkt; ARMv7 EABI5 hard-float; erwartet libCoreFramework.A.so; Zielversion unbekannt.",
+      "availability": "Nur als externe Beschreibung vorhanden; nicht im Updatekorpus.",
+      "legal_prerequisites": [
+        "Proprietär; autorisierte Beschaffung/keine Redistribution.",
+        "Keine Nutzung ohne geklärte Rechte."
+      ],
+      "uncertainties": [
+        "Exakte API/Plugin-Registrierung unbekannt",
+        "Ziel-110-Kompatibilität unbekannt"
+      ],
+      "evidence": "REPORTED",
+      "sources": [
+        "S-023",
+        "S-025"
+      ],
+      "privacy": "public"
+    },
+    {
+      "id": "ACQ-005",
+      "component": "libCoreFramework.A.so",
+      "priority": 2,
+      "public_sources": [
+        {
+          "name": "mahmoodali-01/entrynav1-carplay docs (MIT, b635db68)",
+          "type": "community_repo",
+          "url": "https://github.com/mahmoodali-01/entrynav1-carplay",
+          "notes": "Reports private PSdZData 4.55.11 Full extraction; repository contains no proprietary firmware."
+        },
+        {
+          "name": "BMW PSdZData / ISTA programming data (authorized copy required)",
+          "type": "vendor_document",
+          "url": "https://www.bmwtechinfo.bmwgroup.com/tisUI/assets/site_information.pdf#page=6",
+          "notes": "Selected SWFL pairs reported from 4.55.11 Full; licensing/ToS and availability must be verified with BMW/AOS; no download performed."
+        }
+      ],
+      "compatibility": "SWFL 225E 130.026.001: direkte Abhängigkeit von HmiMain3D/libAppFramework.A.so; ARMv7 EABI5 hard-float; keine vmost/input/zbe/iap2/dbus/commonapi-Substrings in dynamischen Symbolen (extern berichtet).",
+      "availability": "Nicht im Updatekorpus.",
+      "legal_prerequisites": [
+        "Proprietär; autorisierte Beschaffung.",
+        "Keine Redistribution."
+      ],
+      "uncertainties": [
+        "Interne Dispatch-/Plugin-Schnittstelle unbekannt",
+        "Zielkompatibilität unbekannt"
+      ],
+      "evidence": "REPORTED",
+      "sources": [
+        "S-023",
+        "S-025"
+      ],
+      "privacy": "public"
+    },
+    {
+      "id": "ACQ-006",
+      "component": "libTegra2Renderer.so",
+      "priority": 2,
+      "public_sources": [
+        {
+          "name": "mahmoodali-01/entrynav1-carplay docs (MIT, b635db68)",
+          "type": "community_repo",
+          "url": "https://github.com/mahmoodali-01/entrynav1-carplay",
+          "notes": "Reports private PSdZData 4.55.11 Full extraction; repository contains no proprietary firmware."
+        },
+        {
+          "name": "EntryNavLab earlystarter/DEP path",
+          "type": "docs",
+          "url": "docs/hardware.md"
+        }
+      ],
+      "compatibility": "Extern in SWFL 00002465 Early Video beschrieben; earlystarter referenziert /usr/lib/layermanager/renderer/libTegra2Renderer.so; Name belegt keinen Ziel-SoC.",
+      "availability": "Nicht im Updatekorpus; nur privater Extraktionsbericht.",
+      "legal_prerequisites": [
+        "Proprietär; autorisierte Beschaffung; NVIDIA-/BMW-Rechte beachten."
+      ],
+      "uncertainties": [
+        "Ziel-HW-GPU/SoC unklar",
+        "Renderer-ABI zu LayerManager/GLESv2"
+      ],
+      "evidence": "REPORTED",
+      "sources": [
+        "S-013",
+        "S-023"
+      ],
+      "privacy": "public"
+    },
+    {
+      "id": "ACQ-007",
+      "component": "LayerManagerService",
+      "priority": 2,
+      "public_sources": [
+        {
+          "name": "mahmoodali-01/entrynav1-carplay docs (MIT, b635db68)",
+          "type": "community_repo",
+          "url": "https://github.com/mahmoodali-01/entrynav1-carplay",
+          "notes": "Reports private PSdZData 4.55.11 Full extraction; repository contains no proprietary firmware."
+        },
+        {
+          "name": "GENIVI gdp-hmi reference",
+          "type": "web_reference",
+          "url": "https://github.com/GENIVI/gdp-hmi/blob/master/src/gdp-hmi-controller.cpp"
+        }
+      ],
+      "compatibility": "Extern in SWFL 00002465: /usr/bin/LayerManagerService, D-Bus-Service org.genivi.layermanagementservice (note: exact unit/service name reported org.genivi.layermanagementservice), /etc/lmparameters.par 800x480/1280x480; benötigt X11/EGL/GLESv2/libilmClient.",
+      "availability": "Nicht im Updatekorpus; öffentliche GENIVI-Referenz ist kein Ersatz für die BMW/NVIDIA-Version.",
+      "legal_prerequisites": [
+        "Proprietär; autorisierte Beschaffung.",
+        "GENIVI-Referenzcode-Lizenz separat prüfen."
+      ],
+      "uncertainties": [
+        "Layer-Allokation/Display-Rechte der Ziel-HU",
+        "Version/Protokollkompatibilität"
+      ],
+      "evidence": "REPORTED",
+      "sources": [
+        "S-023",
+        "S-028"
+      ],
+      "privacy": "public"
+    },
+    {
+      "id": "ACQ-008",
+      "component": "libLayerManagerCommands.so",
+      "priority": 3,
+      "public_sources": [
+        {
+          "name": "mahmoodali-01/entrynav1-carplay docs (MIT, b635db68)",
+          "type": "community_repo",
+          "url": "https://github.com/mahmoodali-01/entrynav1-carplay",
+          "notes": "Reports private PSdZData 4.55.11 Full extraction; repository contains no proprietary firmware."
+        },
+        {
+          "name": "GENIVI gdp-hmi reference",
+          "type": "web_reference",
+          "url": "https://github.com/GENIVI/gdp-hmi/blob/master/src/gdp-hmi-controller.cpp"
+        }
+      ],
+      "compatibility": "Extern in SWFL 00002465 genannt; Teil des LayerManager-/WAL-Ökosystems; Zielversion unbekannt.",
+      "availability": "Nicht im Updatekorpus.",
+      "legal_prerequisites": [
+        "Proprietär; autorisierte Beschaffung; keine Redistribution."
+      ],
+      "uncertainties": [
+        "API-Header/ABI fehlen",
+        "Kompatibilität zu libwal2d/LayerManagerService unklar"
+      ],
+      "evidence": "REPORTED",
+      "sources": [
+        "S-023"
+      ],
+      "privacy": "public"
+    },
+    {
+      "id": "ACQ-009",
+      "component": "libLayerManagerGraphicGLESv2.so",
+      "priority": 3,
+      "public_sources": [
+        {
+          "name": "mahmoodali-01/entrynav1-carplay docs (MIT, b635db68)",
+          "type": "community_repo",
+          "url": "https://github.com/mahmoodali-01/entrynav1-carplay",
+          "notes": "Reports private PSdZData 4.55.11 Full extraction; repository contains no proprietary firmware."
+        }
+      ],
+      "compatibility": "Extern in SWFL 00002465 genannt; GLESv2-Backend des LayerManagers; Zielversion unbekannt.",
+      "availability": "Nicht im Updatekorpus.",
+      "legal_prerequisites": [
+        "Proprietär; autorisierte Beschaffung; keine Redistribution."
+      ],
+      "uncertainties": [
+        "Baugleichheit/NVIDIA-EGL-Integration unklar"
+      ],
+      "evidence": "REPORTED",
+      "sources": [
+        "S-023"
+      ],
+      "privacy": "public"
+    },
+    {
+      "id": "ACQ-010",
+      "component": "libwal2d.so",
+      "priority": 3,
+      "public_sources": [
+        {
+          "name": "mahmoodali-01/entrynav1-carplay docs (MIT, b635db68)",
+          "type": "community_repo",
+          "url": "https://github.com/mahmoodali-01/entrynav1-carplay",
+          "notes": "Reports private PSdZData 4.55.11 Full extraction; repository contains no proprietary firmware."
+        },
+        {
+          "name": "EntryNavLab dependency matrix",
+          "type": "docs",
+          "url": "docs/hardware.md"
+        }
+      ],
+      "compatibility": "Extern in SWFL 00002465; von HmiMain3D und Navigations-Viewern benötigt; benötigt libilmClient.so, libGLESv2.so, libX11.so.6, libEGL.so; Zielversion unbekannt.",
+      "availability": "Nicht im Updatekorpus; Connectivity linkt wal2d/cximage, Datei fehlt.",
+      "legal_prerequisites": [
+        "Proprietär; autorisierte Beschaffung; keine Redistribution."
+      ],
+      "uncertainties": [
+        "Große Versions-/ABI-Spanne zwischen 110 und 130 möglich"
+      ],
+      "evidence": "REPORTED",
+      "sources": [
+        "S-010",
+        "S-023"
+      ],
+      "privacy": "public"
+    },
+    {
+      "id": "ACQ-011",
+      "component": "Open-Source-Referenzen (GENIVI LayerManager/WAL/ILM, IDEmu/IDEmuEx, NBTFoundry, BMW-NBT-Emulator)",
+      "priority": 4,
+      "public_sources": [
+        {
+          "name": "EntryNavLab firmware-sources.md",
+          "type": "docs",
+          "url": "docs/firmware-sources.md"
+        },
+        {
+          "name": "GENIVI gdp-hmi",
+          "type": "web_reference",
+          "url": "https://github.com/GENIVI/gdp-hmi/blob/master/src/gdp-hmi-controller.cpp"
+        }
+      ],
+      "compatibility": "Nur Konzept-/API-Referenz, keine EntryNav1-Binärkompatibilität belegt; IDEmu/NBTFoundry erwarten eigene PSdZData/SWFL-Pakete.",
+      "availability": "Öffentlich zugänglich (Lizenzen gemischt); enthalten keine BMW-HMI-Binaries.",
+      "legal_prerequisites": [
+        "Lizenzen je Datei (GPL/LGPL/MPL/PolyForm etc.) prüfen.",
+        "Keine Upstream-Binaries ausführen/übernehmen ohne Freigabe."
+      ],
+      "uncertainties": [
+        "Keine verifizierte EntryNav1-kompatible Komponente",
+        "Version der GENIVI-Referenz unbekannt"
+      ],
+      "evidence": "CONFIRMED",
+      "sources": [
+        "S-027",
+        "S-028"
+      ],
+      "privacy": "public"
+    }
+  ],
+  "privacy": "public"
+}
