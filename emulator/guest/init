@@ -9,17 +9,8 @@ busybox stty -echo
 echo "BOOT $(busybox uname -m) $(busybox uname -r) $(busybox grep -c '^processor' /proc/cpuinfo) $(busybox awk '/MemTotal/{print $2}' /proc/meminfo)"
 # Lab-only state. No bus, audio device, radio or phone is opened.
 . /services.sh
-position=0 menu=0 page=0 phone=0 play=0 volume=5 ignition=1 speed=0 rpm=800
-state() {
-    echo "STATE $menu $page $phone $play $volume $ignition $speed $rpm $position"
-}
+. /ceconn.sh
+. /serial_handler.sh
+init_serial_state
 state
-while IFS= read -r key; do
-    if [ "$key" = quit ]; then
-        echo HALT
-        busybox poweroff -f
-        while :; do busybox sleep 30; done
-    fi
-    controller "$key"
-    state
-done
+serial_loop
