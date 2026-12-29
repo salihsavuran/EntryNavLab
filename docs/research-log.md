@@ -1,3 +1,14 @@
+# Public integration · 2026-12-29
+
+Verified the public source tree with the Fedora lab toolchain, a rebuilt
+guest sysroot and prepared Mesa dependencies. QEMU probes passed. Of 394
+Python tests, 390 passed and four private-sample checks skipped. The private
+agent journal test is excluded. Synthetic graphics test vectors are stored
+as hex in the fixture manifest so the binary exclusion stays in place.
+Live vehicle access and original HMI execution remain outside this run.
+
+## Earlier results
+
 # Engineering log, 2026-12-24
 
 1. /etc/os-release, lscpu, free, nvidia-smi and podman --version showed
