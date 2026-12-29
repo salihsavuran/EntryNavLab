@@ -1,0 +1,43 @@
+{
+  "version": "1.2.3",
+  "root": "aaaa/bin/demo",
+  "interpreter": "/lib/ld-demo.so.1",
+  "abi": "ELF32 little-endian ARMv7-A EABI5 VFPv3-D16 hard-float",
+  "needed": [
+    "libdemo.so",
+    "libdup.so.1"
+  ],
+  "observed_version_tags": {
+    "aaaa/bin/demo": [
+      "DEMO_1.0",
+      "GLIBC_2.4"
+    ]
+  },
+  "candidates": {
+    "ld-demo.so.1": [],
+    "libdemo.so": [
+      {
+        "path": "aaaa/lib/libdemo.so",
+        "needed": [
+          "libbase.so.1"
+        ]
+      }
+    ],
+    "libbase.so.1": [
+      {
+        "path": "aaaa/lib/libbase.so.1",
+        "needed": []
+      }
+    ],
+    "libdup.so.1": [
+      {
+        "path": "bbbb/lib/libdup.so.1a",
+        "needed": []
+      },
+      {
+        "path": "bbbb/lib/libdup.so.1b",
+        "needed": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "schema": "entrynav-lab-dependency-graph/v1",
+  "loader": {
+    "path": "synthetic/loader/ld-lab.so.1",
+    "soname": "ld-lab.so.1",
+    "provided_versions": [
+      "LD_1.0"
+    ]
+  },
+  "root": {
+    "path": "synthetic/bin/app",
+    "interpreter": "ld-lab.so.1",
+    "needed": [
+      {
+        "soname": "libmissing.so.1",
+        "versions": [
+          "X_1.0"
+        ]
+      },
+      {
+        "soname": "libamb.so.1",
+        "versions": [
+          "AMB_1.0"
+        ]
+      },
+      {
+        "soname": "libversion.so.1",
+        "versions": [
+          "V_2.0"
+        ]
+      },
+      {
+        "soname": "libcycle-a.so.1",
+        "versions": [
+          "CYC_1.0"
+        ]
+      }
+    ]
+  },
+  "providers": [
+    {
+      "path": "synthetic/lib/libamb-a.so.1",
+      "soname": "libamb.so.1",
+      "provided_versions": [
+        "AMB_1.0"
+      ],
+      "needed": []
+    },
+    {
+      "path": "synthetic/lib/libamb-b.so.1",
+      "soname": "libamb.so.1",
+      "provided_versions": [
+        "AMB_2.0"
+      ],
+      "needed": []
+    },
+    {
+      "path": "synthetic/lib/libversion.so.1",
+      "soname": "libversion.so.1",
+      "provided_versions": [
+        "V_1.0"
+      ],
+      "needed": [
+        {
+          "soname": "libghost.so.9",
+          "versions": []
+        }
+      ]
+    },
+    {
+      "path": "synthetic/lib/libcycle-a.so.1",
+      "soname": "libcycle-a.so.1",
+      "provided_versions": [
+        "CYC_1.0"
+      ],
+      "needed": [
+        {
+          "soname": "libcycle-b.so.1",
+          "versions": [
+            "CYC_1.0"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "synthetic/lib/libcycle-b.so.1",
+      "soname": "libcycle-b.so.1",
+      "provided_versions": [
+        "CYC_1.0"
+      ],
+      "needed": [
+        {
+          "soname": "libcycle-a.so.1",
+          "versions": [
+            "CYC_1.0"
+          ]
+        }
+      ]
+    }
+  ]
+}

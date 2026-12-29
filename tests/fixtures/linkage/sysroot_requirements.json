@@ -1,0 +1,37 @@
+{
+  "schema": "entrynav-linkage-requirements/v1",
+  "requirements": [
+    {
+      "id": "c-libc-version-symbol",
+      "library": "libc.so.6",
+      "symbol": "gnu_get_libc_version",
+      "version": "GLIBC_2.4"
+    },
+    {
+      "id": "c-libc-library-only",
+      "library": "libc.so.6"
+    },
+    {
+      "id": "missing-cxx-library",
+      "library": "libstdc++.so.6",
+      "symbol": "synthetic_cxx_symbol",
+      "version": "GLIBCXX_3.4.14"
+    },
+    {
+      "id": "missing-libc-symbol",
+      "library": "libc.so.6",
+      "symbol": "synthetic_absent_symbol",
+      "version": "GLIBC_2.4"
+    },
+    {
+      "id": "missing-libc-version",
+      "library": "libc.so.6",
+      "symbol": "gnu_get_libc_version",
+      "version": "GLIBC_99.0"
+    },
+    {
+      "id": "unknown-provider-requirement",
+      "symbol": "synthetic_unknown_symbol"
+    }
+  ]
+}

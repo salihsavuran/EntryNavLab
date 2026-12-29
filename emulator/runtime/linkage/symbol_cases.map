@@ -1,0 +1,7 @@
+LIB_1.0 {
+    global: versioned_export; weak_export; old_symbol;
+    local: *;
+};
+LIB_2.0 {
+    global: new_symbol;
+} LIB_1.0;

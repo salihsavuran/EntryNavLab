@@ -1,0 +1,23 @@
+{
+  "architecture": {
+    "class_bits": 32,
+    "eabi_version": 5,
+    "float_abi": "hard",
+    "little_endian": true,
+    "machine": "EM_ARM"
+  },
+  "files": [
+    {
+      "license": "LGPL-2.1-or-later",
+      "path": "lib/libc.so.6",
+      "sha256": "1ad0fcdbe3625d49c17ec92db49c955128f2c397366fe70d372e0f84bfe6cd82"
+    },
+    {
+      "license": "LGPL-2.1-or-later",
+      "path": "lib/ld-linux-armhf.so.3",
+      "sha256": "e9da8b37a213b28af0fa7e88dfef8cdd8e7aed5d2b946c771b08319e874da91c"
+    }
+  ],
+  "provenance": "Artificial synthetic lab manifest; not upstream or proprietary data",
+  "schema": "entrynav-linkage-sysroot-manifest/v1"
+}

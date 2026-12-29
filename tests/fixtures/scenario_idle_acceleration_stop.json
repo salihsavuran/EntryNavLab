@@ -1,0 +1,9 @@
+[
+  {"t_ms": 0, "ignition": false, "speed_kmh": 0, "rpm": 0},
+  {"t_ms": 100, "ignition": true, "speed_kmh": 0, "rpm": 800},
+  {"t_ms": 500, "ignition": true, "speed_kmh": 20, "rpm": 1400},
+  {"t_ms": 1000, "ignition": true, "speed_kmh": 50, "rpm": 2400},
+  {"t_ms": 1800, "ignition": true, "speed_kmh": 30, "rpm": 1600},
+  {"t_ms": 2600, "ignition": true, "speed_kmh": 0, "rpm": 800},
+  {"t_ms": 3200, "ignition": false, "speed_kmh": 0, "rpm": 0}
+]

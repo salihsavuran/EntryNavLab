@@ -1,0 +1,137 @@
+{
+  "schema": "entrynav-linkage-dependency/v1",
+  "roots": [
+    "root_diamond",
+    "root_missing",
+    "root_cycle",
+    "root_ambiguous",
+    "root_without_edges",
+    "root_deep"
+  ],
+  "nodes": [
+    {
+      "name": "root_diamond",
+      "needed": [
+        "libA.so.1",
+        "libB.so.1"
+      ]
+    },
+    {
+      "name": "libA.so.1",
+      "needed": [
+        "libShared.so.1"
+      ]
+    },
+    {
+      "name": "libB.so.1",
+      "needed": [
+        "libShared.so.1"
+      ]
+    },
+    {
+      "name": "libShared.so.1",
+      "needed": [
+        "libLeaf.so.1"
+      ]
+    },
+    {
+      "name": "libLeaf.so.1",
+      "needed": []
+    },
+    {
+      "name": "root_missing",
+      "needed": [
+        "libOk.so.1"
+      ]
+    },
+    {
+      "name": "libOk.so.1",
+      "needed": [
+        "libMissing.so.1"
+      ]
+    },
+    {
+      "name": "root_cycle",
+      "needed": [
+        "libCycleA.so.1"
+      ]
+    },
+    {
+      "name": "libCycleA.so.1",
+      "needed": [
+        "libCycleB.so.1"
+      ]
+    },
+    {
+      "name": "libCycleB.so.1",
+      "needed": [
+        "libCycleA.so.1"
+      ]
+    },
+    {
+      "name": "root_ambiguous",
+      "needed": [
+        "libAmb.so.1"
+      ]
+    },
+    {
+      "name": "libAmb.so.1",
+      "id": "amb-a",
+      "needed": []
+    },
+    {
+      "name": "libAmb.so.1",
+      "id": "amb-b",
+      "needed": []
+    },
+    {
+      "name": "root_without_edges",
+      "needed": [
+        "libIncomplete.so.1"
+      ]
+    },
+    {
+      "name": "libIncomplete.so.1"
+    },
+    {
+      "name": "root_deep",
+      "needed": [
+        "libD1.so.1"
+      ]
+    },
+    {
+      "name": "libD1.so.1",
+      "needed": [
+        "libD2.so.1"
+      ]
+    },
+    {
+      "name": "libD2.so.1",
+      "needed": [
+        "libD3.so.1"
+      ]
+    },
+    {
+      "name": "libD3.so.1",
+      "needed": [
+        "libD4.so.1"
+      ]
+    },
+    {
+      "name": "libD4.so.1",
+      "needed": [
+        "libD5.so.1"
+      ]
+    },
+    {
+      "name": "libD5.so.1",
+      "needed": [
+        "libD6.so.1"
+      ]
+    },
+    {
+      "name": "libD6.so.1",
+      "needed": []
+    }
+  ]
+}

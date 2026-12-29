@@ -1,0 +1,60 @@
+{
+  "schema": "entrynav-lab-dependency-graph/v1",
+  "loader": {
+    "path": "synthetic/loader/ld-lab.so.1",
+    "soname": "ld-lab.so.1",
+    "provided_versions": [
+      "LD_1.0"
+    ]
+  },
+  "root": {
+    "path": "synthetic/bin/app",
+    "interpreter": "ld-lab.so.1",
+    "needed": [
+      {
+        "soname": "libc.so.6",
+        "versions": [
+          "GLIBC_2.4"
+        ]
+      },
+      {
+        "soname": "libutil-lab.so.1",
+        "versions": [
+          "LAB_1.0"
+        ]
+      }
+    ]
+  },
+  "providers": [
+    {
+      "path": "synthetic/lib/libc.so.6",
+      "soname": "libc.so.6",
+      "provided_versions": [
+        "GLIBC_2.4"
+      ],
+      "needed": [
+        {
+          "soname": "ld-lab.so.1",
+          "versions": [
+            "LD_1.0"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "synthetic/lib/libutil-lab.so.1",
+      "soname": "libutil-lab.so.1",
+      "provided_versions": [
+        "LAB_1.0"
+      ],
+      "needed": [
+        {
+          "soname": "libc.so.6",
+          "versions": [
+            "GLIBC_2.4"
+          ]
+        }
+      ]
+    }
+  ]
+}

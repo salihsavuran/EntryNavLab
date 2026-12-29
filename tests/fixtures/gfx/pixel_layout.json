@@ -1,0 +1,45 @@
+{
+  "bytes_per_pixel": 4,
+  "channel_order": [
+    "R",
+    "G",
+    "B",
+    "A"
+  ],
+  "cpu_probe": {
+    "frame_index": 0,
+    "height": 3,
+    "origin_x": 0,
+    "origin_y": 0,
+    "stride": 16,
+    "width": 4
+  },
+  "header_little_endian": true,
+  "origin": "top-left",
+  "pixel_format": "RGBA8888",
+  "pixel_order": "left-to-right",
+  "ppm": {
+    "alpha": "dropped",
+    "channels": [
+      "R",
+      "G",
+      "B"
+    ],
+    "magic": "P6",
+    "maxval": 255
+  },
+  "row_order": "top-to-bottom",
+  "scene": {
+    "frame_count": 3,
+    "frame_indices": [
+      0,
+      1,
+      2
+    ],
+    "height": 12,
+    "origin_x": 0,
+    "origin_y": 0,
+    "stride": 64,
+    "width": 16
+  }
+}

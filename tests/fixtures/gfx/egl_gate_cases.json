@@ -1,0 +1,282 @@
+{
+  "schema": "entrynav-gfx-egl-gate-fixtures/v1",
+  "note": "Synthetic status fixtures only; no ARM binary is built or executed from these records.",
+  "prerequisites_available": {
+    "schema": "entrynav-gfx-prereq/v1",
+    "status": "available",
+    "available": true,
+    "blockers": [],
+    "rejections": [],
+    "x11_required_for_surfaceless": false,
+    "rendering_tested": false
+  },
+  "build_built": {
+    "schema": "entrynav-gfx-shader-build/v1",
+    "status": "built",
+    "reason": null,
+    "artifact_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+    "elf": {
+      "class_bits": 32,
+      "machine": "EM_ARM"
+    },
+    "diagnostics": {
+      "compile": {
+        "attempted": true,
+        "returncode": 0,
+        "succeeded": true,
+        "timed_out": false,
+        "stdout": "",
+        "stderr": ""
+      },
+      "link": {
+        "attempted": true,
+        "returncode": 0,
+        "succeeded": true,
+        "timed_out": false,
+        "stdout": "",
+        "stderr": "",
+        "missing_link_inputs": []
+      }
+    },
+    "compile_flags": ["--target=armv7-linux-gnueabihf"],
+    "link_flags": ["-pie", "--dynamic-linker=/lib/ld-linux-armhf.so.3"]
+  },
+  "cases": [
+    {
+      "name": "missing_prerequisites_skipped",
+      "prereq": {
+        "schema": "entrynav-gfx-prereq/v1",
+        "status": "unavailable",
+        "available": false,
+        "blockers": [
+          "header:EGL/egl.h:missing",
+          "link_name:libEGL.so:missing",
+          "mesa_software_driver:missing"
+        ],
+        "rejections": [],
+        "x11_required_for_surfaceless": false,
+        "rendering_tested": false
+      },
+      "build": null,
+      "capture": null,
+      "stdout": "",
+      "stderr": "",
+      "expect": {
+        "status": "skipped",
+        "error_code": "missing_prerequisites",
+        "missing_prerequisites": [
+          "EGL/egl.h",
+          "libEGL.so",
+          "mesa_software_driver"
+        ],
+        "probe_executed": false
+      }
+    },
+    {
+      "name": "rejected_prerequisites_skipped",
+      "prereq": {
+        "schema": "entrynav-gfx-prereq/v1",
+        "status": "rejected",
+        "available": false,
+        "blockers": ["runtime_soname:libEGL.so.1:rejected"],
+        "rejections": [
+          {
+            "category": "runtime_sonames",
+            "candidate": "libEGL.so.1",
+            "reason": "host_object"
+          }
+        ],
+        "x11_required_for_surfaceless": false,
+        "rendering_tested": false
+      },
+      "build": null,
+      "capture": null,
+      "stdout": "",
+      "stderr": "",
+      "expect": {
+        "status": "skipped",
+        "error_code": "prerequisites_rejected",
+        "missing_prerequisites": [
+          "libEGL.so.1",
+          "runtime_sonames:libEGL.so.1:host_object"
+        ],
+        "probe_executed": false
+      }
+    },
+    {
+      "name": "compile_error_fails",
+      "prereq": "prerequisites_available",
+      "build": {
+        "schema": "entrynav-gfx-shader-build/v1",
+        "status": "compile_failed",
+        "reason": "compile_error",
+        "diagnostics": {
+          "compile": {
+            "returncode": 1,
+            "stderr": "fatal error: EGL/egl.h file not found"
+          },
+          "link": null
+        }
+      },
+      "capture": null,
+      "stdout": "",
+      "stderr": "",
+      "expect": {
+        "status": "failed",
+        "error_code": "build_error"
+      }
+    },
+    {
+      "name": "link_error_fails",
+      "prereq": "prerequisites_available",
+      "build": {
+        "schema": "entrynav-gfx-shader-build/v1",
+        "status": "link_failed",
+        "reason": "link_error",
+        "diagnostics": {
+          "compile": {"returncode": 0},
+          "link": {
+            "returncode": 1,
+            "stderr": "undefined symbol: eglInitialize"
+          }
+        }
+      },
+      "capture": null,
+      "stdout": "",
+      "stderr": "",
+      "expect": {
+        "status": "failed",
+        "error_code": "build_error"
+      }
+    },
+    {
+      "name": "runtime_nonzero_fails",
+      "prereq": "prerequisites_available",
+      "build": "build_built",
+      "capture": {
+        "returncode": 42,
+        "timed_out": false,
+        "output_limit_exceeded": false,
+        "stderr_limit_exceeded": false,
+        "stdout_length": 0
+      },
+      "stdout": "",
+      "stderr": "SHADER error=egl_initialize_failed\n",
+      "expect": {
+        "status": "failed",
+        "error_code": "runtime_error",
+        "shader_error": "egl_initialize_failed"
+      }
+    },
+    {
+      "name": "pixel_mismatch_fails",
+      "prereq": "prerequisites_available",
+      "build": "build_built",
+      "capture": {
+        "returncode": 54,
+        "timed_out": false,
+        "output_limit_exceeded": false,
+        "stderr_limit_exceeded": false,
+        "stdout_length": 0
+      },
+      "stdout": "",
+      "stderr": "SHADER error=interior_sample_mismatch\n",
+      "expect": {
+        "status": "failed",
+        "error_code": "pixel_error",
+        "shader_error": "interior_sample_mismatch"
+      }
+    },
+    {
+      "name": "timeout_fails",
+      "prereq": "prerequisites_available",
+      "build": "build_built",
+      "capture": {
+        "returncode": null,
+        "timed_out": true,
+        "output_limit_exceeded": false,
+        "stderr_limit_exceeded": false,
+        "stdout_length": 0
+      },
+      "stdout": "",
+      "stderr": "",
+      "expect": {
+        "status": "failed",
+        "error_code": "timeout"
+      }
+    },
+    {
+      "name": "output_cap_fails",
+      "prereq": "prerequisites_available",
+      "build": "build_built",
+      "capture": {
+        "returncode": null,
+        "timed_out": false,
+        "output_limit_exceeded": true,
+        "stderr_limit_exceeded": false,
+        "stdout_length": 4096
+      },
+      "stdout": "flood",
+      "stderr": "",
+      "expect": {
+        "status": "failed",
+        "error_code": "output_limit"
+      }
+    },
+    {
+      "name": "missing_evidence_fails",
+      "prereq": "prerequisites_available",
+      "build": "build_built",
+      "capture": {
+        "returncode": 0,
+        "timed_out": false,
+        "output_limit_exceeded": false,
+        "stderr_limit_exceeded": false,
+        "stdout_length": 6
+      },
+      "stdout": "noise\n",
+      "stderr": "",
+      "expect": {
+        "status": "failed",
+        "error_code": "evidence_error"
+      }
+    },
+    {
+      "name": "wrong_checksum_fails",
+      "prereq": "prerequisites_available",
+      "build": "build_built",
+      "capture": {
+        "returncode": 0,
+        "timed_out": false,
+        "output_limit_exceeded": false,
+        "stderr_limit_exceeded": false,
+        "stdout_length": 109
+      },
+      "stdout": "SHADER offscreen=egl_gles2 width=16 height=16 samples=5 checksum=00000000 pattern=asymmetric_quadrants_v1\n",
+      "stderr": "",
+      "expect": {
+        "status": "failed",
+        "error_code": "evidence_error"
+      }
+    },
+    {
+      "name": "valid_evidence_passes",
+      "prereq": "prerequisites_available",
+      "build": "build_built",
+      "capture": {
+        "returncode": 0,
+        "timed_out": false,
+        "output_limit_exceeded": false,
+        "stderr_limit_exceeded": false,
+        "stdout_length": 109
+      },
+      "stdout": "SHADER offscreen=egl_gles2 width=16 height=16 samples=5 checksum=288f79c5 pattern=asymmetric_quadrants_v1\n",
+      "stderr": "",
+      "expect": {
+        "status": "passed",
+        "error_code": null,
+        "evidence_checksum": "288f79c5"
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+LIB_1.0 {
+    global: target_symbol; other_symbol;
+    local: *;
+};

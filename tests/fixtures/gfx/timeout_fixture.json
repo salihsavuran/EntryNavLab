@@ -1,0 +1,11 @@
+{
+  "expect": {
+    "elapsed_below_s": 5.0,
+    "stdout_length": 0,
+    "timed_out": true
+  },
+  "max_output_bytes": 1024,
+  "probe_source": "emulator/runtime/gfx/hang_probe.c",
+  "schema": "entrynav-gfx-timeout-fixture/v1",
+  "timeout_s": 0.25
+}

@@ -1,0 +1,34 @@
+{
+  "schema": "entrynav-linkage-fixture/v1",
+  "description": "Synthetic regression: provider advertises requested version label LIB_1.0 but lacks the requested symbol target_symbol.",
+  "requirements": [
+    {
+      "provider": "liblabel.so.1",
+      "symbol": "target_symbol",
+      "version": "LIB_1.0",
+      "weak": false
+    }
+  ],
+  "providers": [
+    {
+      "name": "liblabel.so.1",
+      "identifier": "synthetic-label-only-provider",
+      "provided_versions": [
+        "LIB_1.0"
+      ],
+      "symbols": [
+        {
+          "name": "other_symbol",
+          "version": "LIB_1.0",
+          "defined": true,
+          "binding": "STB_GLOBAL",
+          "visibility": "STV_DEFAULT"
+        }
+      ]
+    }
+  ],
+  "expected": {
+    "status": "missing",
+    "reason": "symbol_missing"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "platform": "Synthetic runtime fixture",
+  "scope": "Tiny lab-only component map; not upstream or vehicle data.",
+  "packages": [
+    {
+      "id": "0000AAAA",
+      "version": "1.2.3",
+      "note": "Synthetic demo executable and support library",
+      "files": [
+        "aaaa/bin/demo",
+        "aaaa/lib/libdemo.so",
+        "aaaa/lib/libbase.so.1"
+      ]
+    },
+    {
+      "id": "0000BBBB",
+      "version": "1.2.3",
+      "note": "Synthetic duplicate candidate provider",
+      "files": [
+        "bbbb/lib/libdup.so.1a",
+        "bbbb/lib/libdup.so.1b"
+      ]
+    }
+  ]
+}

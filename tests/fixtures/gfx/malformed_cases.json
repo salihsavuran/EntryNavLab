@@ -1,0 +1,61 @@
+{
+  "cases": [
+    {
+      "bytes": 8,
+      "decoder": "decode_frame",
+      "description": "stream shorter than 36-byte frame header",
+      "expected_error_code": "truncated",
+      "file": "truncated_header.bin",
+      "hex": "454e474601012400"
+    },
+    {
+      "bytes": 51,
+      "decoder": "decode_frame",
+      "description": "frame header plus partial payload",
+      "expected_error_code": "truncated",
+      "file": "truncated_payload.bin",
+      "hex": "454e47460101240000000000020000000200000008000000000000000000000010000000000102030405060708090a0b0c0d0e"
+    },
+    {
+      "bytes": 36,
+      "decoder": "decode_frame",
+      "description": "uint32 dimension multiplication overflow",
+      "expected_error_code": "overflow",
+      "file": "overflow_dimensions.bin",
+      "hex": "454e47460101240000000000ffffffffffffffff04000000000000000000000010000000"
+    },
+    {
+      "bytes": 36,
+      "decoder": "decode_frame",
+      "description": "width above 800-pixel lab limit",
+      "expected_error_code": "oversized",
+      "file": "oversized_dimensions.bin",
+      "hex": "454e474601012400000000002103000001000000840c00000000000000000000840c0000"
+    },
+    {
+      "bytes": 72,
+      "decoder": "decode_frame",
+      "description": "stride not a multiple of four bytes per pixel",
+      "expected_error_code": "invalid_stride",
+      "file": "invalid_stride.bin",
+      "hex": "454e47460101240000000000040000000200000012000000000000000000000024000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "bytes": 53,
+      "decoder": "decode_frame",
+      "description": "extra byte after declared frame payload",
+      "expected_error_code": "trailing_bytes",
+      "file": "trailing_bytes.bin",
+      "hex": "454e47460101240000000000020000000200000008000000000000000000000010000000000102030405060708090a0b0c0d0e0f5a"
+    },
+    {
+      "bytes": 52,
+      "decoder": "decode_stream",
+      "description": "stream starts at frame index 1 instead of 0",
+      "expected_error_code": "invalid_order",
+      "file": "invalid_order.bin",
+      "hex": "454e4746010124000100000002000000020000000800000000000000000000001000000000000000000000000000000000000000"
+    }
+  ],
+  "schema": "entrynav-gfx-malformed-fixtures/v1"
+}

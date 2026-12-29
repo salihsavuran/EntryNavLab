@@ -1,0 +1,25 @@
+{
+  "schema": "entrynav-lab-inventory/v1",
+  "records": [
+    {
+      "component_class": "HWEL",
+      "id": "0000246D",
+      "version": "130.026.001",
+      "role": "boot"
+    },
+    {
+      "component_class": "SWFL",
+      "id": "0000225E",
+      "version": "130.026.001",
+      "role": "hmi",
+      "provenance": "Artificial lab metadata fixture; not upstream data"
+    },
+    {
+      "component_class": "SWFL",
+      "id": "0000225D",
+      "version": "100.011.001",
+      "role": "runtime",
+      "provenance": "Artificial lab metadata fixture; not upstream data"
+    }
+  ]
+}
